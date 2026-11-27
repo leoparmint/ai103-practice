@@ -68,6 +68,8 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 58 | A-아/어지다 / V-게 되다 | a state or quality changes (adjective: 건강해져요) vs you end up doing something (verb: 먹게 돼요, 잘 치게 돼요) | "I worked out every day, so I got healthier": 매일 운동해서 (건강해졌어요 / 건강하게 됐어요). | 건강해졌어요 | G17, G69 |
 | 59 | 스트레스를 풀다 / 스트레스가 풀리다 | I relieve my stress (I do it, 을/를) vs my stress goes away (it happens, 이/가) | "I relieve stress at karaoke": 저는 노래방에서 (스트레스를 풀어요 / 스트레스가 풀려요). | 스트레스를 풀어요 | V33, G58 |
 | 60 | 기분 전환(을) 하다 / 기분이 전환되다 | I (we) change our mood on purpose vs my mood gets refreshed (it happens) | "After going to the lake, my mood was refreshed": 호수에 간 후에 제 (기분을 전환했어요 / 기분이 전환됐어요). | 기분이 전환됐어요 | V33, G58 |
+| 61 | -았/었어요 / -(으)ㄴ 적이 있어요 | what you did (on the trip you just took, yesterday) vs an experience from some time before (have you ever) | (Back from Tokyo last week) 도쿄에서 푹신푹신한 팬케이크를 (먹었어요 / 먹은 적이 있어요). | 먹었어요 | G45 |
+| 62 | 졸리다 / 졸다 | to be sleepy (how you feel) vs to doze off (you actually nod off) | (The sun came up at 4:30) 해가 일찍 떠서 저는 (졸렸어요 / 졸았어요). | 졸렸어요 | V21, V28 |
 
 ## Your recurring mistakes
 
@@ -142,3 +144,4 @@ Each line is a real correction from your lessons. Cover the Say column, read the
 | 65 | 여자친구는 … 정말 짜증나요. | 여자친구는 … 정말 짜증나해요. | someone else's feeling takes -아/어하다 | G18 |
 | 66 | 매일 운동하다 보면 건강하게 돼요. | 매일 운동하다 보면 건강해져요. | adjectives change with -아/어지다, not -게 되다 | G17, G69 |
 | 67 | 비행기 표를 미리 사 놓았고, 호텔을 예약해 놓았어요. | 비행기 표를 미리 사 놓았고, 호텔도 예약해 놓았어요. | teacher's rewrite: 도 = the hotel too | G6, G67 |
+| 68 | 비행기 비행이 너무 긴 시간 | 너무 긴 시간 비행했어요. · 열네 시간 비행했어요. | say it with the verb 비행하다, and put the time right before it | V34, G4 |

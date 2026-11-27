@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V33
+## Sets V12–V34
 
 ### V12 Shopping and money
 
@@ -852,3 +852,29 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 건강해지다 | to get healthier | 건강하게 돼요 ✗ → 건강해져요 ✓ (G17) |
 | 예를 들면 | for example | 예를 들면 초밥이나 라멘을 좋아해요 |
 | 특별한 이유는 없어요 | there's no particular reason | 특별한 이유는 없어요. 그냥 가고 싶었어요 |
+
+### V34 Japan trip and a full house for Thanksgiving
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 비행하다 | to fly (on a plane) | 일본까지 열네 시간 비행했어요 · 비행기 = airplane |
+| 인기가 있다 | to be popular | = 인기가 많다 (V16) · 비행기에서 인기가 있는 영화를 봤어요 |
+| 사무실 | office (a room) | 수업 때 보통 사무실에 가요 |
+| 사촌 | cousin | 제 사무실에서 사촌들이 자고 있어요 |
+| 거실 | living room | 거실에도 가족이 있어요 |
+| 몇 명 | how many people | 가족이 몇 명 왔어요? 다섯 명 왔어요 (G4) |
+| 인사하러 오다 | to come to say hello | 여자친구가 인사하러 와요 (G40) |
+| 보통 | average, normal | 집이 넓어요? 그냥 보통이에요 · also usually: 보통 일곱 시에 호텔에 왔어요 |
+| 백화점 | department store | 도쿄 백화점에서 형하고 옷을 샀어요 |
+| 싸다 | to be cheap | 싼 옷 · ↔ 비싸다 · 도시락을 싸다 = to pack (V22) |
+| 푹신푹신하다 | fluffy, soft | 푹신푹신한 팬케이크를 먹었어요 |
+| 신사 · 사원 | (Japanese) shrine · temple | 신사 = 일본 사원 · 신사에 사람이 많았어요 |
+| 기모노 | kimono | 나중에 여자친구하고 기모노를 입을 거예요 |
+| 느낌 | feeling, vibe | 아키하바라는 다른 느낌이었어요 · 테크니컬한 느낌이에요 |
+| 해가 뜨다 · 일출 | the sun rises · sunrise | 으 drops: 떠요 · 일본은 해가 일찍 떠요 |
+| 불편하다 | uncomfortable, inconvenient | 시부야에 사람이 너무 많아서 불편했어요 · ↔ 편리하다 (V19) |
+| 배 타기 | a boat ride | 배를 타다 = to take a boat |
+| 취소되다 | to be cancelled | 취소하다 = to cancel (G58) · 그날 모두 취소됐어요 |
+| 케이블카 · 환승 | cable car · transfer (changing trains) | 날씨 때문에 케이블카도 취소됐어요 |
+| 돌아가다 | to go back | 너무 추워서 호텔로 빨리 돌아갔어요 · 돌아오다 = to come back (V32) |
+| 와규 · 소바 · 덴푸라 | wagyu · soba · tempura | 와규, 소바, 초밥도 먹었어요 |

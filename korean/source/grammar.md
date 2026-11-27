@@ -57,6 +57,8 @@ Examples:
 - 어제 공부를 네 시간 했어요. — Yesterday I studied for four hours.
 - 제 생일은 11월 14일이에요. — My birthday is November 14.
 - 바다에 가려면 차로 여섯 시간 가야 해요. — To get to the ocean, I have to drive six hours.
+- 일본까지 열네 시간 비행했어요. — I flew fourteen hours to Japan.
+- 추수감사절에 가족이 열다섯 명 와요. — Fifteen family members are coming for Thanksgiving.
 
 ### G5 How often and how long: 마다, 번, 동안, 만에
 
@@ -98,6 +100,7 @@ Examples:
 - 저는 단 커피만 좋아해요. 쓴 커피는 못 마셔요. — I only like sweet coffee. I can't drink bitter coffee.
 - 날씨가 흐려서 별을 조금밖에 못 봤어요. — It was cloudy, so I could only see a few stars.
 - 조지아는 다운타운 빼고 안 복잡해요. — Georgia isn't crowded except downtown.
+- 내일 제 가족 빼고 열한 명이 우리 집에 와요. — Tomorrow eleven people are coming to my house, not counting my family.
 - 낚시에도 돈을 많이 썼어요. — I spent a lot of money on fishing too. (도 goes after 에: 에도)
 - 저는 매일 커피를 한 잔밖에 안 마셔요. — I only drink one cup of coffee a day.
 - 어제 네 시간밖에 못 잤어요. — I only got four hours of sleep last night.
@@ -268,6 +271,7 @@ Examples:
 - 많다 is an adjective: 사람이 많아요, 많은 돈. 많이 is the adverb: 돈을 많이 벌어요. Not 많은 걸었어요 → 많이 걸었어요.
 - 열심히 goes right before the verb: 열심히 공부해요.
 - A-게 works with feeling words too: 흐뭇하다 → 흐뭇하게 웃다 (smile, pleased).
+- A-게도 at the start of a sentence says how you feel about the whole fact: 아쉽다 → 아쉽게도 = unfortunately.
 
 Examples:
 
@@ -276,6 +280,7 @@ Examples:
 - 더 많은 돈을 벌고 싶어요. — I want to earn more money.
 - 일을 성실하게 해요. — I work diligently.
 - 선생님은 열심히 공부하는 학생들을 보면서 흐뭇하게 웃으셨어요. — The teacher smiled, pleased, watching the students study hard.
+- 아쉽게도 날씨가 안 좋아서 배 타기가 취소됐어요. — Unfortunately the weather was bad, so the boat ride was cancelled.
 
 ### G14 A-아/어 보이다: looks …
 
@@ -461,6 +466,8 @@ Examples:
 - 일본에 가기 전에 여권을 만들 거예요. — I'll get a passport before I go to Japan.
 - 일본 여행에서 돌아온 후에 더 연습하고 싶어요. — I want to practice more after I get back from Japan. (= 일본에 여행 다녀온 후에)
 - 제 여자친구는 맛집을 많이 찾아본 후에 저에게 보내 줘요. — My girlfriend looks up lots of good restaurants and then sends them to me.
+- 신사에 간 후에 아키하바라에서 게임을 하고 기념품을 샀어요. — After going to the shrine, I played games and bought souvenirs in Akihabara.
+- 일본 여행 후에 너무 피곤했어요. — After the Japan trip I was really tired.
 
 ### G22 And then: -고, -아/어서, -고 나서
 
@@ -523,11 +530,15 @@ Examples:
 - Stem + 고 있다, with no 받침 difference: 공부하고 있어요. Past: -고 있었어요.
 - It covers right now and these days (an ongoing project).
 - Often with a purpose: 다른 직업에 지원하려고 공부하고 있어요 (G40).
+- It also says what someone is doing right now, somewhere: 사무실에서 사촌들이 자고 있어요.
+- With clothes, -고 있다 means you have them on (the state): 얇은 옷을 입고 있어서 추웠어요 = I was wearing thin clothes, so I was cold.
 
 Examples:
 
 - 저는 회사에서 기술 문서를 쓰고 있어요. — At work I'm writing technical documents.
 - 지금은 파이썬하고 AI를 배우고 있어요. — Right now I'm learning Python and AI.
+- 추수감사절이라서 제 사무실에서 사촌들이 자고 있어요. — It's Thanksgiving, so my cousins are sleeping in my office.
+- 하코네에서 얇은 옷을 입고 있어서 너무 추웠어요. — In Hakone I was wearing thin clothes, so I was really cold.
 
 ### G64 As soon as: -자마자
 
@@ -563,6 +574,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 14 | After the exam, I went to North Carolina. | 시험이 끝나고 노스캐롤라이나에 갔어요. | G22 |
 | 15 | I wear a suit when there's a meeting at work. | 회사에서 회의가 있을 때 정장을 입어요. | G20 |
 | 16 | As soon as I wake up, I look at my phone. | 일어나자마자 핸드폰을 봐요. | G64 |
+| 17 | I was wearing thin clothes, so I was cold. | 얇은 옷을 입고 있어서 추웠어요. | G26 |
 
 ## Unit 4 · Reasons, background and contrast
 
@@ -920,6 +932,8 @@ Examples:
 - 살을 빼기 위해서 매일 달리고 싶어요. — I want to run every day to lose weight.
 - 다음 주말에 엄마 생일을 위해서 선물을 준비할 거예요. — Next weekend I'll get a gift ready for my mom's birthday.
 - (teacher) 할로윈을 위해서 테네시에 갔어요? 아니요, 산하고 폭포를 보려고 갔어요. — Did you go to Tennessee for Halloween? No, I went to see the mountains and waterfalls.
+- 추수감사절에 여자친구가 우리 가족한테 인사하러 와요. — At Thanksgiving my girlfriend is coming to say hello to my family.
+- 하코네 경치가 예뻐서 형하고 구경하러 갔어요. — The views in Hakone are pretty, so my brother and I went to look around.
 
 ### G41 If you want to: -(으)려면 … -아/어야 돼요
 
@@ -1051,6 +1065,7 @@ Examples:
 - Past modifier + 적이 있다/없다: after 받침 -은 적 (먹은 적), after a vowel -ㄴ 적 (간 적, 탄 적); ㄹ stems drop ㄹ (산 적); 줍다 → 주운 적, 듣다 → 들은 적.
 - Most common with -아/어 보다: 가 본 적이 있어요? Answer: 네, … 적이 있어요 / 아니요, … 적이 없어요.
 - "I don't think I've ever": -(으)ㄴ 적이 없는 것 같아요.
+- Teacher's note: -(으)ㄴ 적이 있어요 is for an experience from some time before (have you ever). For something you did on the trip you just took, use the plain past: 팬케이크를 먹었어요. See mix-up 61.
 
 Examples:
 
@@ -1059,6 +1074,7 @@ Examples:
 - 한국에 가 본 적이 없어요. — I've never been to Korea.
 - 친구가 무리한 부탁을 해서 거절한 적이 있어요? — Have you ever turned a friend down because they asked too big a favor?
 - (teacher) 바다에서 낚시를 해 본 적 있어요? 아니요, 없어요. — Have you ever fished in the ocean? No, I haven't.
+- 도쿄에서 푹신푹신한 팬케이크를 먹었어요. 전에도 먹은 적이 있어요. — I had fluffy pancakes in Tokyo. I've had them before, too.
 
 ### G46 I hope: -았/었으면 좋겠다
 
@@ -1133,6 +1149,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 12 | Aren't you busy today? | 오늘은 일이 많지 않아요? | G48 |
 | 13 | I wish I had bought a house during COVID. | 코비드 때 집을 샀으면 좋았을 것 같아요. | G46 |
 | 14 | I almost got to see a famous basketball player. | 유명한 농구 선수를 볼 뻔했어요. | G47 |
+| 15 | I had fluffy pancakes in Tokyo (on the trip I just took). | 도쿄에서 푹신푹신한 팬케이크를 먹었어요. | G45 |
 
 ## Unit 8 · Questions inside sentences, worries, quoting, making nouns
 
@@ -1281,6 +1298,7 @@ Examples:
 - 친구가 들어주기 어려운 부탁을 했어요. — My friend asked me a favor that's hard to do.
 - 피클볼은 배우기 쉬워요. — Pickleball is easy to learn.
 - 운동하기 전에 스트레칭을 하는 게 좋아요. — It's good to stretch before working out.
+- (teacher) 우리는 식당을 예약하는 것이 늦었어요. 그래서 오마카세를 못 갔어요. — We were late booking the restaurant, so we couldn't go to omakase.
 
 ### G62 Guessing questions: -(으)ㄹ까요?
 
@@ -1419,6 +1437,7 @@ Examples:
 | 잡다 (catch) | 잡히다 (be caught) | 경찰이 도둑을 잡아요 · 도둑이 경찰한테 잡혔어요 |
 | 안다 (hug, hold) | 안기다 (be held) | 엄마가 아기를 안아요 · 아기가 엄마한테 안겨요 |
 | 날리다 (fly it) | 날다 (fly) | 비행기를 날려요 · 비행기가 날아요 |
+| 취소하다 (cancel) | 취소되다 (be cancelled) | 약속을 취소했어요 · 날씨 때문에 배 타기가 취소됐어요 |
 
 - With the "it happens" verb, the thing is the subject and takes 이/가.
 - Many "it happens" verbs add 이, 히, 리 or 기 to the stem: 열리다, 잡히다, 읽히다, 안기다. The person who does it takes 한테: 도둑이 경찰한테 잡혔어요. Your teacher plans to teach these next lesson.

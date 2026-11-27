@@ -170,6 +170,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A162 | \[질려요\] | 질리다 = get sick of the same thing · V33, G69 |
 | A163 | \[과자\] | 과자 = snacks, chips, cookies · V33 |
 | A164 | \[풀어요\] | 스트레스를 풀다 = I relieve it; 스트레스가 풀리다 = it goes away · V33, mix-up 59 |
+| A165 | \[비행했어요\] | 비행하다 = to fly (on a plane) · V34 |
+| A166 | \[사촌\] | 사촌 = cousin · V34 |
+| A167 | \[불편했어요\] | 불편하다 = uncomfortable · V34 |
+| A168 | \[떠요\] | 해가 뜨다 = the sun rises; 으 drops: 떠요 · V34 |
 
 ## Part B answers
 
@@ -337,6 +341,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B160 | \[치게 될\] | verb + -게 되다 = end up, come to · G17, G69 |
 | B161 | \[건강해져요\] | adjective + -아/어지다, not -게 되다 · G17, G69 |
 | B162 | \[짜증나해요\] | someone else's feeling: -아/어하다 · G18 |
+| B163 | \[자고 있어요\] | what someone is doing right now: -고 있다 · G26 |
+| B164 | \[입고 있어서\] | wearing (the state): 입고 있다 + -아/어서 · G26 |
+| B165 | \[간 후에\] | verb + -(으)ㄴ 후에 · G21 |
+| B166 | \[아쉽게도\] | 아쉽다 + -게도 = unfortunately · G13 |
 
 ## Part C answers
 
@@ -406,6 +414,8 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C62 | \[에서\] | come back from a place = N에서 돌아오다 · V32, mix-up 56 |
 | C63 | \[마시게 돼요\] | a verb result after -다 보면 takes -게 돼요 · G69, G17, mix-up 58 |
 | C64 | \[사 놓았고\] | 사 놓다 = buy ahead of time (= 사 두다) · G67, G22 |
+| C65 | \[먹었어요\] | the trip you just took = plain past; -(으)ㄴ 적이 있어요 = an experience from some time before · G45, mix-up 61 |
+| C66 | \[졸렸어요\] | how you felt = 졸리다 (sleepy); 졸다 = to doze off · V21, mix-up 62 |
 
 ## Part D answers
 
@@ -461,6 +471,7 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D48 | \[짜증나해요\] | someone else's feeling: -아/어하다 · G18, mistake 65 |
 | D49 | \[건강해져요\] | adjective + -아/어지다 · G17, mistake 66 |
 | D50 | \[호텔도\] | 도 = too · G6, G67, mistake 67 |
+| D51 | \[너무 긴 시간 비행했어요\] | say it with the verb 비행하다; the time goes before it · V34, mistake 68 |
 
 ## Part E model answers
 
