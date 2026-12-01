@@ -174,6 +174,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A166 | \[사촌\] | 사촌 = cousin · V34 |
 | A167 | \[불편했어요\] | 불편하다 = uncomfortable · V34 |
 | A168 | \[떠요\] | 해가 뜨다 = the sun rises; 으 drops: 떠요 · V34 |
+| A169 | \[칠면조\] | 칠면조 = turkey · V35 |
+| A170 | \[져요\] | 해가 지다 = the sun sets; 지다 → 져요 · V35 |
+| A171 | \[비슷해요\] | 비슷하다 = to be similar · V35 |
+| A172 | \[아름답다\] | adjective + -다고 들었어요 = I heard that · V35, G52 |
 
 ## Part B answers
 
@@ -345,6 +349,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B164 | \[입고 있어서\] | wearing (the state): 입고 있다 + -아/어서 · G26 |
 | B165 | \[간 후에\] | verb + -(으)ㄴ 후에 · G21 |
 | B166 | \[아쉽게도\] | 아쉽다 + -게도 = unfortunately · G13 |
+| B167 | \[과\] | 뉴욕 ends in 받침 → 과 · G70 |
+| B168 | \[불러 봤어요\] | 르 irregular: 부르다 → 불러 + 보다 · G44, G19 |
+| B169 | \[가자마자\] | stem + 자마자 = as soon as · G64 |
+| B170 | \[말했으면\] | -았/었으면 좋겠어요 = I hope · G46 |
 
 ## Part C answers
 
@@ -416,6 +424,8 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C64 | \[사 놓았고\] | 사 놓다 = buy ahead of time (= 사 두다) · G67, G22 |
 | C65 | \[먹었어요\] | the trip you just took = plain past; -(으)ㄴ 적이 있어요 = an experience from some time before · G45, mix-up 61 |
 | C66 | \[졸렸어요\] | how you felt = 졸리다 (sleepy); 졸다 = to doze off · V21, mix-up 62 |
+| C67 | \[똑같은\] | exactly the same = 똑같다; 비슷하다 only means similar · V35, mix-up 63 |
+| C68 | \[다닌\] | attending a school for years = 학교를 다니다; 학교에 가다 is one trip · V35, mix-up 65 |
 
 ## Part D answers
 
@@ -472,6 +482,7 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D49 | \[건강해져요\] | adjective + -아/어지다 · G17, mistake 66 |
 | D50 | \[호텔도\] | 도 = too · G6, G67, mistake 67 |
 | D51 | \[너무 긴 시간 비행했어요\] | say it with the verb 비행하다; the time goes before it · V34, mistake 68 |
+| D52 | \[곰 세 마리\] | animals: noun + native number + 마리 · G4, mistake 69 |
 
 ## Part E model answers
 

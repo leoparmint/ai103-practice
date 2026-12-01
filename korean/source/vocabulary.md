@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V34
+## Sets V12–V35
 
 ### V12 Shopping and money
 
@@ -878,3 +878,29 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 케이블카 · 환승 | cable car · transfer (changing trains) | 날씨 때문에 케이블카도 취소됐어요 |
 | 돌아가다 | to go back | 너무 추워서 호텔로 빨리 돌아갔어요 · 돌아오다 = to come back (V32) |
 | 와규 · 소바 · 덴푸라 | wagyu · soba · tempura | 와규, 소바, 초밥도 먹었어요 |
+
+### V35 Thanksgiving dinner, Ginza and karaoke
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 칠면조 | turkey | 추수감사절에 칠면조를 먹었어요 |
+| 고구마 · 파이 · 돼지고기 | sweet potato · pie · pork | 칠면조하고 고구마하고 파이하고 돼지고기를 먹었어요 |
+| 크다 ↔ 작다 | to be big ↔ small | 으 drops: 커요 · 칠면조가 커요 |
+| 하늘 | sky | 하늘이 어두워요 |
+| 어두워지다 | to get dark | 어둡다 (V19) + -어지다 (G17) · 하늘이 어두워져서 호텔에 갔어요 |
+| 해가 지다 | the sun sets | ↔ 해가 뜨다 (V34) · 일본은 해가 빨리 져요 |
+| 길 | road, street | 긴자에 유명한 길이 있어요 |
+| 옆 | side, next to | N 옆에: 길 옆에 나무가 있어요 |
+| 나무 · 은행나무 | tree · ginkgo tree | 긴자 길 옆에 은행나무가 있었어요 |
+| 아름답다 | to be beautiful | ㅂ irregular: 아름다워요 · 긴자 경치가 아름답다고 들었어요 |
+| 비슷하다 | to be similar | 일본 은행나무는 미국 나무하고 비슷해요 |
+| 똑같다 | to be exactly the same | 미국에서 똑같은 바지가 더 비싸요 |
+| 개 | counter for things | native number + 개 (G4): 바지 한 개만 샀어요 |
+| 달러 | dollar | Sino-Korean numbers: 오십 달러 · 그 바지는 일본에서 30달러였어요 |
+| 일본어로 말하다 | to speak in Japanese | 로 = in a language (G3) · 일본어로 조금만 말했어요 |
+| 가라오케 | karaoke | = 노래방 (V33) · 저녁을 먹은 후에 가라오케에 갔어요 |
+| 동요 | children's song | 한국 동요를 불러 봤어요 (G44) |
+| 곰 | bear | '곰 세 마리' = "Three Bears", a Korean children's song |
+| 고등학교 | high school | 고등학교 친구들하고 저녁을 먹었어요 |
+| 학교를 다니다 | to go to (attend) a school | 다니다 = go regularly · 고등학교를 같이 다닌 친구들이에요 |
+| 그날 저녁에 | that evening | 그날 저녁에 한국 친구가 세 명 있었어요 |

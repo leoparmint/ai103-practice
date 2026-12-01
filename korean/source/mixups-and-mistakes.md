@@ -70,6 +70,9 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 60 | 기분 전환(을) 하다 / 기분이 전환되다 | I (we) change our mood on purpose vs my mood gets refreshed (it happens) | "After going to the lake, my mood was refreshed": 호수에 간 후에 제 (기분을 전환했어요 / 기분이 전환됐어요). | 기분이 전환됐어요 | V33, G58 |
 | 61 | -았/었어요 / -(으)ㄴ 적이 있어요 | what you did (on the trip you just took, yesterday) vs an experience from some time before (have you ever) | (Back from Tokyo last week) 도쿄에서 푹신푹신한 팬케이크를 (먹었어요 / 먹은 적이 있어요). | 먹었어요 | G45 |
 | 62 | 졸리다 / 졸다 | to be sleepy (how you feel) vs to doze off (you actually nod off) | (The sun came up at 4:30) 해가 일찍 떠서 저는 (졸렸어요 / 졸았어요). | 졸렸어요 | V21, V28 |
+| 63 | 비슷하다 / 똑같다 | similar vs exactly the same | "The exact same pants cost more in America": 미국에서 (비슷한 / 똑같은) 바지가 더 비싸요. | 똑같은 | V35 |
+| 64 | 와 / 과 | and after a vowel vs and after 받침 | "Turkey and sweet potatoes": 칠면조(와 / 과) 고구마 | 와 | G70 |
+| 65 | 학교에 가다 / 학교를 다니다 | go to school (one trip) vs attend a school (as a student, for years) | "Friends I went to high school with": 고등학교를 같이 (간 / 다닌) 친구들이에요. | 다닌 | V35 |
 
 ## Your recurring mistakes
 
@@ -145,3 +148,4 @@ Each line is a real correction from your lessons. Cover the Say column, read the
 | 66 | 매일 운동하다 보면 건강하게 돼요. | 매일 운동하다 보면 건강해져요. | adjectives change with -아/어지다, not -게 되다 | G17, G69 |
 | 67 | 비행기 표를 미리 사 놓았고, 호텔을 예약해 놓았어요. | 비행기 표를 미리 사 놓았고, 호텔도 예약해 놓았어요. | teacher's rewrite: 도 = the hotel too | G6, G67 |
 | 68 | 비행기 비행이 너무 긴 시간 | 너무 긴 시간 비행했어요. · 열네 시간 비행했어요. | say it with the verb 비행하다, and put the time right before it | V34, G4 |
+| 69 | 삼 곰에 대한 동요를 불러 봤어요. | '곰 세 마리'를 불러 봤어요. | counting animals: noun + native number + 마리; the song is called '곰 세 마리' | G4, V35 |

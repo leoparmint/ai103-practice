@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-461 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
+472 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
 
 ## How to use this workbook
 
@@ -10,10 +10,10 @@ Do one part per session, closed-book, and check it the moment you finish.
 
 | Part | What you do | Items | Time |
 | --- | --- | --- | --- |
-| A | Vocabulary in context: write the Korean word from an English cue | 168 | about 20 min |
-| B | Grammar forms: put the base word into the right form | 166 | about 25 min |
-| C | Mixed review: choose the pattern yourself | 66 | about 10 min |
-| D | Fix the mistake: correct the part in \[brackets\] | 51 | about 10 min |
+| A | Vocabulary in context: write the Korean word from an English cue | 172 | about 20 min |
+| B | Grammar forms: put the base word into the right form | 170 | about 25 min |
+| C | Mixed review: choose the pattern yourself | 68 | about 10 min |
+| D | Fix the mistake: correct the part in \[brackets\] | 52 | about 10 min |
 | E | Your turn: finish sentences about your own life | 10 | about 15 min |
 
 1. **Close the notes.** Write in pencil or on a separate sheet so you can redo the workbook later.
@@ -121,7 +121,7 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A47 | 바다에서 수영할 때 물이 너무 ＿＿＿＿＿. (was cold to the touch) |
 | A48 | 길이 ＿＿＿＿＿ 조심하세요. (slippery, + so) |
 
-## Part A · Vocabulary in context (V9–V34)
+## Part A · Vocabulary in context (V9–V35)
 
 ### V9 Home, chores and repairs
 
@@ -372,6 +372,15 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A166 | 추수감사절이라서 제 ＿＿＿＿＿들이 우리 집에 왔어요. (cousin) |
 | A167 | 시부야에 사람이 너무 많아서 ＿＿＿＿＿. (uncomfortable) |
 | A168 | 일본은 해가 일찍 ＿＿＿＿＿. (rises) |
+
+### V35 Thanksgiving dinner, Ginza and karaoke
+
+| # | Fill in the blank |
+| --- | --- |
+| A169 | 추수감사절에 가족들이 만든 ＿＿＿＿＿를 먹었어요. (turkey) |
+| A170 | 일본은 해가 빨리 ＿＿＿＿＿. (sets) |
+| A171 | 긴자의 은행나무는 미국 나무하고 ＿＿＿＿＿. (similar) |
+| A172 | 긴자 경치가 ＿＿＿＿＿고 들었어요. (beautiful) |
 
 ## Part B · Grammar forms (Units 1–3)
 
@@ -682,6 +691,15 @@ Put the word in parentheses into the form the sentence needs; the English says w
 | B165 | 신사에 ＿＿＿＿＿ 아키하바라에 갔어요. (가다: after) |
 | B166 | ＿＿＿＿＿ 날씨가 안 좋았어요. (아쉽다: unfortunately) |
 
+### Lesson 34
+
+| # | Fill in the blank |
+| --- | --- |
+| B167 | 제 가족은 뉴욕＿＿＿＿＿ 보스턴에서 왔어요. (와/과: and) |
+| B168 | 친구들하고 가라오케에서 한국 노래를 ＿＿＿＿＿. (부르다: tried) |
+| B169 | 너무 피곤해서 호텔에 ＿＿＿＿＿ 잤어요. (가다: as soon as) |
+| B170 | 한국에 갈 때 한국어를 더 많이 ＿＿＿＿＿ 좋겠어요. (말하다: I hope) |
+
 ## Part C · Mixed review
 
 No pattern names here. Read the whole sentence, decide which pattern fits, then write the form. Look-alike patterns are mixed on purpose.
@@ -754,6 +772,8 @@ No pattern names here. Read the whole sentence, decide which pattern fits, then 
 | C64 | 여행 가기 전에 비행기 표를 미리 ＿＿＿＿＿, 호텔도 예약해 놓았어요. (사다: bought ahead, and) |
 | C65 | (On the trip you just took) 도쿄에서 푹신푹신한 팬케이크를 ＿＿＿＿＿. (먹었어요 or 먹은 적이 있어요) |
 | C66 | (How you felt) 해가 일찍 떠서 저는 ＿＿＿＿＿. (졸렸어요 or 졸았어요) |
+| C67 | (The exact same pants) 미국에서 ＿＿＿＿＿ 바지가 더 비싸요. (비슷한 or 똑같은) |
+| C68 | (Classmates for years) 고등학교를 같이 ＿＿＿＿＿ 친구들이에요. (간 or 다닌) |
 
 ## Part D · Fix the mistake
 
@@ -812,6 +832,7 @@ Each sentence has one mistake, shown in \[brackets\]. Write the correct form in 
 | D49 | 매일 운동하다 보면 \[건강하게 돼요\]. (get healthier) | ＿＿＿＿＿ |
 | D50 | 비행기 표를 미리 사 놓았고, \[호텔을\] 예약해 놓았어요. (the hotel too) | ＿＿＿＿＿ |
 | D51 | 일본까지 \[비행기 비행이 너무 긴 시간\]. (I flew a really long time) | ＿＿＿＿＿ |
+| D52 | 친구들하고 가라오케에서 \[삼 곰\] 노래를 불렀어요. (the song "Three Bears") | ＿＿＿＿＿ |
 
 ## Part E · Your turn
 

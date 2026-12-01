@@ -50,6 +50,7 @@ Examples:
 - 요즘 takes the present tense: 요즘 헬스장에서 운동을 해요.
 - Native numbers (한, 두, 세, 네…) for 시 (o'clock), 시간 (hours), and counted things (명, 잔, 마리): 네 시간, 커피 두 잔.
 - Sino-Korean numbers (일, 이, 삼…) for 분, dates, money and years: 10월 3일, 이천이십 년. 6월 = 유월, 10월 = 시월, and 몇 일 is spelled 며칠.
+- Counting things: the noun comes first, then the native number and the counter: 곰 세 마리, 바지 한 개, 친구 네 명. Not 삼 곰 → 곰 세 마리. 세 명의 친구 also works, but sounds more like writing.
 
 Examples:
 
@@ -59,6 +60,9 @@ Examples:
 - 바다에 가려면 차로 여섯 시간 가야 해요. — To get to the ocean, I have to drive six hours.
 - 일본까지 열네 시간 비행했어요. — I flew fourteen hours to Japan.
 - 추수감사절에 가족이 열다섯 명 와요. — Fifteen family members are coming for Thanksgiving.
+- 열아홉 명이 우리 집에서 저녁을 먹었어요. — Nineteen people had dinner at my house.
+- 일본에서 바지 한 개하고 티셔츠를 샀어요. — In Japan I bought one pair of pants and a T-shirt.
+- 한국 동요 '곰 세 마리'를 불러 봤어요. — I tried singing the Korean children's song "Three Bears."
 
 ### G5 How often and how long: 마다, 번, 동안, 만에
 
@@ -105,6 +109,8 @@ Examples:
 - 저는 매일 커피를 한 잔밖에 안 마셔요. — I only drink one cup of coffee a day.
 - 어제 네 시간밖에 못 잤어요. — I only got four hours of sleep last night.
 - 지난 주말에 낚시를 했는데 물고기를 한 마리밖에 못 잡았어요. — I went fishing last weekend, but I only caught one fish.
+- 바지 한 개만 샀어요? 아니요, 티셔츠도 샀어요. — Did you only buy one pair of pants? No, I bought a T-shirt too.
+- 일본에서 '아리가토 고자이마스'만 말했어요. — In Japan I only said "arigato gozaimasu."
 
 ### G7 Or: N(이)나 · V-거나
 
@@ -197,6 +203,22 @@ Examples:
 - 저는 어제 12시간이나 잤어요. — I slept twelve whole hours yesterday.
 - 날씨가 좋아서 물고기를 열 마리나 잡았어요! — The weather was nice, so I caught ten fish!
 
+### G70 And: N와/과 = N하고
+
+- Form: after 받침 과 (뉴욕과, 보스턴과), after a vowel 와 (파이와, 플로리다와).
+- Meaning: "and" between nouns, the same as N하고. 하고 is more spoken; 와/과 is common in writing and careful speech.
+- It also means "with": 형과 같이 = 형하고 같이.
+- Nouns only. To join verbs, use -고 (G22).
+- In a list, put 와/과 after each noun except the last. The last noun takes the sentence's own particle: 뉴욕과 보스턴에서 왔어요.
+
+Examples:
+
+- 제 가족은 뉴욕과 캘리포니아와 보스턴과 플로리다와 캐나다에서 왔어요. — My family came from New York, California, Boston, Florida and Canada.
+- 추수감사절에 칠면조와 고구마를 먹었어요. — I ate turkey and sweet potatoes on Thanksgiving.
+- 일본에서 바지와 티셔츠를 샀어요. — I bought pants and a T-shirt in Japan.
+- 주말에 형과 같이 피클볼을 쳤어요. — I played pickleball with my brother on the weekend.
+- 그날 저녁에 여자친구와 한국 친구 세 명이 있었어요. — That evening my girlfriend and three Korean friends were there.
+
 ### Unit 1 self-test
 
 Cover the Answer column. Say each sentence in Korean, then check.
@@ -224,6 +246,8 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 19 | Every time I get stressed, I go fishing. | 스트레스를 받을 때마다 낚시를 해요. | G5 |
 | 20 | I prepared for my certification exam for three whole months. | 자격증 시험 때문에 세 달이나 시험 준비를 했어요. | G63 |
 | 21 | While I live on the island, I'll fish every day. | 무인도에 사는 동안 매일 낚시를 할 거예요. | G5 |
+| 22 | Nineteen people had dinner at my house. | 열아홉 명이 우리 집에서 저녁을 먹었어요. | G4 |
+| 23 | My family came from New York and Boston. | 제 가족은 뉴욕과 보스턴에서 왔어요. | G70 |
 
 ## Unit 2 · Describing people and things
 
@@ -264,6 +288,7 @@ Examples:
 - 제가 자주 가는 곳은 헬스장이에요. — The place I often go is the gym.
 - 직접 만든 빵은 더 맛있어요. — Bread you make yourself tastes better. (만들다 → 만든, not 만들기 빵)
 - 제일 좋아하는 초밥은 예전에 먹은 참치초밥이에요. — My favorite sushi is the tuna sushi I ate before. (먹은 = that I ate; see mistake 55)
+- 고등학교를 같이 다닌 친구들이에요. — They're friends I went to high school with.
 
 ### G13 Adverbs: A-게, 많이, 열심히
 
@@ -339,6 +364,7 @@ Examples:
 - 저는 운전을 안 좋아하는 편이에요. 그런데 여자친구는 더 안 좋아해요. — I'm not really into driving, but my girlfriend likes it even less. (안 goes right before the verb: 안 좋아하는 편이에요)
 - 저는 농구를 좋아하는 편이에요. 그래서 매일 농구를 봐요. — I tend to like basketball, so I watch it every day.
 - 저는 보통 여자친구하고 수다를 떠는 편이에요. — I usually chat with my girlfriend. (ㄹ stems drop ㄹ before -는: 떨다 → 떠는)
+- 저는 추수감사절 음식을 안 좋아하는 편이에요. 입맛에 안 맞아요. — I tend not to like Thanksgiving food. It doesn't suit my taste.
 
 ### G17 Change: A-아/어지다 vs V-게 되다
 
@@ -365,6 +391,7 @@ Examples:
 - 너무 피곤하면 자게 돼요. — When I'm really tired, I end up falling asleep.
 - 너무 피곤하면 자고 싶어져요. — When I'm really tired, I start to want to sleep.
 - 한국 친구를 자주 만나다 보면 한국어를 더 잘하게 돼요. — If you meet Korean friends often, you get better at Korean.
+- 하늘이 어두워져서 호텔에 가고 싶었어요. — The sky got dark, so I wanted to go to the hotel.
 
 ### G18 Other people's feelings and wishes
 
@@ -468,6 +495,7 @@ Examples:
 - 제 여자친구는 맛집을 많이 찾아본 후에 저에게 보내 줘요. — My girlfriend looks up lots of good restaurants and then sends them to me.
 - 신사에 간 후에 아키하바라에서 게임을 하고 기념품을 샀어요. — After going to the shrine, I played games and bought souvenirs in Akihabara.
 - 일본 여행 후에 너무 피곤했어요. — After the Japan trip I was really tired.
+- 어제 여자친구하고 피클볼을 친 후에 집을 청소했어요. — Yesterday, after playing pickleball with my girlfriend, I cleaned the house.
 
 ### G22 And then: -고, -아/어서, -고 나서
 
@@ -551,6 +579,7 @@ Examples:
 - 일어나자마자 핸드폰을 봐요. — As soon as I wake up, I look at my phone.
 - 퇴근하자마자 피클볼을 치러 가요. — As soon as I finish work, I go play pickleball.
 - 집에 오자마자 고양이한테 밥을 줬어요. — As soon as I got home, I fed my cat.
+- 너무 피곤해서 호텔에 가자마자 잤어요. — I was so tired that I fell asleep as soon as I got to the hotel.
 
 ### Unit 3 self-test
 
@@ -1048,6 +1077,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 - Form: ㅏ/ㅗ stems -아 보다 (가 보다), other stems -어 보다 (먹어 보다), 하다 → 해 보다.
 - Past -아/어 봤어요 = I've done it (experience). Haven't: 안 V-아/어 봤어요, or 못 V-아/어 봤어요 (haven't had the chance).
 - -아/어 보세요 = give it a try (a recommendation). -아/어 보고 싶다 = want to try (G43).
+- 르 verbs change before -아/어 보다 too (G19): 부르다 → 불러 보다.
 
 Examples:
 
@@ -1059,6 +1089,7 @@ Examples:
 - 스쿠버다이빙을 안 해 봤어요. — I haven't tried scuba diving.
 - 직접 만든 빵은 더 맛있으니까 꼭 만들어 봐요. — Homemade bread tastes better, so be sure to try making it. (보 + 아요 = 봐요)
 - 찾아보세요. 냉장고에 있을 거예요. — Try looking for it. It should be in the fridge.
+- 친구들하고 가라오케에서 한국 노래를 불러 봤어요. — I tried singing a Korean song at karaoke with my friends.
 
 ### G45 Have you ever: -(으)ㄴ 적이 있다/없다
 
@@ -1096,6 +1127,7 @@ Examples:
 - 코비드 때 집을 샀으면 좋았을 것 같아요. — I wish I had bought a house during COVID.
 - 이번 달에 제 생일이 있어요. 여자친구가 농구 경기 티켓을 사 줬으면 좋겠어요. — My birthday is this month. I hope my girlfriend buys me basketball tickets.
 - 일본에서 오마카세를 먹었으면 좋겠어요. — I hope I get to eat omakase in Japan.
+- 다음 가을에 한국에 갈 때 한국어를 더 많이 말했으면 좋겠어요. — When I go to Korea next fall, I hope I speak more Korean.
 
 ### G47 Almost: -(으)ㄹ 뻔했다
 
@@ -1270,6 +1302,8 @@ Examples:
 - 코스트코 그릭 요거트가 맛있다는 소식을 들었어요. — I heard that Costco's Greek yogurt is good.
 - 형은 도쿄에서 초밥을 먹고 싶다고 말했어요. — My brother said he wants to eat sushi in Tokyo.
 - 여자친구한테 고맙다고 말했어요. — I told my girlfriend thank you.
+- 긴자 경치가 아름답다고 들었어요. — I heard the scenery in Ginza is beautiful.
+- 친구들은 제가 노래를 잘한다고 했어요. — My friends said I sing well.
 
 ### G53 Making nouns: -는 것, -기
 
