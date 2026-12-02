@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V35
+## Sets V12–V36
 
 ### V12 Shopping and money
 
@@ -904,3 +904,27 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 고등학교 | high school | 고등학교 친구들하고 저녁을 먹었어요 |
 | 학교를 다니다 | to go to (attend) a school | 다니다 = go regularly · 고등학교를 같이 다닌 친구들이에요 |
 | 그날 저녁에 | that evening | 그날 저녁에 한국 친구가 세 명 있었어요 |
+
+### V36 Cleaning late and the best and worst of Tokyo
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 잘 들리다 | to be heard well, come through clearly | 잘 들려요! = I can hear you well · 듣다 = to listen |
+| 후드티 | hoodie | 추워서 후드티를 입었어요 |
+| 밖에 나가다 | to go outside | 어제는 밖에 안 나갔어요 · 밖 (V23) |
+| 더럽다 ↔ 깨끗하다 | to be dirty ↔ clean | ㅂ irregular: 더러워요 · 집이 더러워서 청소를 했어요 |
+| 깨끗해지다 | to get clean | 깨끗하다 + -아/어지다 (G17) · 집이 많이 깨끗해졌어요 |
+| 늦게까지 | until late | 밤 열두 시까지 = until midnight · 늦게까지 청소를 했어요 |
+| 공원 | park | 긴자에 아름다운 공원이 있어요 |
+| 지하철(을) 타다 | to take the subway | 지하철을 많이 타서 피곤했어요 |
+| 별로(이)다 | to be not great, so-so | 제일 별로인 곳은 시부야예요 |
+| 디자이너 옷 | designer clothes | 백화점에 디자이너 옷이 많아요 |
+| 취향 | taste (in style, clothes, music) | 그 옷은 제 취향에 안 맞아요 · for food, use 입맛 (V11) |
+| 기다리다 | to wait | 저는 안 기다릴 거예요 · not 기대되다 = to look forward to (V1) |
+| 애니메이션 굿즈 | anime merchandise | 아키하바라에 애니메이션 굿즈가 많아요 |
+| 피규어 | figure (a collectible) | 원피스 피규어를 샀어요 |
+| 가게 | store, shop | 음식 가게가 많아요 |
+| 푸드 코트 | food court | 푸드 코트에서 점심을 먹었어요 |
+| 식사 · 디저트 | meal · dessert | 식사나 디저트를 먹을 수 있어요 (G7) |
+| 정원 | garden | '긴자 정원'이라고 해요 (a food court in Ginza) |
+| 우베 | ube (purple yam) | 다른 곳에서 우베 디저트를 먹었어요 |

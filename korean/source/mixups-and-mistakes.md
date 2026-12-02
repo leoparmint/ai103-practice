@@ -73,6 +73,9 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 63 | 비슷하다 / 똑같다 | similar vs exactly the same | "The exact same pants cost more in America": 미국에서 (비슷한 / 똑같은) 바지가 더 비싸요. | 똑같은 | V35 |
 | 64 | 와 / 과 | and after a vowel vs and after 받침 | "Turkey and sweet potatoes": 칠면조(와 / 과) 고구마 | 와 | G70 |
 | 65 | 학교에 가다 / 학교를 다니다 | go to school (one trip) vs attend a school (as a student, for years) | "Friends I went to high school with": 고등학교를 같이 (간 / 다닌) 친구들이에요. | 다닌 | V35 |
+| 66 | 입맛 / 취향 | taste in food vs taste in style, clothes, music | "Those clothes aren't my taste": 그 옷은 제 (입맛 / 취향)에 안 맞아요. | 취향 | V36 |
+| 67 | 기대되다 / 기다리다 | to look forward to vs to wait | "I won't wait in line": 저는 안 (기대될 / 기다릴) 거예요. | 기다릴 | V36, V1 |
+| 68 | 멋있다 / 맛있다 | cool, stylish vs delicious | "The food court was the most delicious": 긴자 정원이 제일 (멋있었던 / 맛있었던) 것 같아요. | 맛있었던 | V30, G12 |
 
 ## Your recurring mistakes
 
@@ -149,3 +152,7 @@ Each line is a real correction from your lessons. Cover the Say column, read the
 | 67 | 비행기 표를 미리 사 놓았고, 호텔을 예약해 놓았어요. | 비행기 표를 미리 사 놓았고, 호텔도 예약해 놓았어요. | teacher's rewrite: 도 = the hotel too | G6, G67 |
 | 68 | 비행기 비행이 너무 긴 시간 | 너무 긴 시간 비행했어요. · 열네 시간 비행했어요. | say it with the verb 비행하다, and put the time right before it | V34, G4 |
 | 69 | 삼 곰에 대한 동요를 불러 봤어요. | '곰 세 마리'를 불러 봤어요. | counting animals: noun + native number + 마리; the song is called '곰 세 마리' | G4, V35 |
+| 70 | 집에서 청소를 해서 더러워요. | 집이 더러워서 청소를 했어요. | teacher's rewrite: the reason goes before -아/어서, the result after | G27 |
+| 71 | 주로 깨끗해요. | 많이 깨끗해졌어요. | it changed after you cleaned: A-아/어지다; 주로 = mostly, usually | G17, V36 |
+| 72 | 그 옷이 입맛에 안 맞아요. | 그 옷은 취향에 안 맞아요. | 입맛 is only for food; for clothes, use 취향 | V36 |
+| 73 | 간자 백화점에서 바지에다가 티셔츠도 샀어요. | 긴자 백화점에서 바지에다가 티셔츠도 샀어요. | spelling (homework): Ginza = 긴자 | V35, G57 |

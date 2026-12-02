@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-Vocabulary and grammar from every lesson with both teachers through November 30, 2026: 722 words and phrases in 35 sets, 70 grammar points in 10 units, and your most common mix-ups and mistakes, set up so you test yourself first and read second.
+Vocabulary and grammar from every lesson with both teachers through December 1, 2026: 741 words and phrases in 36 sets, 70 grammar points in 10 units, and your most common mix-ups and mistakes, set up so you test yourself first and read second.
 
 ## How to study
 
@@ -66,6 +66,7 @@ Write the date and how many items you missed in each cell (10/9 · 3). If you mi
 | V33 | Stock news, snacks and keeping at it |  |  |  |  |  |
 | V34 | Japan trip and a full house for Thanksgiving |  |  |  |  |  |
 | V35 | Thanksgiving dinner, Ginza and karaoke |  |  |  |  |  |
+| V36 | Cleaning late and the best and worst of Tokyo |  |  |  |  |  |
 | Unit 1 | Particles and basics (G1–G10, G63, G70) |  |  |  |  |  |
 | Unit 2 | Describing (G11–G19) |  |  |  |  |  |
 | Unit 3 | Time and order (G20–G26, G64) |  |  |  |  |  |
@@ -100,6 +101,7 @@ Write the date and how many items you missed in each cell (10/9 · 3). If you mi
 - Nov 13, 2026 lesson, 대런\_다가보면 (Google Doc and PDF) and 대런\_아/어지다 VS 게되다 (Google Doc) in the teacher's folder: homework sentences about the Japan trip and Nvidia news, review questions from the last lesson, then V-다(가) 보면 and -아/어지다 vs -게 되다. Added V33, new G69 V-다(가) 보면 (Unit 5 self-test rows 14–15), new rules and examples in G17 (Unit 2 self-test row 15), G18 (짜증나해요), G52 and G67 (-아/어 두다), examples in G28, mix-ups 58–60 and mistakes 62–67.
 - Lesson 33 (Nov 25, 2026), \[프리토킹\] 일본 여행, with Sooyoung: 대런-260531 (no homework set). Back from the Japan trip: the long flight, Tokyo, a shrine, Akihabara, Shibuya crowds, a cold day in Hakone, and a house full of family for Thanksgiving. Added V34, new rules and examples in G13 (아쉽게도), G26 (-고 있다 for right now and for clothes) and G45 (plain past vs -(으)ㄴ 적이 있어요), examples in G4, G6, G21, G40 and G53, a new G58 row (취소하다/취소되다), Unit 3 self-test row 17, Unit 7 self-test row 15, mix-ups 61–62 and mistake 68.
 - Lesson 34 (Nov 30, 2026), \[프리토킹\] 일본 여행(2), with Sooyoung: 대런-260531; homework 일본 여행 (five or more handwritten sentences). Thanksgiving dinner for nineteen, a dark evening in Hakone, Ginza's ginkgo trees, cheap pants in a Tokyo department store, and singing '곰 세 마리' at karaoke with high school friends. Added V35, new G70 (N와/과 = N하고), new rules and examples in G4 (counting: noun + number + counter) and G44 (불러 보다), examples in G6, G12, G16, G17, G21, G46, G52 and G64, Unit 1 self-test rows 22–23, mix-ups 63–65 and mistake 69.
+- Lesson 35 (Dec 1, 2026), \[프리토킹\] 일본 여행(3), with Sooyoung: 대런-260531 and homework feedback 대런-숙제-261130.pdf (your 일본 여행 homework); homework 내년에는 어디로 여행가고 싶어요? Cleaning until midnight after working late, and the best, worst, most fun and most delicious parts of the Japan trip (Ginza, Shibuya, Akihabara). Added V36, new rules and examples in G12 (제일 좋았던 곳, -았/었던), G32 (-더라도) and G49 (-(으)ㄹ지 걱정되다), examples in G4, G5, G6, G7, G17, G27 and G52, Unit 2 self-test row 16, Unit 4 self-test row 23, Unit 8 self-test row 22, mix-ups 66–68 and mistakes 70–73.
 
 ## Sources
 

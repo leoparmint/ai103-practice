@@ -63,6 +63,7 @@ Examples:
 - 열아홉 명이 우리 집에서 저녁을 먹었어요. — Nineteen people had dinner at my house.
 - 일본에서 바지 한 개하고 티셔츠를 샀어요. — In Japan I bought one pair of pants and a T-shirt.
 - 한국 동요 '곰 세 마리'를 불러 봤어요. — I tried singing the Korean children's song "Three Bears."
+- 저는 11월에 형하고 일본에 갔어요. — I went to Japan with my older brother in November. (11월 is read 십일월)
 
 ### G5 How often and how long: 마다, 번, 동안, 만에
 
@@ -90,6 +91,8 @@ Examples:
 - 무인도에 사는 동안 매일 낚시를 할 거예요. — While I live on the island, I'll fish every day.
 - 여행을 갈 때마다 약과 선크림을 챙겨요. — Every time I travel, I pack medicine and sunscreen.
 - 여행 갈 때마다 카메라를 가져가요. — Every time I travel, I take a camera.
+- 두 시간 반 동안 청소를 했어요. — I cleaned for two and a half hours.
+- 밤 열두 시까지 청소를 했어요. — I cleaned until midnight. (까지 = until)
 
 ### G6 도, 만, 밖에, 빼고
 
@@ -111,6 +114,7 @@ Examples:
 - 지난 주말에 낚시를 했는데 물고기를 한 마리밖에 못 잡았어요. — I went fishing last weekend, but I only caught one fish.
 - 바지 한 개만 샀어요? 아니요, 티셔츠도 샀어요. — Did you only buy one pair of pants? No, I bought a T-shirt too.
 - 일본에서 '아리가토 고자이마스'만 말했어요. — In Japan I only said "arigato gozaimasu."
+- 백화점에도 사람이 많아요. — The department store is crowded too.
 
 ### G7 Or: N(이)나 · V-거나
 
@@ -132,6 +136,7 @@ Examples:
 - 휴일에 피클볼을 치거나 낚시를 하면 좋을 것 같아요. — On a day off, playing pickleball or fishing would be nice.
 - 비가 오면 집에서 빵 만들기나 게임을 추천해요. — If it rains, I recommend baking bread or playing games at home.
 - 제주도나 플로리다에서 스쿠버다이빙을 배우고 싶어요. — I want to learn scuba diving in Jeju or Florida.
+- 긴자 푸드 코트에서 식사나 디저트를 먹을 수 있어요. — At the Ginza food court you can have a meal or dessert.
 
 ### G8 에게/한테/께, 처럼, 같은, 에 대해
 
@@ -277,6 +282,7 @@ Examples:
 - -(으)ㄹ 수 있는 N = a N you can do: 여름에 할 수 있는 취미.
 - Describing a job: V-는 일을 해요 = my work is \~ing. 만들다 → 만드는: 프로그램 만드는 일을 해요. 교사는 가르치는 일을 해요.
 - Say what the work is about. 만드는 일을 해요 alone is incomplete → 프로그램 만드는 일을 해요. 형은 차를 수리하는 일을 해요.
+- Teacher's pattern for trip memories: 제일 + A-았/었던 + N = the most … N (back then): 좋았던 곳, 재밌었던 것, 맛있었던 것. 재밌었던 is said \[재미써떤\].
 
 Examples:
 
@@ -289,6 +295,9 @@ Examples:
 - 직접 만든 빵은 더 맛있어요. — Bread you make yourself tastes better. (만들다 → 만든, not 만들기 빵)
 - 제일 좋아하는 초밥은 예전에 먹은 참치초밥이에요. — My favorite sushi is the tuna sushi I ate before. (먹은 = that I ate; see mistake 55)
 - 고등학교를 같이 다닌 친구들이에요. — They're friends I went to high school with.
+- 제일 좋았던 곳은 긴자예요. — The place I liked best was Ginza.
+- 제일 재밌었던 것은 아키하바라예요. — The most fun thing was Akihabara.
+- 긴자 정원이 제일 맛있었던 것 같아요. — I think the Ginza food court was the most delicious.
 
 ### G13 Adverbs: A-게, 많이, 열심히
 
@@ -392,6 +401,7 @@ Examples:
 - 너무 피곤하면 자고 싶어져요. — When I'm really tired, I start to want to sleep.
 - 한국 친구를 자주 만나다 보면 한국어를 더 잘하게 돼요. — If you meet Korean friends often, you get better at Korean.
 - 하늘이 어두워져서 호텔에 가고 싶었어요. — The sky got dark, so I wanted to go to the hotel.
+- 늦게까지 청소를 해서 집이 많이 깨끗해졌어요. — I cleaned until late, so the house got a lot cleaner. (see mistake 71)
 
 ### G18 Other people's feelings and wishes
 
@@ -450,6 +460,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 13 | My girlfriend really wants to go. | 여자친구가 정말 가고 싶어해요. | G18 |
 | 14 | The river is close to my house. | 강이 집에서 가까워요. | G19 |
 | 15 | If I work out every day, I get healthier. | 매일 운동하면 건강해져요. | G17 |
+| 16 | The place I liked best was Ginza. | 제일 좋았던 곳은 긴자예요. | G12 |
 
 ## Unit 3 · Time and order
 
@@ -629,6 +640,7 @@ Examples:
 - 비가 오니까 오늘은 집에서 쉴까요? — It's raining, so shall we rest at home today?
 - 비 때문에 집에 있었어요. — I stayed home because of the rain.
 - 어제 문제 때문에 밤 열 시까지 야근했어요. — Yesterday I worked late until 10 p.m. because of a problem.
+- 집이 더러워서 청소를 했어요. — The house was dirty, so I cleaned. (reason first; see mistake 70)
 
 ### G28 Maybe because: -아/어서 그런지
 
@@ -694,6 +706,7 @@ Examples:
 - 아무리 + -아/어도 = no matter how.
 - Not the same as -아/어도 되다, "it's OK to" (G34).
 - 어떤 N을 V-아/어도 = whatever N you V: 어떤 옷을 입어도 예뻐요 = (she) looks pretty in anything.
+- -더라도 = -아/어도 (even if), a little stronger: 사더라도 = 사도. Teacher: 그 옷을 사더라도 저는 기다리지 않을 거예요 = 그 옷을 사고 싶어도 저는 안 기다릴 거예요.
 
 Examples:
 
@@ -701,6 +714,8 @@ Examples:
 - 공포 영화 음악을 들어도 잠을 잘 자요. — Even when I listen to horror-movie music, I sleep fine.
 - 느긋한 사람은 아무리 급해도 서두르지 않아요. — A laid-back person doesn't rush, no matter how urgent it is.
 - 여자친구는 어떤 옷을 입어도 예뻐요. — My girlfriend looks pretty whatever she wears.
+- 그 옷을 사고 싶어도 저는 안 기다릴 거예요. — Even if I want to buy those clothes, I won't wait in line.
+- 그 옷을 사더라도 저는 기다리지 않을 거예요. — Even if I were buying those clothes, I wouldn't wait in line.
 
 ### G59 Busy doing it: V-느라(고)
 
@@ -781,6 +796,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 20 | Maybe because the football game was popular, there were too many people. | 미식축구 경기가 인기가 많아서 그런지 사람이 너무 많았어요. | G28 |
 | 21 | My girlfriend looks pretty whatever she wears. | 여자친구는 어떤 옷을 입어도 예뻐요. | G32 |
 | 22 | Maybe because it was cold yesterday, I couldn't catch any fish. | 어제 날씨가 추워서 그런지 물고기를 못 잡았어요. | G28 |
+| 23 | Even if I want to buy those clothes, I won't wait in line. | 그 옷을 사고 싶어도 저는 안 기다릴 거예요. | G32 |
 
 ## Unit 5 · Can, may, must, must not, if
 
@@ -1199,6 +1215,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 - Spacing: -(으)ㄹ지 is attached (할지). The "time since" pattern -(으)ㄴ 지 (G25) has a space and a length of time after it.
 - ㅂ irregular: 춥다 → 추운지, 추울지.
 - With a noun or a question word on its own, use 인지: 어디인지 기억이 안 나요 = 어디서 먹었는지 기억이 안 나요 (I don't remember where).
+- -(으)ㄹ지 also goes before 걱정되다 = worried about what, where or how: 어디에 갈지 걱정됐어요.
 
 Examples:
 
@@ -1207,6 +1224,7 @@ Examples:
 - 여자친구가 어떤 선물을 받고 싶은지 물어봤어요. — My girlfriend asked what gift I'd like.
 - 어머니에게 차로 데려다줄 수 있는지 물어봤어요. — I asked my mother if she could give me a ride.
 - 참치초밥을 어디서 먹었는지 기억이 안 나요. — I don't remember where I ate the tuna sushi.
+- 혼자 긴자에 가서 어디에 갈지 걱정됐어요. — I went to Ginza alone, so I was worried about where to go.
 
 ### G50 Might: -(으)ㄹ지도 모르다
 
@@ -1304,6 +1322,7 @@ Examples:
 - 여자친구한테 고맙다고 말했어요. — I told my girlfriend thank you.
 - 긴자 경치가 아름답다고 들었어요. — I heard the scenery in Ginza is beautiful.
 - 친구들은 제가 노래를 잘한다고 했어요. — My friends said I sing well.
+- 아키하바라에 애니메이션 굿즈가 많다고 들었어요. — I heard Akihabara has a lot of anime merchandise.
 
 ### G53 Making nouns: -는 것, -기
 
@@ -1376,6 +1395,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 19 | Ask your brother to buy it for you. | 형에게 사 달라고 하세요. | G52 |
 | 20 | I said the clothes were really comfortable. | 저는 옷이 정말 편하다고 말했어요. | G52 |
 | 21 | My girlfriend said it was a relief. | 여자친구가 다행이라고 말했어요. | G52 |
+| 22 | I was worried about where to go. | 어디에 갈지 걱정됐어요. | G49 |
 
 ## Unit 9 · Requests, giving and politeness
 

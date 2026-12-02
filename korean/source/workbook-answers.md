@@ -178,6 +178,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A170 | \[져요\] | 해가 지다 = the sun sets; 지다 → 져요 · V35 |
 | A171 | \[비슷해요\] | 비슷하다 = to be similar · V35 |
 | A172 | \[아름답다\] | adjective + -다고 들었어요 = I heard that · V35, G52 |
+| A173 | \[후드티\] | hoodie · V36 |
+| A174 | \[더러워서\] | 더럽다 → 더러워서 (ㅂ irregular) · V36, G27 |
+| A175 | \[취향\] | taste in style; 입맛 is for food · V36, mix-up 66 |
+| A176 | \[피규어\] | figure (a collectible) · V36 |
 
 ## Part B answers
 
@@ -353,6 +357,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B168 | \[불러 봤어요\] | 르 irregular: 부르다 → 불러 + 보다 · G44, G19 |
 | B169 | \[가자마자\] | stem + 자마자 = as soon as · G64 |
 | B170 | \[말했으면\] | -았/었으면 좋겠어요 = I hope · G46 |
+| B171 | \[좋았던\] | 제일 + A-았/었던 + N = the most … (back then) · G12 |
+| B172 | \[싶어도\] | -아/어도 = even if (= -더라도) · G32 |
+| B173 | \[갈지\] | -(으)ㄹ지 + 걱정되다 = worried about where · G49 |
+| B174 | \[깨끗해졌어요\] | a state changed: A-아/어지다 · G17 |
 
 ## Part C answers
 
@@ -426,6 +434,8 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C66 | \[졸렸어요\] | how you felt = 졸리다 (sleepy); 졸다 = to doze off · V21, mix-up 62 |
 | C67 | \[똑같은\] | exactly the same = 똑같다; 비슷하다 only means similar · V35, mix-up 63 |
 | C68 | \[다닌\] | attending a school for years = 학교를 다니다; 학교에 가다 is one trip · V35, mix-up 65 |
+| C69 | \[기다릴\] | 기다리다 = to wait; 기대되다 = to look forward to · V36, mix-up 67 |
+| C70 | \[맛있었던\] | 맛있다 = delicious; 멋있다 = cool, stylish · G12, mix-up 68 |
 
 ## Part D answers
 
@@ -483,6 +493,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D50 | \[호텔도\] | 도 = too · G6, G67, mistake 67 |
 | D51 | \[너무 긴 시간 비행했어요\] | say it with the verb 비행하다; the time goes before it · V34, mistake 68 |
 | D52 | \[곰 세 마리\] | animals: noun + native number + 마리 · G4, mistake 69 |
+| D53 | \[집이 더러워서 청소를 했어요\] | reason first, result after -아/어서 · G27, mistake 70 |
+| D54 | \[많이 깨끗해졌어요\] | it changed: A-아/어지다 · G17, mistake 71 |
+| D55 | \[취향\] | 입맛 is only for food · V36, mistake 72 |
+| D56 | \[긴자\] | spelling: Ginza = 긴자 · V35, mistake 73 |
 
 ## Part E model answers
 
