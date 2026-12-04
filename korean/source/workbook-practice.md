@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-486 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
+503 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
 
 ## How to use this workbook
 
@@ -10,10 +10,10 @@ Do one part per session, closed-book, and check it the moment you finish.
 
 | Part | What you do | Items | Time |
 | --- | --- | --- | --- |
-| A | Vocabulary in context: write the Korean word from an English cue | 176 | about 20 min |
-| B | Grammar forms: put the base word into the right form | 174 | about 25 min |
-| C | Mixed review: choose the pattern yourself | 70 | about 10 min |
-| D | Fix the mistake: correct the part in \[brackets\] | 56 | about 10 min |
+| A | Vocabulary in context: write the Korean word from an English cue | 180 | about 20 min |
+| B | Grammar forms: put the base word into the right form | 178 | about 25 min |
+| C | Mixed review: choose the pattern yourself | 72 | about 10 min |
+| D | Fix the mistake: correct the part in \[brackets\] | 63 | about 10 min |
 | E | Your turn: finish sentences about your own life | 10 | about 15 min |
 
 1. **Close the notes.** Write in pencil or on a separate sheet so you can redo the workbook later.
@@ -121,7 +121,7 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A47 | 바다에서 수영할 때 물이 너무 ＿＿＿＿＿. (was cold to the touch) |
 | A48 | 길이 ＿＿＿＿＿ 조심하세요. (slippery, + so) |
 
-## Part A · Vocabulary in context (V9–V36)
+## Part A · Vocabulary in context (V9–V37)
 
 ### V9 Home, chores and repairs
 
@@ -390,6 +390,15 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A174 | 집이 ＿＿＿＿＿ 청소를 했어요. (was dirty, so) |
 | A175 | 그 옷은 제 ＿＿＿＿＿에 안 맞아요. (taste, style) |
 | A176 | 아키하바라에서 원피스 ＿＿＿＿＿를 샀어요. (figure) |
+
+### V37 Mount Fuji, a crowded Tokyo and getting along
+
+| # | Fill in the blank |
+| --- | --- |
+| A177 | 일본에 도착한 후에 ＿＿＿＿＿ 잤어요. (all day) |
+| A178 | 날씨가 흐려서 ＿＿＿＿＿이 잘 안 보였어요. (Mount Fuji) |
+| A179 | ＿＿＿＿＿ 가족은 캐나다에서 왔어요. (some, a few) |
+| A180 | 우리 고양이는 제 말을 정말 ＿＿＿＿＿. (doesn't listen) |
 
 ## Part B · Grammar forms (Units 1–3)
 
@@ -718,6 +727,15 @@ Put the word in parentheses into the form the sentence needs; the English says w
 | B173 | 혼자 가서 어디에 ＿＿＿＿＿ 걱정됐어요. (가다: where I would go) |
 | B174 | 청소를 해서 집이 많이 ＿＿＿＿＿. (깨끗하다: got) |
 
+### Dec 3 lesson
+
+| # | Fill in the blank |
+| --- | --- |
+| B175 | 하코네에서 티셔츠밖에 안 입어서 얼마나 ＿＿＿＿＿ 몰라요. (춥다: past) |
+| B176 | 후지산이 얼마나 ＿＿＿＿＿ 몰라요. (아름답다) |
+| B177 | 제 친구는 얼마나 많이 ＿＿＿＿＿ 몰라요. (먹다) |
+| B178 | 도쿄는 사람이 많아서 ＿＿＿＿＿. (복잡하다: I noticed) |
+
 ## Part C · Mixed review
 
 No pattern names here. Read the whole sentence, decide which pattern fits, then write the form. Look-alike patterns are mixed on purpose.
@@ -794,6 +812,8 @@ No pattern names here. Read the whole sentence, decide which pattern fits, then 
 | C68 | (Classmates for years) 고등학교를 같이 ＿＿＿＿＿ 친구들이에요. (간 or 다닌) |
 | C69 | (Not waiting in line) 사람이 너무 많아서 저는 안 ＿＿＿＿＿ 거예요. (기대될 or 기다릴) |
 | C70 | (The food) 긴자 정원이 제일 ＿＿＿＿＿ 것 같아요. (멋있었던 or 맛있었던) |
+| C71 | (She is so pretty) 제 여자친구는 ＿＿＿＿＿ 몰라요. (얼마나 예쁜지 or 예쁜지) |
+| C72 | (Bought it and brought it) 여자친구가 파이를 ＿＿＿＿＿ 왔어요. (사고 or 사 가지고) |
 
 ## Part D · Fix the mistake
 
@@ -857,6 +877,13 @@ Each sentence has one mistake, shown in \[brackets\]. Write the correct form in 
 | D54 | 청소를 해서 집이 \[주로 깨끗해요\]. (it got a lot cleaner) | ＿＿＿＿＿ |
 | D55 | 그 옷은 제 \[입맛\]에 안 맞아요. (my taste in clothes) | ＿＿＿＿＿ |
 | D56 | \[간자\] 백화점에서 바지에다가 티셔츠도 샀어요. (Ginza) | ＿＿＿＿＿ |
+| D57 | 열다섯 시간 동안 \[비행기에서 타서\] 몸이 피곤했어요. (rode the plane, so) | ＿＿＿＿＿ |
+| D58 | 도착한 후에 \[다날\] 잤어요. (all day) | ＿＿＿＿＿ |
+| D59 | \[신사 간\] 후에 아키하바라에서 게임을 했어요. (went to the shrine) | ＿＿＿＿＿ |
+| D60 | 후지산을 \[볼다고\] 들었는데 날씨가 흐렸어요. (heard you could see) | ＿＿＿＿＿ |
+| D61 | 추수감사절에 우리 집에 \[19명을\] 왔어요. (as many as 19 people) | ＿＿＿＿＿ |
+| D62 | 여자친구도 오고 파이를 \[사고\] 왔어요. (bought it and brought it) | ＿＿＿＿＿ |
+| D63 | 여자친구가 부담스러워 보였는데 가족들과 잘 어울렸어요. \[행복해 해요\]. (she looked happy) | ＿＿＿＿＿ |
 
 ## Part E · Your turn
 

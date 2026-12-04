@@ -115,6 +115,7 @@ Examples:
 - 바지 한 개만 샀어요? 아니요, 티셔츠도 샀어요. — Did you only buy one pair of pants? No, I bought a T-shirt too.
 - 일본에서 '아리가토 고자이마스'만 말했어요. — In Japan I only said "arigato gozaimasu."
 - 백화점에도 사람이 많아요. — The department store is crowded too.
+- 하코네에서 저는 티셔츠밖에 안 입었어요. 그런데 날씨가 너무 추워서 힘들었어요. — In Hakone I only wore a T-shirt. But it was so cold that it was hard.
 
 ### G7 Or: N(이)나 · V-거나
 
@@ -207,6 +208,7 @@ Examples:
 - 어제 피자를 네 조각이나 먹었어요. — Yesterday I ate four whole slices of pizza.
 - 저는 어제 12시간이나 잤어요. — I slept twelve whole hours yesterday.
 - 날씨가 좋아서 물고기를 열 마리나 잡았어요! — The weather was nice, so I caught ten fish!
+- 추수감사절에 우리 집에 19명(열아홉 명)이나 왔어요. — As many as nineteen people came to our house for Thanksgiving.
 
 ### G70 And: N와/과 = N하고
 
@@ -332,6 +334,7 @@ Examples:
 - 방금 일어나서 헤어스타일이 달라 보여요. — I just woke up, so my hair looks different.
 - 커피가 맛있어 보여요. — The coffee looks delicious.
 - 형은 어려 보여요. — My older brother looks young.
+- 가족들을 처음 만나서 여자친구가 부담스러워 보였는데 가족들과 잘 어울렸어요. 행복해 보였어요. — She was meeting my family for the first time, so my girlfriend looked uneasy, but she got along well with them. She looked happy.
 
 ### G15 -(으)ㄴ/는/(으)ㄹ 것 같다: I think, it seems
 
@@ -663,6 +666,7 @@ Examples:
 - 일본은 미국보다 물가가 싸서 그런지 오마카세도 싼 것 같아요. — Maybe because prices are lower in Japan than in the U.S., omakase seems cheaper too.
 - 호수가 잔잔해서 그런지 낚시를 하고 싶어요. — Maybe because the lake is calm, I want to go fishing.
 - 지난번에 낚시를 했을 때 날씨가 추워서 그런지 물고기가 별로 없었어요. — Last time I went fishing, maybe because it was cold, there weren't many fish.
+- 하코네에는 호수가 있어서 그런지 날씨가 추웠어요. — Maybe because Hakone has a lake, it was cold.
 
 ### G29 You see: -거든요
 
@@ -760,6 +764,7 @@ Examples:
 - Meaning: = -아/어서 for a reason (G27), but casual and spoken. In writing, use -아/어서.
 - Like -아/어서, no past tense before it: put the tense at the end (늦잠을 자 가지고 늦었어요). Not before a request or suggestion.
 - Not the same as 가지고 가다/오다 (V21): 우산을 가지고 왔어요 = I brought an umbrella.
+- V-아/어 가지고 오다/가다 = do V, then bring or take it along: 파이를 사 가지고 왔어요 = she bought a pie and brought it. Not 사고 왔어요 (bought something, then came).
 
 Examples:
 
@@ -1144,6 +1149,7 @@ Examples:
 - 이번 달에 제 생일이 있어요. 여자친구가 농구 경기 티켓을 사 줬으면 좋겠어요. — My birthday is this month. I hope my girlfriend buys me basketball tickets.
 - 일본에서 오마카세를 먹었으면 좋겠어요. — I hope I get to eat omakase in Japan.
 - 다음 가을에 한국에 갈 때 한국어를 더 많이 말했으면 좋겠어요. — When I go to Korea next fall, I hope I speak more Korean.
+- 후지산을 더 봤으면 좋았을 것 같아요. — I wish I had seen more of Mount Fuji.
 
 ### G47 Almost: -(으)ㄹ 뻔했다
 
@@ -1169,6 +1175,7 @@ Examples:
 - -더라고요 is for what you observed or felt, not your own deliberate actions.
 - Fast: 빠르다 is the adjective (정말 빠르네요); 빨리 is the adverb and needs a verb (정말 빨리 달리네요).
 - -지 않아요? also checks what you think is true ("isn't it?"): 오늘은 일이 많지 않아요? = Aren't you busy today? Answer it like a normal question: 네, 발표를 해야 돼요.
+- -더라고요 is good for telling what you found on a trip: 생각보다 옷이 싸더라고요. 많더라고요 is said \[만터라고요\].
 
 Examples:
 
@@ -1176,6 +1183,9 @@ Examples:
 - 요즘 날씨가 너무 추워졌더라고요. — I noticed it's gotten really cold lately.
 - 지금은 가을이라서 단풍잎이 예쁘더라고요. — It's fall now, and I noticed the autumn leaves were really pretty.
 - 파란색 티셔츠가 더 시원해 보이지요? — The blue T-shirt looks cooler to wear, doesn't it?
+- 일본에서 쇼핑을 했는데 생각보다 옷이 싸더라고요. — I went shopping in Japan, and the clothes were cheaper than I expected.
+- 도쿄는 사람이 많더라고요. 그래서 복잡하더라고요. — Tokyo had so many people. So it was really crowded.
+- 너무 오랫동안 앉아 있어서 허리가 아프더라고요. — I sat for so long that my back hurt.
 
 ### Unit 7 self-test
 
@@ -1198,6 +1208,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 13 | I wish I had bought a house during COVID. | 코비드 때 집을 샀으면 좋았을 것 같아요. | G46 |
 | 14 | I almost got to see a famous basketball player. | 유명한 농구 선수를 볼 뻔했어요. | G47 |
 | 15 | I had fluffy pancakes in Tokyo (on the trip I just took). | 도쿄에서 푹신푹신한 팬케이크를 먹었어요. | G45 |
+| 16 | Tokyo had a lot of people, so it was crowded (I noticed). | 도쿄는 사람이 많아서 복잡하더라고요. | G48 |
 
 ## Unit 8 · Questions inside sentences, worries, quoting, making nouns
 
@@ -1292,6 +1303,7 @@ Examples:
 - Asking someone to do something for you, reported: V-아/어 달라고 하다 (from -아/어 주세요). 사 주세요 → 사 달라고 했어요. With -아/어도: 사 달라고 해도 = even if I ask (him) to buy it. See G54.
 - Telling what someone said with 말했어요 works the same way: 편하다 → 편하다고, 고맙다 → 고맙다고, 잘됐다 → 잘됐다고, 다행이다 → 다행이라고 말했어요. Word for word: "고마워요"라고 말했어요. Both mean the same thing.
 - Keep the tense of the words that were said: 먹고 싶다고 말했어요 = he said "I want to eat"; 먹고 싶었다고 말했어요 = he said "I wanted to eat."
+- Heard that you can: -(으)ㄹ 수 있다 + -다고 → 볼 수 있다고 들었어요. Heard that it will: -(으)ㄹ 거예요 → -(으)ㄹ 거라고 들었어요 (거 is a noun, so 라고).
 
 Examples:
 
@@ -1323,6 +1335,8 @@ Examples:
 - 긴자 경치가 아름답다고 들었어요. — I heard the scenery in Ginza is beautiful.
 - 친구들은 제가 노래를 잘한다고 했어요. — My friends said I sing well.
 - 아키하바라에 애니메이션 굿즈가 많다고 들었어요. — I heard Akihabara has a lot of anime merchandise.
+- 후지산을 볼 수 있다고 들었는데 날씨가 흐려서 잘 못 봤어요. — I heard you could see Mount Fuji, but it was cloudy, so I couldn't see it well.
+- 하코네에서 후지산을 볼 수 있을 거라고 들었어요. — I heard we'd be able to see Mount Fuji from Hakone.
 
 ### G53 Making nouns: -는 것, -기
 
@@ -1368,6 +1382,32 @@ Examples:
 - 내년에 대런 씨는 뭘 하고 있을까요? — What do you think you'll be doing next year, Darren?
 - 주말에 뭘 하면 좋을까요? — What would be good to do this weekend?
 
+### G71 So …, you wouldn't believe: 얼마나 A/V-(으)ㄴ/는지 몰라요
+
+| Type | Form | Example |
+| --- | --- | --- |
+| verbs, 있다/없다 | 얼마나 V-는지 몰라요 | 얼마나 많이 먹는지, 얼마나 맛있는지 |
+| adjectives with 받침 | 얼마나 A-은지 몰라요 | 얼마나 좋은지 |
+| adjectives without 받침 | 얼마나 A-ㄴ지 몰라요 | 얼마나 기쁜지, 똑똑한지, 유명한지 |
+| past (verbs and adjectives) | 얼마나 -았/었는지 몰라요 | 얼마나 추웠는지, 좋았는지 |
+
+- Meaning: "you wouldn't believe how …", "so … !" It's a strong way to say 정말 or 너무: 정말 놀랐어요 → 얼마나 놀랐는지 몰라요.
+- ㅂ irregular adjectives: ㅂ → 운지: 춥다 → 추운지, 덥다 → 더운지, 맵다 → 매운지, 반갑다 → 반가운지, 아름답다 → 아름다운지, 즐겁다 → 즐거운지.
+- ㄹ stems drop ㄹ: 달다 → 단지, 들다 → 드는지.
+- Put the reason first with -아/어서 (G27): 15시간 비행기를 타서 얼마나 힘들었는지 몰라요.
+- Keep 얼마나! Without it, -는지 몰라요 means "I don't know whether" (G49): 예쁜지 몰라요 = I don't know if she's pretty.
+- 즐거웠는지 is said \[즐거원는지\].
+
+Examples:
+
+- 추수감사절에 손님이 19명이나 와서 얼마나 바빴는지 몰라요. — Nineteen guests came for Thanksgiving, so you wouldn't believe how busy it was.
+- 하코네에서 티셔츠밖에 안 입어서 얼마나 추웠는지 몰라요. — I only wore a T-shirt in Hakone, so I was so cold.
+- 추수감사절에 여자친구하고 가족들이 잘 어울려서 얼마나 좋았는지 몰라요. — My girlfriend and my family got along well at Thanksgiving, so it was so nice.
+- 15시간 비행기를 타서 허리가 얼마나 아팠는지 몰라요. — I was on a plane for 15 hours, so my back hurt so much.
+- 후지산이 얼마나 아름다운지 몰라요. — Mount Fuji is so beautiful.
+- 출퇴근 시간에는 지하철이 얼마나 빠르고 편한지 몰라요. — At rush hour, the subway is so fast and convenient.
+- 요즘 저는 얼마나 공부를 많이 하는지 몰라요. — You wouldn't believe how much I'm studying these days.
+
 ### Unit 8 self-test
 
 Cover the Answer column. Say each sentence in Korean, then check.
@@ -1396,6 +1436,9 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 20 | I said the clothes were really comfortable. | 저는 옷이 정말 편하다고 말했어요. | G52 |
 | 21 | My girlfriend said it was a relief. | 여자친구가 다행이라고 말했어요. | G52 |
 | 22 | I was worried about where to go. | 어디에 갈지 걱정됐어요. | G49 |
+| 23 | Nineteen guests came for Thanksgiving, so I was so busy. | 추수감사절에 손님이 19명이나 와서 얼마나 바빴는지 몰라요. | G71 |
+| 24 | Mount Fuji is so beautiful. | 후지산이 얼마나 아름다운지 몰라요. | G71 |
+| 25 | I heard you could see Mount Fuji, but it was cloudy, so I couldn't see it well. | 후지산을 볼 수 있다고 들었는데 날씨가 흐려서 잘 못 봤어요. | G52 |
 
 ## Unit 9 · Requests, giving and politeness
 

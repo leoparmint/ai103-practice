@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V36
+## Sets V12–V37
 
 ### V12 Shopping and money
 
@@ -928,3 +928,26 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 식사 · 디저트 | meal · dessert | 식사나 디저트를 먹을 수 있어요 (G7) |
 | 정원 | garden | '긴자 정원'이라고 해요 (a food court in Ginza) |
 | 우베 | ube (purple yam) | 다른 곳에서 우베 디저트를 먹었어요 |
+
+### V37 Mount Fuji, a crowded Tokyo and getting along
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 하루 종일 | all day | 도착한 후에 하루 종일 잤어요 · 하루 = a day |
+| 후지산 | Mount Fuji | 후지산을 볼 수 있다고 들었어요 |
+| 위 ↔ 아래 | top, above ↔ bottom, below | 후지산 위가 잘 안 보였어요 · 하지만 아래는 볼 수 있었어요 |
+| 구름이 많다 | to be very cloudy | 구름 = cloud · 구름이 너무 많아서 잘 안 보였어요 |
+| 잘 안 보이다 | can't be seen well | 보다 = to see · 보이다 = to be seen |
+| 손님 | guest | 추수감사절에 손님이 19명이나 왔어요 |
+| 몇몇 | some, a few | 몇몇 가족은 캐나다에서 왔어요 |
+| 캐나다 | Canada | 캐나다에서 왔어요 |
+| 기쁘다 | to be glad, happy | 기뻐요 · 얼마나 기쁜지 몰라요 |
+| 반갑다 | to be glad (to see someone) | ㅂ irregular: 반가워요 · 만나서 반가워요 |
+| 즐겁다 | to be fun, enjoyable | ㅂ irregular: 즐거워요 · 여행이 정말 즐거웠어요 |
+| 복잡하다 | to be crowded; complicated | 도쿄는 사람이 많아서 복잡하더라고요 |
+| 빠르다 | to be fast | 르 irregular: 빨라요 · 지하철이 빠르고 편해요 |
+| 놀라다 | to be surprised | 갑자기 문이 열려서 정말 놀랐어요 |
+| 갑자기 | suddenly | 갑자기 비가 왔어요 |
+| 드라마 | TV drama | 새로 시작한 드라마가 재미있어요 |
+| 말을 안 듣다 | to not listen, not do what you're told | ㄷ irregular: 안 들어요 · 우리 고양이는 제 말을 안 들어요 |
+| 열심히 | hard, diligently | 열심히 운동해요 · 자격증 시험 공부를 열심히 해요 |

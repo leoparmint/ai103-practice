@@ -182,6 +182,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A174 | \[더러워서\] | 더럽다 → 더러워서 (ㅂ irregular) · V36, G27 |
 | A175 | \[취향\] | taste in style; 입맛 is for food · V36, mix-up 66 |
 | A176 | \[피규어\] | figure (a collectible) · V36 |
+| A177 | \[하루 종일\] | all day · V37 |
+| A178 | \[후지산\] | Mount Fuji · V37 |
+| A179 | \[몇몇\] | some, a few · V37 |
+| A180 | \[안 들어요\] | 말을 안 듣다, ㄷ irregular: 듣 → 들어요 · V37 |
 
 ## Part B answers
 
@@ -361,6 +365,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B172 | \[싶어도\] | -아/어도 = even if (= -더라도) · G32 |
 | B173 | \[갈지\] | -(으)ㄹ지 + 걱정되다 = worried about where · G49 |
 | B174 | \[깨끗해졌어요\] | a state changed: A-아/어지다 · G17 |
+| B175 | \[추웠는지\] | past: 얼마나 -았/었는지 몰라요 · G71 |
+| B176 | \[아름다운지\] | ㅂ irregular: 아름답 → 아름다운지 · G71 |
+| B177 | \[먹는지\] | verbs: 얼마나 -는지 몰라요 · G71 |
+| B178 | \[복잡하더라고요\] | something you noticed: -더라고요 · G48 |
 
 ## Part C answers
 
@@ -436,6 +444,8 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C68 | \[다닌\] | attending a school for years = 학교를 다니다; 학교에 가다 is one trip · V35, mix-up 65 |
 | C69 | \[기다릴\] | 기다리다 = to wait; 기대되다 = to look forward to · V36, mix-up 67 |
 | C70 | \[맛있었던\] | 맛있다 = delicious; 멋있다 = cool, stylish · G12, mix-up 68 |
+| C71 | \[얼마나 예쁜지\] | without 얼마나 it means "I don't know if" · G71, mix-up 69 |
+| C72 | \[사 가지고\] | bought it and brought it along · G66, mix-up 71 |
 
 ## Part D answers
 
@@ -497,6 +507,13 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D54 | \[많이 깨끗해졌어요\] | it changed: A-아/어지다 · G17, mistake 71 |
 | D55 | \[취향\] | 입맛 is only for food · V36, mistake 72 |
 | D56 | \[긴자\] | spelling: Ginza = 긴자 · V35, mistake 73 |
+| D57 | \[비행기를 타서\] | 타다 takes 을/를 · G2, mistake 74 |
+| D58 | \[하루 종일\] | all day = 하루 종일 · V37, mistake 75 |
+| D59 | \[신사에 간\] | 가다 takes 에 for the place · G2, mistake 76 |
+| D60 | \[볼 수 있다고\] | can see = 볼 수 있다, + 다고 · G52, mistake 77 |
+| D61 | \[19명이나\] | the people are the subject; (이)나 = as many as · G63, mistake 78 |
+| D62 | \[사 가지고\] | buy and bring = 사 가지고 오다 · G66, mistake 79 |
+| D63 | \[행복해 보였어요\] | she looked happy, and the story is in the past · G14, mistake 80 |
 
 ## Part E model answers
 

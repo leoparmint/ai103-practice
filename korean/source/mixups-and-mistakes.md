@@ -76,6 +76,9 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 66 | 입맛 / 취향 | taste in food vs taste in style, clothes, music | "Those clothes aren't my taste": 그 옷은 제 (입맛 / 취향)에 안 맞아요. | 취향 | V36 |
 | 67 | 기대되다 / 기다리다 | to look forward to vs to wait | "I won't wait in line": 저는 안 (기대될 / 기다릴) 거예요. | 기다릴 | V36, V1 |
 | 68 | 멋있다 / 맛있다 | cool, stylish vs delicious | "The food court was the most delicious": 긴자 정원이 제일 (멋있었던 / 맛있었던) 것 같아요. | 맛있었던 | V30, G12 |
+| 69 | 얼마나 -는지 몰라요 / -는지 몰라요 | so …, you wouldn't believe how … vs I don't know whether … | "My girlfriend is so pretty": 제 여자친구는 (얼마나 예쁜지 / 예쁜지) 몰라요. | 얼마나 예쁜지 | G71, G49 |
+| 70 | 옷이 잘 어울리다 / N과 잘 어울리다 | to suit you (clothes) vs to get along with people | "My girlfriend got along well with my family": 여자친구가 가족들(이 / 과) 잘 어울렸어요. | 과 | V13, G70 |
+| 71 | 사고 왔어요 / 사 가지고 왔어요 | bought something, then came vs bought it and brought it along | "She bought a pie and brought it": 여자친구가 파이를 (사고 / 사 가지고) 왔어요. | 사 가지고 | G66 |
 
 ## Your recurring mistakes
 
@@ -156,3 +159,10 @@ Each line is a real correction from your lessons. Cover the Say column, read the
 | 71 | 주로 깨끗해요. | 많이 깨끗해졌어요. | it changed after you cleaned: A-아/어지다; 주로 = mostly, usually | G17, V36 |
 | 72 | 그 옷이 입맛에 안 맞아요. | 그 옷은 취향에 안 맞아요. | 입맛 is only for food; for clothes, use 취향 | V36 |
 | 73 | 간자 백화점에서 바지에다가 티셔츠도 샀어요. | 긴자 백화점에서 바지에다가 티셔츠도 샀어요. | spelling (homework): Ginza = 긴자 | V35, G57 |
+| 74 | 열다섯 시간 동안 비행기에서 타서 몸이 피곤했어요. | 열다섯 시간 동안 비행기를 타서 몸이 피곤했어요. | 타다 takes 을/를: 비행기를 타다. Or keep 에서 with another verb: 비행기에서 앉아 있어서 | G2 |
+| 75 | 도착한 후에 다날 잤어요. | 도착한 후에 하루 종일 잤어요. | all day = 하루 종일 | V37 |
+| 76 | 신사 간 후에 아키하바라에서 게임을 했어요. | 신사에 간 후에 아키하바라에서 게임을 했어요. | 가다 takes 에 for the place: 신사에 가다 | G2 |
+| 77 | 후지산을 볼다고 들었는데 | 후지산을 볼 수 있다고 들었는데 | you can see = 볼 수 있다, then add -다고 들었어요 | G33, G52 |
+| 78 | 추수감사절에 19명을 왔어요. | 추수감사절에 우리 집에 19명이나 왔어요. | the people who come are the subject, so no 을; number + (이)나 = as many as. 19명 is said \[열아홉 명\] | G63 |
+| 79 | 여자친구도 오고 파이를 사고 왔어요. | 여자친구도 오고 파이를 사 가지고 왔어요. | bought it and brought it = 사 가지고 오다 | G66 |
+| 80 | 여자친구가 걱정돼 보였는데 가족들이 행복해 해요. | 여자친구가 부담스러워 보였는데 가족들과 잘 어울렸어요. 행복해 보였어요. | teacher's rewrite: keep the whole story in the past; get along with = N과 어울리다 | G14, V13 |

@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-Vocabulary and grammar from every lesson with both teachers through December 1, 2026: 741 words and phrases in 36 sets, 70 grammar points in 10 units, and your most common mix-ups and mistakes, set up so you test yourself first and read second.
+Vocabulary and grammar from every lesson with both teachers through December 3, 2026: 759 words and phrases in 37 sets, 71 grammar points in 10 units, and your most common mix-ups and mistakes, set up so you test yourself first and read second.
 
 ## How to study
 
@@ -67,6 +67,7 @@ Write the date and how many items you missed in each cell (10/9 · 3). If you mi
 | V34 | Japan trip and a full house for Thanksgiving |  |  |  |  |  |
 | V35 | Thanksgiving dinner, Ginza and karaoke |  |  |  |  |  |
 | V36 | Cleaning late and the best and worst of Tokyo |  |  |  |  |  |
+| V37 | Mount Fuji, a crowded Tokyo and getting along |  |  |  |  |  |
 | Unit 1 | Particles and basics (G1–G10, G63, G70) |  |  |  |  |  |
 | Unit 2 | Describing (G11–G19) |  |  |  |  |  |
 | Unit 3 | Time and order (G20–G26, G64) |  |  |  |  |  |
@@ -74,7 +75,7 @@ Write the date and how many items you missed in each cell (10/9 · 3). If you mi
 | Unit 5 | Can, may, must, if (G33–G37, G69) |  |  |  |  |  |
 | Unit 6 | Plans and purpose (G38–G43, G65) |  |  |  |  |  |
 | Unit 7 | Experience and reactions (G44–G48) |  |  |  |  |  |
-| Unit 8 | Inner questions, worries, quoting (G49–G53, G62) |  |  |  |  |  |
+| Unit 8 | Inner questions, worries, quoting (G49–G53, G62, G71) |  |  |  |  |  |
 | Unit 9 | Requests and politeness (G54–G58) |  |  |  |  |  |
 | Unit 10 | Getting things ready and sharing jobs (G67–G68) |  |  |  |  |  |
 | Mix-ups | Look-alike pairs |  |  |  |  |  |
@@ -102,6 +103,7 @@ Write the date and how many items you missed in each cell (10/9 · 3). If you mi
 - Lesson 33 (Nov 25, 2026), \[프리토킹\] 일본 여행, with Sooyoung: 대런-260531 (no homework set). Back from the Japan trip: the long flight, Tokyo, a shrine, Akihabara, Shibuya crowds, a cold day in Hakone, and a house full of family for Thanksgiving. Added V34, new rules and examples in G13 (아쉽게도), G26 (-고 있다 for right now and for clothes) and G45 (plain past vs -(으)ㄴ 적이 있어요), examples in G4, G6, G21, G40 and G53, a new G58 row (취소하다/취소되다), Unit 3 self-test row 17, Unit 7 self-test row 15, mix-ups 61–62 and mistake 68.
 - Lesson 34 (Nov 30, 2026), \[프리토킹\] 일본 여행(2), with Sooyoung: 대런-260531; homework 일본 여행 (five or more handwritten sentences). Thanksgiving dinner for nineteen, a dark evening in Hakone, Ginza's ginkgo trees, cheap pants in a Tokyo department store, and singing '곰 세 마리' at karaoke with high school friends. Added V35, new G70 (N와/과 = N하고), new rules and examples in G4 (counting: noun + number + counter) and G44 (불러 보다), examples in G6, G12, G16, G17, G21, G46, G52 and G64, Unit 1 self-test rows 22–23, mix-ups 63–65 and mistake 69.
 - Lesson 35 (Dec 1, 2026), \[프리토킹\] 일본 여행(3), with Sooyoung: 대런-260531 and homework feedback 대런-숙제-261130.pdf (your 일본 여행 homework); homework 내년에는 어디로 여행가고 싶어요? Cleaning until midnight after working late, and the best, worst, most fun and most delicious parts of the Japan trip (Ginza, Shibuya, Akihabara). Added V36, new rules and examples in G12 (제일 좋았던 곳, -았/었던), G32 (-더라도) and G49 (-(으)ㄹ지 걱정되다), examples in G4, G5, G6, G7, G17, G27 and G52, Unit 2 self-test row 16, Unit 4 self-test row 23, Unit 8 self-test row 22, mix-ups 66–68 and mistakes 70–73.
+- Dec 3, 2026 lesson, 대런\_얼마나\_ㄴ지 몰라요.pdf (teacher's folder): your 도쿄 homework sentences with corrections (the long flight, Mount Fuji hidden by clouds, a cold day in Hakone, nineteen guests at Thanksgiving), then 얼마나 -는지 몰라요 and -더라고요 practice from 세종한국어 회화 익힘책 4-1 p.42. Added V37, new G71 (얼마나 A/V-(으)ㄴ/는지 몰라요), new rules and examples in G48 (-더라고요 for trip discoveries, \[만터라고요\]), G52 (볼 수 있다고 / 볼 수 있을 거라고 들었어요) and G66 (사 가지고 오다), examples in G6, G14, G28, G46 and G63, Unit 7 self-test row 16, Unit 8 self-test rows 23–25, mix-ups 69–71 and mistakes 74–80.
 
 ## Sources
 
