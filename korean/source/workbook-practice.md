@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-503 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
+514 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
 
 ## How to use this workbook
 
@@ -10,10 +10,10 @@ Do one part per session, closed-book, and check it the moment you finish.
 
 | Part | What you do | Items | Time |
 | --- | --- | --- | --- |
-| A | Vocabulary in context: write the Korean word from an English cue | 180 | about 20 min |
-| B | Grammar forms: put the base word into the right form | 178 | about 25 min |
-| C | Mixed review: choose the pattern yourself | 72 | about 10 min |
-| D | Fix the mistake: correct the part in \[brackets\] | 63 | about 10 min |
+| A | Vocabulary in context: write the Korean word from an English cue | 184 | about 20 min |
+| B | Grammar forms: put the base word into the right form | 182 | about 25 min |
+| C | Mixed review: choose the pattern yourself | 74 | about 10 min |
+| D | Fix the mistake: correct the part in \[brackets\] | 64 | about 10 min |
 | E | Your turn: finish sentences about your own life | 10 | about 15 min |
 
 1. **Close the notes.** Write in pencil or on a separate sheet so you can redo the workbook later.
@@ -121,7 +121,7 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A47 | 바다에서 수영할 때 물이 너무 ＿＿＿＿＿. (was cold to the touch) |
 | A48 | 길이 ＿＿＿＿＿ 조심하세요. (slippery, + so) |
 
-## Part A · Vocabulary in context (V9–V37)
+## Part A · Vocabulary in context (V9–V38)
 
 ### V9 Home, chores and repairs
 
@@ -399,6 +399,15 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A178 | 날씨가 흐려서 ＿＿＿＿＿이 잘 안 보였어요. (Mount Fuji) |
 | A179 | ＿＿＿＿＿ 가족은 캐나다에서 왔어요. (some, a few) |
 | A180 | 우리 고양이는 제 말을 정말 ＿＿＿＿＿. (doesn't listen) |
+
+### V38 A bright living room and a trip to Lake Tahoe
+
+| # | Fill in the blank |
+| --- | --- |
+| A181 | 제 집은 보통 ＿＿＿＿＿. 근데 요즘에는 깨끗해요. (messy) |
+| A182 | 거실이 조금 어두워요. 햇빛이 잘 안 ＿＿＿＿＿. (comes in) |
+| A183 | 봄에는 ＿＿＿＿＿가 많아서 타호 호수가 흐려요. (pollen) |
+| A184 | 집에 ＿＿＿＿＿이 너무 많아요. 옷이 제일 많아요. (stuff, things) |
 
 ## Part B · Grammar forms (Units 1–3)
 
@@ -736,6 +745,15 @@ Put the word in parentheses into the form the sentence needs; the English says w
 | B177 | 제 친구는 얼마나 많이 ＿＿＿＿＿ 몰라요. (먹다) |
 | B178 | 도쿄는 사람이 많아서 ＿＿＿＿＿. (복잡하다: I noticed) |
 
+### Lesson 36
+
+| # | Fill in the blank |
+| --- | --- |
+| B179 | 창문이 커서 경치를 ＿＿＿＿＿ 좋아요. (구경하다) |
+| B180 | 공원이 조금 작지만 ＿＿＿＿＿ 좋아요. (산책하다) |
+| B181 | 주말에 여자친구하고 게임을 했는데 ＿＿＿＿＿ 어려웠어요. (재밌다: but, past) |
+| B182 | 타호 호수에 여름에 ＿＿＿＿＿ 좋아요. (가다: if) |
+
 ## Part C · Mixed review
 
 No pattern names here. Read the whole sentence, decide which pattern fits, then write the form. Look-alike patterns are mixed on purpose.
@@ -814,6 +832,8 @@ No pattern names here. Read the whole sentence, decide which pattern fits, then 
 | C70 | (The food) 긴자 정원이 제일 ＿＿＿＿＿ 것 같아요. (멋있었던 or 맛있었던) |
 | C71 | (She is so pretty) 제 여자친구는 ＿＿＿＿＿ 몰라요. (얼마나 예쁜지 or 예쁜지) |
 | C72 | (Bought it and brought it) 여자친구가 파이를 ＿＿＿＿＿ 왔어요. (사고 or 사 가지고) |
+| C73 | (Good for walks) 집 근처 공원은 ＿＿＿＿＿. (산책하기가 좋아요 or 산책하는 것을 좋아해요) |
+| C74 | (A narrow road) 이 길은 너무 ＿＿＿＿＿. (짧아요 or 좁아요) |
 
 ## Part D · Fix the mistake
 
@@ -884,6 +904,7 @@ Each sentence has one mistake, shown in \[brackets\]. Write the correct form in 
 | D61 | 추수감사절에 우리 집에 \[19명을\] 왔어요. (as many as 19 people) | ＿＿＿＿＿ |
 | D62 | 여자친구도 오고 파이를 \[사고\] 왔어요. (bought it and brought it) | ＿＿＿＿＿ |
 | D63 | 여자친구가 부담스러워 보였는데 가족들과 잘 어울렸어요. \[행복해 해요\]. (she looked happy) | ＿＿＿＿＿ |
+| D64 | 내년에 \[터호 호수\]에 가고 싶어요. (Lake Tahoe) | ＿＿＿＿＿ |
 
 ## Part E · Your turn
 

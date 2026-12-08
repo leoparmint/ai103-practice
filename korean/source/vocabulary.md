@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V37
+## Sets V12–V38
 
 ### V12 Shopping and money
 
@@ -951,3 +951,26 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 드라마 | TV drama | 새로 시작한 드라마가 재미있어요 |
 | 말을 안 듣다 | to not listen, not do what you're told | ㄷ irregular: 안 들어요 · 우리 고양이는 제 말을 안 들어요 |
 | 열심히 | hard, diligently | 열심히 운동해요 · 자격증 시험 공부를 열심히 해요 |
+
+### V38 A bright living room and a trip to Lake Tahoe
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 교실 | classroom | 거실 = living room · 교실 = classroom |
+| 지저분하다 | to be messy, untidy | 제 집은 보통 지저분해요 · ≈ 더럽다 (V36) |
+| 좁다 ↔ 넓다 | to be narrow, cramped ↔ spacious | 집이 넓어요? 좁아요? · 넓다 (V27) |
+| 짧다 | to be short (length) | 작다 = small · 좁다 = narrow · 짧다 = short |
+| 성격이 밝다 ↔ 어둡다 | to have a cheerful ↔ gloomy personality | 대학교에 간 후에 제 성격이 더 밝아졌어요 |
+| 햇빛이 들어오다 | sunlight comes in | 들어오다 = to come in · 거실에 햇빛이 잘 안 들어와요 |
+| 크기 | size | 보통 미국 집 크기예요 |
+| 짐 | luggage; stuff, things | 짐이 많다 ↔ 짐이 적다 · 집에 짐이 너무 많아요 |
+| 옷장 | wardrobe, closet | 옷장에 옷이 너무 많아요 |
+| 식료품 가게 | grocery store | 집 근처에 식료품 가게가 있어요 |
+| 근처 | nearby, the area near | 집 근처에 공원이 있어요 |
+| 과일 | fruit | 과일을 사기가 좋아요 (G72) |
+| 산책하다 | to take a walk | 공원이 작지만 산책하기가 좋아요 |
+| 게임(을) 하다 | to play a (video) game | 주말에 여자친구하고 게임을 했어요 |
+| 꽃가루 | pollen | 봄에는 꽃가루가 많아요 |
+| 온도 | temperature | 캘리포니아는 여름에도 온도가 괜찮아요 |
+| 타호 호수 | Lake Tahoe | 타호 호수는 캘리포니아에 있어요 |
+| 처음이다 | to be the first time | 타호 호수에 가 본 적이 없어요. 처음이에요 · 처음으로 (V15) |

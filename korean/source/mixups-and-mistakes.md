@@ -79,6 +79,8 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 69 | 얼마나 -는지 몰라요 / -는지 몰라요 | so …, you wouldn't believe how … vs I don't know whether … | "My girlfriend is so pretty": 제 여자친구는 (얼마나 예쁜지 / 예쁜지) 몰라요. | 얼마나 예쁜지 | G71, G49 |
 | 70 | 옷이 잘 어울리다 / N과 잘 어울리다 | to suit you (clothes) vs to get along with people | "My girlfriend got along well with my family": 여자친구가 가족들(이 / 과) 잘 어울렸어요. | 과 | V13, G70 |
 | 71 | 사고 왔어요 / 사 가지고 왔어요 | bought something, then came vs bought it and brought it along | "She bought a pie and brought it": 여자친구가 파이를 (사고 / 사 가지고) 왔어요. | 사 가지고 | G66 |
+| 72 | 산책하기가 좋아요 / 산책하는 것을 좋아해요 | it's a good place or time for doing it vs I like doing it | "The park near my house is good for walks": 집 근처 공원은 (산책하기가 좋아요 / 산책하는 것을 좋아해요). | 산책하기가 좋아요 | G72, G53 |
+| 73 | 작다 / 좁다 / 짧다 | small (size) vs narrow, cramped (space) vs short (length) | "The road is narrow": 길이 (짧아요 / 좁아요). | 좁아요 | V38, V35 |
 
 ## Your recurring mistakes
 
@@ -166,3 +168,4 @@ Each line is a real correction from your lessons. Cover the Say column, read the
 | 78 | 추수감사절에 19명을 왔어요. | 추수감사절에 우리 집에 19명이나 왔어요. | the people who come are the subject, so no 을; number + (이)나 = as many as. 19명 is said \[열아홉 명\] | G63 |
 | 79 | 여자친구도 오고 파이를 사고 왔어요. | 여자친구도 오고 파이를 사 가지고 왔어요. | bought it and brought it = 사 가지고 오다 | G66 |
 | 80 | 여자친구가 걱정돼 보였는데 가족들이 행복해 해요. | 여자친구가 부담스러워 보였는데 가족들과 잘 어울렸어요. 행복해 보였어요. | teacher's rewrite: keep the whole story in the past; get along with = N과 어울리다 | G14, V13 |
+| 81 | 내년에 터호 호수에 가고 싶어요. | 내년에 타호 호수에 가고 싶어요. | spelling: Lake Tahoe = 타호 호수 (the teacher wrote 타호) | V38 |

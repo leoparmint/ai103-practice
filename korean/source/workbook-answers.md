@@ -186,6 +186,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A178 | \[후지산\] | Mount Fuji · V37 |
 | A179 | \[몇몇\] | some, a few · V37 |
 | A180 | \[안 들어요\] | 말을 안 듣다, ㄷ irregular: 듣 → 들어요 · V37 |
+| A181 | \[지저분해요\] | 지저분하다 = messy, untidy · V38 |
+| A182 | \[들어와요\] | 햇빛이 들어오다 = sunlight comes in · V38 |
+| A183 | \[꽃가루\] | pollen · V38 |
+| A184 | \[짐\] | 짐 = stuff, things; also luggage · V38 |
 
 ## Part B answers
 
@@ -369,6 +373,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B176 | \[아름다운지\] | ㅂ irregular: 아름답 → 아름다운지 · G71 |
 | B177 | \[먹는지\] | verbs: 얼마나 -는지 몰라요 · G71 |
 | B178 | \[복잡하더라고요\] | something you noticed: -더라고요 · G48 |
+| B179 | \[구경하기가\] | 창문이 커서 + V-기가 좋다 = good for doing it · G72 |
+| B180 | \[산책하기가\] | V-기가 좋다 = good for doing it · G72 |
+| B181 | \[재밌었지만\] | past on both sides of -지만 · G31 |
+| B182 | \[가면\] | -(으)면 좋아요 = it's good if you … · G37 |
 
 ## Part C answers
 
@@ -446,6 +454,8 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C70 | \[맛있었던\] | 맛있다 = delicious; 멋있다 = cool, stylish · G12, mix-up 68 |
 | C71 | \[얼마나 예쁜지\] | without 얼마나 it means "I don't know if" · G71, mix-up 69 |
 | C72 | \[사 가지고\] | bought it and brought it along · G66, mix-up 71 |
+| C73 | \[산책하기가 좋아요\] | a good place for walks = -기가 좋다; -는 것을 좋아하다 = I like doing it · G72, mix-up 72 |
+| C74 | \[좁아요\] | narrow = 좁다; 짧다 = short (length) · V38, mix-up 73 |
 
 ## Part D answers
 
@@ -514,6 +524,7 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D61 | \[19명이나\] | the people are the subject; (이)나 = as many as · G63, mistake 78 |
 | D62 | \[사 가지고\] | buy and bring = 사 가지고 오다 · G66, mistake 79 |
 | D63 | \[행복해 보였어요\] | she looked happy, and the story is in the past · G14, mistake 80 |
+| D64 | \[타호 호수\] | spelling: Lake Tahoe = 타호 호수 · V38, mistake 81 |
 
 ## Part E model answers
 

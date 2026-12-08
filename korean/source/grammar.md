@@ -116,6 +116,7 @@ Examples:
 - 일본에서 '아리가토 고자이마스'만 말했어요. — In Japan I only said "arigato gozaimasu."
 - 백화점에도 사람이 많아요. — The department store is crowded too.
 - 하코네에서 저는 티셔츠밖에 안 입었어요. 그런데 날씨가 너무 추워서 힘들었어요. — In Hakone I only wore a T-shirt. But it was so cold that it was hard.
+- (teacher) 주말에 게임만 했어요? 아니요, 어제 아침에 일도 했어요. — Did you only play games this weekend? No, I also worked yesterday morning.
 
 ### G7 Or: N(이)나 · V-거나
 
@@ -172,6 +173,7 @@ Examples:
 - 오디세이는 제가 제일 좋아하는 영화예요. — The Odyssey is my favorite movie.
 - 물건을 살 때 퀄리티를 가장 중요하게 봐요. — When I buy things, quality matters most to me.
 - 저보다 여자친구가 피클볼을 더 잘해요. — My girlfriend is better at pickleball than me.
+- (teacher) 봄보다 여름이 더 좋아요. 봄에는 꽃가루가 많아요. — Summer is better than spring. There's a lot of pollen in spring.
 
 ### G10 Negatives: 안, 못, 하나도, 아무것도
 
@@ -405,6 +407,7 @@ Examples:
 - 한국 친구를 자주 만나다 보면 한국어를 더 잘하게 돼요. — If you meet Korean friends often, you get better at Korean.
 - 하늘이 어두워져서 호텔에 가고 싶었어요. — The sky got dark, so I wanted to go to the hotel.
 - 늦게까지 청소를 해서 집이 많이 깨끗해졌어요. — I cleaned until late, so the house got a lot cleaner. (see mistake 71)
+- 어렸을 때 제 성격이 어두웠어요. 근데 대학교에 간 후에 더 밝아졌어요. — When I was young I was gloomy. But after I went to college, I got more cheerful.
 
 ### G18 Other people's feelings and wishes
 
@@ -703,6 +706,7 @@ Examples:
 - 매운 음식을 먹기는 하지만 아주 매운 음식은 잘 못 먹어요. — I do eat spicy food, but I can't really handle very spicy food.
 - 우리 회사는 월급을 많이 주기는 하지만 일이 많아서 힘들어요. — My company does pay well, but there's so much work that it's hard.
 - 3D 프린터를 사고 싶었지만 결국 사지 않았어요. — I wanted to buy a 3D printer, but in the end I didn't.
+- (teacher) 주말에 여자친구하고 게임을 했는데 재밌었지만 어려웠어요. — This weekend I played a game with my girlfriend; it was fun, but it was hard. (past on both sides: 재밌었지만 … 어려웠어요)
 
 ### G32 Even if: -아/어도, 아무리 -아/어도
 
@@ -873,6 +877,7 @@ Examples:
 - 만약에 비가 안 왔으면 산책했을 거예요. 그런데 비가 와서 못 했어요. — If it hadn't rained, I'd have gone for a walk. But it rained, so I couldn't.
 - 돈과 시간이 충분하다면 스쿠버다이빙을 배우고 싶어요. — If I had enough money and time, I'd like to learn scuba diving.
 - 비가 오면 집에서 빵을 만들어요. — If it rains, I bake bread at home. (오다 → 오면, not 올면)
+- (teacher) 타호 호수에 여름에 가면 좋아요. — It's good to go to Lake Tahoe in summer.
 
 ### G69 If you keep doing it: V-다(가) 보면
 
@@ -1126,6 +1131,7 @@ Examples:
 - 한국에 가 본 적이 없어요. — I've never been to Korea.
 - 친구가 무리한 부탁을 해서 거절한 적이 있어요? — Have you ever turned a friend down because they asked too big a favor?
 - (teacher) 바다에서 낚시를 해 본 적 있어요? 아니요, 없어요. — Have you ever fished in the ocean? No, I haven't.
+- 타호 호수에 가 본 적이 없어요. 처음이에요. — I've never been to Lake Tahoe. It'll be my first time.
 - 도쿄에서 푹신푹신한 팬케이크를 먹었어요. 전에도 먹은 적이 있어요. — I had fluffy pancakes in Tokyo. I've had them before, too.
 
 ### G46 I hope: -았/었으면 좋겠다
@@ -1337,6 +1343,7 @@ Examples:
 - 아키하바라에 애니메이션 굿즈가 많다고 들었어요. — I heard Akihabara has a lot of anime merchandise.
 - 후지산을 볼 수 있다고 들었는데 날씨가 흐려서 잘 못 봤어요. — I heard you could see Mount Fuji, but it was cloudy, so I couldn't see it well.
 - 하코네에서 후지산을 볼 수 있을 거라고 들었어요. — I heard we'd be able to see Mount Fuji from Hakone.
+- 여자친구가 봄에는 꽃가루 때문에 타호 호수가 흐리다고 했어요. — My girlfriend said Lake Tahoe is hazy in spring because of the pollen.
 
 ### G53 Making nouns: -는 것, -기
 
@@ -1408,6 +1415,24 @@ Examples:
 - 출퇴근 시간에는 지하철이 얼마나 빠르고 편한지 몰라요. — At rush hour, the subway is so fast and convenient.
 - 요즘 저는 얼마나 공부를 많이 하는지 몰라요. — You wouldn't believe how much I'm studying these days.
 
+### G72 Good for doing it: V-기(가) 좋다
+
+- Form: verb stem + -기가 좋다. In speech 가 often drops: 산책하기 좋아요. Past: -기가 좋았어요.
+- Meaning: a place, thing or time makes the action easy or nice to do: "it's good for V-ing", "it's easy to V".
+- The reason usually comes first with -아/어서 (G27): 창문이 커서 경치를 구경하기가 좋아요.
+- Before a noun: V-기 좋은 N = an N that's good for V-ing: 산책하기 좋은 공원.
+- It is not the same as liking it: 산책하는 것을 좋아해요 = I like walking (G53). 산책하기가 좋아요 = it's a good place for walks. See mix-up 72.
+- Close to V-기 쉽다 (G53): 피클볼은 배우기 쉬워요 = pickleball is easy to learn.
+
+Examples:
+
+- (teacher) 와, 창문이 정말 커요! 네, 그래서 경치를 구경하기가 좋아요. — Wow, the window is really big! Yes, so it's great for looking at the view.
+- (teacher) 집 근처에 공원이 있어요? 네, 있어요. 조금 작지만 산책하기가 좋아요. — Is there a park near your house? Yes. It's a little small, but it's good for walks.
+- 제 집 근처에 식료품 가게가 있어요. 그래서 과일을 사기가 좋아요. — There's a grocery store near my house, so it's easy to buy fruit.
+- 여자친구 집은 애틀랜타에 있어서 한국 음식을 먹기가 좋아요. — My girlfriend lives in Atlanta, so it's easy to eat Korean food there.
+- 앨라투나 호수는 집에서 가까워서 낚시하기가 좋아요. — Lake Allatoona is close to my house, so it's great for fishing.
+- 타호 호수는 여름에 온도가 괜찮아서 여행하기 좋아요. — Lake Tahoe has nice temperatures in summer, so it's a good time to go.
+
 ### Unit 8 self-test
 
 Cover the Answer column. Say each sentence in Korean, then check.
@@ -1439,6 +1464,8 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 23 | Nineteen guests came for Thanksgiving, so I was so busy. | 추수감사절에 손님이 19명이나 와서 얼마나 바빴는지 몰라요. | G71 |
 | 24 | Mount Fuji is so beautiful. | 후지산이 얼마나 아름다운지 몰라요. | G71 |
 | 25 | I heard you could see Mount Fuji, but it was cloudy, so I couldn't see it well. | 후지산을 볼 수 있다고 들었는데 날씨가 흐려서 잘 못 봤어요. | G52 |
+| 26 | The window is big, so it's great for looking at the view. | 창문이 커서 경치를 구경하기가 좋아요. | G72 |
+| 27 | There's a grocery store near my house, so it's easy to buy fruit. | 집 근처에 식료품 가게가 있어서 과일을 사기가 좋아요. | G72 |
 
 ## Unit 9 · Requests, giving and politeness
 
