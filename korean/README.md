@@ -44,10 +44,10 @@ The theme menu (top right) has 13 popular dark themes: Dracula (the default, sam
 
 ## Refreshing
 
-The scheduled update does this after it adds a lesson to the docs:
+The scheduled "Korean study site publish" task does this on lesson nights, about 40 minutes after the docs update adds a lesson:
 
 1. Export the six tabs with the Claude Docs `export` tool (format: markdown)
-2. `python3 korean/tools/save_exports.py` writes those exports to `source/`
+2. `python3 korean/tools/save_exports.py` writes those exports to `source/`. It reads them from the session's transcript, whether the export tool put the Markdown inside its result or saved it to a tool-results file, and only counts exports from the last 12 hours (`python3 korean/tools/test_save_exports.py` covers both shapes)
 3. `python3 korean/tools/build.py` rebuilds `deck.json` and `notes.html` (it writes nothing if a table doesn't parse). `python3 korean/tools/build_notes.py` redraws just `notes.html` from the current `deck.json`
 4. Commit and push to `main`; GitHub Pages serves it within a minute or two
 
