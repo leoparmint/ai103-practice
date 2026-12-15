@@ -175,19 +175,28 @@ Examples:
 - 저보다 여자친구가 피클볼을 더 잘해요. — My girlfriend is better at pickleball than me.
 - (teacher) 봄보다 여름이 더 좋아요. 봄에는 꽃가루가 많아요. — Summer is better than spring. There's a lot of pollen in spring.
 
-### G10 Negatives: 안, 못, 하나도, 아무것도
+### G10 Negatives: 안, 못, -지 않다, -지 못하다, 하나도, 아무것도
 
 - 안 + V = V-지 않다 = don't (your choice): 안 먹어요 = 먹지 않아요.
 - 못 + V = V-(으)ㄹ 수 없다 = can't (ability or circumstances): 못 가요 = 갈 수 없어요. 잘 못 + V = not good at.
 - With 하다 verbs, 안 and 못 go right before 하다: 운동을 못 했어요.
 - Not even one: 한 + counter + 도, or 하나도. Nothing: 아무것도 + negative.
 - 못 = couldn't (sick, busy). 안 = didn't (chose not to, 귀찮아서).
+- (teacher) Long forms: A/V-지 않다 = 안 + A/V, and V-지 못하다 = 못 + V. They mean the same; the long form sounds a little more careful. 방이 어둡지 않아요 = 방이 안 어두워요. 하지 못해요 = 못 해요.
+- -지 않다 works with verbs and adjectives (you don't do it, or a state isn't true). -지 못하다 is for verbs: you can't, or it didn't go as planned. Not with adjectives: 어둡지 못해요 ✗. See mix-up 75.
+- Tense and other endings go on 않다 / 못하다: 먹지 않았어요, 하지 못했어요, 살고 싶지 않아요.
+- Before a noun: -지 않은 N: 살고 싶지 않은 집 = a house I don't want to live in.
 
 Examples:
 
 - 아주 매운 음식은 잘 못 먹어요. — I can't really eat very spicy food.
 - 한 마리도 못 잡았어요. 근데 친구는 잡았어요. — I didn't catch a single one, but my friend did.
 - 지난 주말에 아파서 아무것도 못 했어요. — I was sick last weekend, so I couldn't do anything.
+- (teacher) 창문이 정말 커요! 네, 그래서 방이 어둡지 않아요. — The windows are really big! Yes, so the room isn't dark.
+- (teacher) 요리하는 것을 좋아해요? 네, 하지만 요즘은 시간이 없어서 하지 못해요. — Do you like cooking? Yes, but I don't have time these days, so I can't.
+- 파스타를 먹지 않아요. 이탈리안 음식을 좋아하지 않아요. — I don't eat pasta. I don't like Italian food.
+- 타코야키를 먹지 못해요. 식감이 마음에 안 들어요. — I can't eat takoyaki. I don't like the texture.
+- 추운 집에서 살고 싶지 않아요. — I don't want to live in a cold house.
 
 ### G63 As many as: number + (이)나
 
@@ -257,6 +266,8 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 21 | While I live on the island, I'll fish every day. | 무인도에 사는 동안 매일 낚시를 할 거예요. | G5 |
 | 22 | Nineteen people had dinner at my house. | 열아홉 명이 우리 집에서 저녁을 먹었어요. | G4 |
 | 23 | My family came from New York and Boston. | 제 가족은 뉴욕과 보스턴에서 왔어요. | G70 |
+| 24 | My bedroom isn't bright. | 제 침실은 밝지 않아요. | G10 |
+| 25 | I was busy with work, so I couldn't go fishing. | 일이 바빠서 낚시를 가지 못했어요. | G10 |
 
 ## Unit 2 · Describing people and things
 
@@ -1423,6 +1434,8 @@ Examples:
 - Before a noun: V-기 좋은 N = an N that's good for V-ing: 산책하기 좋은 공원.
 - It is not the same as liking it: 산책하는 것을 좋아해요 = I like walking (G53). 산책하기가 좋아요 = it's a good place for walks. See mix-up 72.
 - Close to V-기 쉽다 (G53): 피클볼은 배우기 쉬워요 = pickleball is easy to learn.
+- (teacher's homework fix) -기가 좋다 is about how easy or nice it is to do something. "Good for your health" is N에 좋다: 피클볼은 힘들지만 건강에 좋아요. See mix-up 74.
+- -지만 can come before it: 날씨가 안 좋지만 피클볼 하기가 좋아요 (teacher). The opposite is V-기가 힘들다 / 어렵다: 겨울에는 달리기를 하기가 힘들어요.
 
 Examples:
 
@@ -1432,6 +1445,11 @@ Examples:
 - 여자친구 집은 애틀랜타에 있어서 한국 음식을 먹기가 좋아요. — My girlfriend lives in Atlanta, so it's easy to eat Korean food there.
 - 앨라투나 호수는 집에서 가까워서 낚시하기가 좋아요. — Lake Allatoona is close to my house, so it's great for fishing.
 - 타호 호수는 여름에 온도가 괜찮아서 여행하기 좋아요. — Lake Tahoe has nice temperatures in summer, so it's a good time to go.
+- 제 침실은 어두워서 영화를 보기가 좋아요. — My bedroom is dark, so it's great for watching movies.
+- 앨라투나 호수는 조용해서 낚시하기가 좋아요. — Lake Allatoona is quiet, so it's great for fishing.
+- 헬스장이 밝고 깨끗해서 운동하기가 좋아요. — The gym is bright and clean, so it's a nice place to work out.
+- 조지아는 겨울에 날씨가 추워서 달리기를 하기가 힘들어요. — In Georgia it's cold in winter, so it's hard to go running.
+- (teacher) 피클볼은 힘들지만 건강에 좋아요. 날씨가 안 좋지만 피클볼 하기가 좋아요. — Pickleball is tiring, but it's good for your health. The weather isn't nice, but it's a good day for pickleball.
 
 ### Unit 8 self-test
 
@@ -1466,6 +1484,8 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 25 | I heard you could see Mount Fuji, but it was cloudy, so I couldn't see it well. | 후지산을 볼 수 있다고 들었는데 날씨가 흐려서 잘 못 봤어요. | G52 |
 | 26 | The window is big, so it's great for looking at the view. | 창문이 커서 경치를 구경하기가 좋아요. | G72 |
 | 27 | There's a grocery store near my house, so it's easy to buy fruit. | 집 근처에 식료품 가게가 있어서 과일을 사기가 좋아요. | G72 |
+| 28 | The gym is bright and clean, so it's a nice place to work out. | 헬스장이 밝고 깨끗해서 운동하기가 좋아요. | G72 |
+| 29 | Pickleball is tiring, but it's good for your health. | 피클볼은 힘들지만 건강에 좋아요. | G72 |
 
 ## Unit 9 · Requests, giving and politeness
 

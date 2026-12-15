@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V38
+## Sets V12–V39
 
 ### V12 Shopping and money
 
@@ -974,3 +974,26 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 온도 | temperature | 캘리포니아는 여름에도 온도가 괜찮아요 |
 | 타호 호수 | Lake Tahoe | 타호 호수는 캘리포니아에 있어요 |
 | 처음이다 | to be the first time | 타호 호수에 가 본 적이 없어요. 처음이에요 · 처음으로 (V15) |
+
+### V39 A thriller night, food you can't eat and the home you want
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 제목 | title | 영화 제목이 '곤 걸'이에요 |
+| 스릴러 영화 | thriller (movie) | 미스터리한 느낌의 스릴러 영화예요 · 공포 영화 = horror movie |
+| 미스터리하다 | to be mysterious | 미스터리한 느낌 (the teacher's board spelling was 미스테리) |
+| 로맨스 | romance | 주로 미스터리한 느낌인데 로맨스도 조금 있어요 |
+| 주인공 | main character | 부부가 주인공이에요 |
+| 부부 · 남편 · 아내 | married couple · husband · wife | 남편하고 아내 = 부부 |
+| 거짓말(을) 하다 | to lie | 거짓말 = a lie |
+| -(으)ㄴ 척(을) 하다 | to pretend (to have done) | 아내가 납치당한 척을 해요 · 납치(를) 당하다 = to be kidnapped |
+| 죽이다 | to kill | 죽다 = to die · 사람들은 남편이 아내를 죽였다고 생각해요 (G52) |
+| 감독 | (film) director | 박찬욱 감독의 '헤어질 결심'을 추천해요 |
+| 엔딩 | ending (of a movie) | 재밌었는데 엔딩을 이해할 수 없었어요 |
+| 식감 | texture (of food) | 타코야키의 식감이 마음에 안 들어요 |
+| 속 | the inside, filling | 타코야키의 속이 안 익은 것 같아요 · 익다 (V26) |
+| 주방 | kitchen | 주방이 깨끗한 집에서 살고 싶어요 |
+| 화장실 | bathroom | 화장실이 더러운 집에서 살고 싶지 않아요 (G10) |
+| 침실 | bedroom | 제 침실은 어두워서 영화를 보기가 좋아요 (G72) |
+| 시장 | market | 근처에 시장이 있는 집 = 시장이 가까운 집 · 벼룩시장 (V12) |
+| 건강에 좋다 | to be good for your health | 피클볼은 힘들지만 건강에 좋아요 · not -기가 좋다 (mix-up 74) |

@@ -81,6 +81,8 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 71 | 사고 왔어요 / 사 가지고 왔어요 | bought something, then came vs bought it and brought it along | "She bought a pie and brought it": 여자친구가 파이를 (사고 / 사 가지고) 왔어요. | 사 가지고 | G66 |
 | 72 | 산책하기가 좋아요 / 산책하는 것을 좋아해요 | it's a good place or time for doing it vs I like doing it | "The park near my house is good for walks": 집 근처 공원은 (산책하기가 좋아요 / 산책하는 것을 좋아해요). | 산책하기가 좋아요 | G72, G53 |
 | 73 | 작다 / 좁다 / 짧다 | small (size) vs narrow, cramped (space) vs short (length) | "The road is narrow": 길이 (짧아요 / 좁아요). | 좁아요 | V38, V35 |
+| 74 | 운동하기가 좋아요 / 건강에 좋아요 | it's a good place or time for doing it vs it's good for (your health) | "Pickleball is tiring, but it's good for your health": 피클볼은 힘들지만 (건강해지기가 좋아요 / 건강에 좋아요). | 건강에 좋아요 | G72, V39 |
+| 75 | -지 않아요 / -지 못해요 | not (verbs and adjectives) vs can't (verbs only) | "My room isn't dark": 제 방은 (어둡지 않아요 / 어둡지 못해요). | 어둡지 않아요 | G10 |
 
 ## Your recurring mistakes
 
@@ -169,3 +171,8 @@ Each line is a real correction from your lessons. Cover the Say column, read the
 | 79 | 여자친구도 오고 파이를 사고 왔어요. | 여자친구도 오고 파이를 사 가지고 왔어요. | bought it and brought it = 사 가지고 오다 | G66 |
 | 80 | 여자친구가 걱정돼 보였는데 가족들이 행복해 해요. | 여자친구가 부담스러워 보였는데 가족들과 잘 어울렸어요. 행복해 보였어요. | teacher's rewrite: keep the whole story in the past; get along with = N과 어울리다 | G14, V13 |
 | 81 | 내년에 터호 호수에 가고 싶어요. | 내년에 타호 호수에 가고 싶어요. | spelling: Lake Tahoe = 타호 호수 (the teacher wrote 타호) | V38 |
+| 82 | 앨라투나 후수는 조용해서 낚시하기가 좋아요. | 앨라투나 호수는 조용해서 낚시하기가 좋아요. | spelling: lake = 호수 (호, not 후) | V6 |
+| 83 | 앨라투나 호수는 조응해서 낚시하기가 좋아요. | 앨라투나 호수는 조용해서 낚시하기가 좋아요. | spelling: quiet = 조용하다 (용, not 응) | V24 |
+| 84 | 피클볼이 힘들는 때 건강해져기가 좋아요. | 피클볼은 힘들지만 건강에 좋아요. | teacher's rewrite: "tiring, but good for you" = -지만; good for your health = 건강에 좋다, not -기가 좋다 | G72, G31 |
+| 85 | 헬스장이 밝하고 깨끗해서 운동하기가 좋아요. | 헬스장이 밝고 깨끗해서 운동하기가 좋아요. | 밝다 is not a 하다 word: 밝 + 고 = 밝고, said \[발꼬\] | V19 |
+| 86 | 조지아는 겨울에 날씨가 주워서 달리기를 하기가 힘들어요. | 조지아는 겨울에 날씨가 추워서 달리기를 하기가 힘들어요. | spelling: 춥다 → 추워서 (ㅊ, not ㅈ) | V8 |

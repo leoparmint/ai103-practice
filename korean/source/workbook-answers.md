@@ -190,6 +190,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A182 | \[들어와요\] | 햇빛이 들어오다 = sunlight comes in · V38 |
 | A183 | \[꽃가루\] | pollen · V38 |
 | A184 | \[짐\] | 짐 = stuff, things; also luggage · V38 |
+| A185 | \[제목\] | 제목 = title · V39 |
+| A186 | \[감독\] | 감독 = (film) director · V39 |
+| A187 | \[식감\] | 식감 = texture of food · V39 |
+| A188 | \[주방\] | 주방 = kitchen · V39 |
 
 ## Part B answers
 
@@ -377,6 +381,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B180 | \[산책하기가\] | V-기가 좋다 = good for doing it · G72 |
 | B181 | \[재밌었지만\] | past on both sides of -지만 · G31 |
 | B182 | \[가면\] | -(으)면 좋아요 = it's good if you … · G37 |
+| B183 | \[어둡지 않아요\] | A-지 않다 = 안 어두워요 · G10 |
+| B184 | \[하지 못해요\] | V-지 못하다 = 못 해요 · G10 |
+| B185 | \[보기가\] | V-기가 좋다 · G72 |
+| B186 | \[싶지 않아요\] | -고 싶지 않다 = don't want to · G10 |
 
 ## Part C answers
 
@@ -456,6 +464,8 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C72 | \[사 가지고\] | bought it and brought it along · G66, mix-up 71 |
 | C73 | \[산책하기가 좋아요\] | a good place for walks = -기가 좋다; -는 것을 좋아하다 = I like doing it · G72, mix-up 72 |
 | C74 | \[좁아요\] | narrow = 좁다; 짧다 = short (length) · V38, mix-up 73 |
+| C75 | \[건강에 좋아요\] | good for your health = 건강에 좋다; -기가 좋다 = good for doing · G72, mix-up 74 |
+| C76 | \[어둡지 않아요\] | -지 못하다 doesn't go with adjectives · G10, mix-up 75 |
 
 ## Part D answers
 
@@ -525,6 +535,11 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D62 | \[사 가지고\] | buy and bring = 사 가지고 오다 · G66, mistake 79 |
 | D63 | \[행복해 보였어요\] | she looked happy, and the story is in the past · G14, mistake 80 |
 | D64 | \[타호 호수\] | spelling: Lake Tahoe = 타호 호수 · V38, mistake 81 |
+| D65 | \[호수\] | spelling: lake = 호수 · V6, mistake 82 |
+| D66 | \[조용해서\] | spelling: quiet = 조용하다 · V24, mistake 83 |
+| D67 | \[피클볼은 힘들지만 건강에 좋아요\] | teacher's rewrite: -지만 + 건강에 좋다 · G72, G31, mistake 84 |
+| D68 | \[밝고\] | 밝 + 고 = 밝고, said like 발꼬 · V19, mistake 85 |
+| D69 | \[추워서\] | 춥다 → 추워서 · V8, mistake 86 |
 
 ## Part E model answers
 
