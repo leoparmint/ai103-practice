@@ -159,6 +159,24 @@ with tempfile.TemporaryDirectory() as tmp:
     code, out = c.run()
     expect(code == 1 and 'MISSING: workbook-answers.md' in out, 'wrong name: reports the tab missing', out)
 
+    # Exports named for the doc and the tab (the tool's naming from mid-December 2026)
+    c = Case(tmp, 'titled')
+    titles = {NOTES: 'Korean Review Notes Vocabulary & Grammar', WORKBOOK: 'Korean Practice Workbook: Fill in the Blanks'}
+    for slug, name, _ in TABS:
+        c.saved(slug, '%s \u2013 %s' % (titles[slug], name), rev=6)
+    code, out = c.run()
+    expect(code == 0, 'doc title in the name: exits 0', out)
+    for slug, name, filename in TABS:
+        expect(c.written(filename) == body_of('%s \u2013 %s' % (titles[slug], name), 6), 'doc title in the name: %s written' % filename)
+
+    # A tab of another name in the same doc is still not taken for one of the six
+    c = Case(tmp, 'other tab')
+    for slug, name, _ in TABS[:-1]:
+        c.saved(slug, name)
+    c.saved(WORKBOOK, 'Korean Practice Workbook \u2013 Old answer key.md')
+    code, out = c.run()
+    expect(code == 1 and 'MISSING: workbook-answers.md' in out, 'other tab: reports the tab missing', out)
+
     # The same tab exported twice: the higher doc revision wins, whichever comes first
     for order in ('old first', 'new first'):
         c = Case(tmp, 'rev ' + order)

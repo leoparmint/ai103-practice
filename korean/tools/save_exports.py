@@ -77,6 +77,18 @@ def candidate_files(projects=None):
     return out
 
 
+def tab_key(slug, name):
+    """The TABS key an export belongs to, or None.
+
+    The export is named for its tab ("Start here.md") or, since December 2026,
+    for the doc and the tab ("Korean Review Notes … – Start here.md").
+    """
+    if (slug, name) in TABS:
+        return (slug, name)
+    tail = re.split(r'\s+[–—-]\s+', name)[-1]
+    return (slug, tail) if (slug, tail) in TABS else None
+
+
 def exports_in_text(text):
     """Yield every export result object embedded in a string."""
     if '"format":"markdown"' not in text:
@@ -191,8 +203,8 @@ def find_exports(projects=None):
                 for obj in exports_in_text(text):
                     data = obj['data']
                     slug = (obj.get('frame') or {}).get('slug', '')
-                    key = (slug, data.get('name', ''))
-                    if key not in TABS:
+                    key = tab_key(slug, data.get('name', ''))
+                    if key is None:
                         continue
                     body, where = inline_body(data), 'inline'
                     if body is None:
