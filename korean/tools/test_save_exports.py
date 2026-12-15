@@ -22,6 +22,9 @@ WORKBOOK = '258d54e8-e09b-4437-8c0e-70851f8278f0'
 TABS = [(NOTES, 'Start here.md', 'start-here.md'), (NOTES, 'Vocabulary.md', 'vocabulary.md'),
         (NOTES, 'Grammar.md', 'grammar.md'), (NOTES, 'Mix-ups & mistakes.md', 'mixups-and-mistakes.md'),
         (WORKBOOK, 'Practice.md', 'workbook-practice.md'), (WORKBOOK, 'Answer key.md', 'workbook-answers.md')]
+TAB_ID = {'Start here.md': 'e57f2a75-0884', 'Vocabulary.md': 'd3a069c3-2ffe', 'Grammar.md': 'ed288258-8046',
+          'Mix-ups & mistakes.md': 'c9846a6c-a193', 'Practice.md': '82f57cf0-8828', 'Answer key.md': '9fe48a70-df73'}
+DOC_TITLE = {NOTES: 'Korean Review Notes Vocabulary & Grammar', WORKBOOK: 'Korean Practice Workbook Fill in the Blanks'}
 PLACEHOLDER = '<the resource content block of this result; the host saves it under a name of its own choosing>'
 failures = []
 
@@ -42,12 +45,19 @@ def result_json(slug, name, rev, body, inline):
                       ensure_ascii=False, separators=(',', ':'))
 
 
-def event(blocks, hours_ago=0):
+def event(blocks, hours_ago=0, call_id='t'):
     """One tool-result event; Claude Code records the blocks twice, as here."""
     content = [{'type': 'text', 'text': b} for b in blocks]
     return json.dumps({'type': 'user', 'timestamp': stamp(hours_ago), 'toolUseResult': content,
-                       'message': {'role': 'user', 'content': [{'type': 'tool_result', 'tool_use_id': 't', 'content': content}]}},
+                       'message': {'role': 'user', 'content': [{'type': 'tool_result', 'tool_use_id': call_id, 'content': content}]}},
                       ensure_ascii=False)
+
+
+def call_event(call_id, doc, tab_id, hours_ago=0):
+    """The export request a result answers, as the transcript records it."""
+    block = {'type': 'tool_use', 'id': call_id, 'name': 'mcp__Claude_Docs__export',
+             'input': {'container': {'kind': 'project', 'id': doc}, 'file': tab_id, 'format': 'markdown'}}
+    return json.dumps({'type': 'assistant', 'timestamp': stamp(hours_ago), 'message': {'role': 'assistant', 'content': [block]}})
 
 
 def saved_line(name, path, server='Claude_Docs'):
@@ -70,15 +80,21 @@ class Case:
     def inline(self, slug, name, rev=1, hours_ago=0, body=None):
         self.lines.append(event([result_json(slug, name, rev, body or body_of(name, rev), True)], hours_ago))
 
-    def saved(self, slug, name, rev=1, hours_ago=0, write=True, wrong_size=False, server='Claude_Docs', as_name=None):
+    def saved(self, slug, name, rev=1, hours_ago=0, write=True, wrong_size=False, server='Claude_Docs', as_name=None,
+              shown=None, call=None):
+        """A result whose Markdown went to a file. shown is the file name the tool reports (default: the
+        tab's own name); call is the tab id the export was requested with, recorded as its own event."""
         body = body_of(name, rev)
         self.n += 1
         path = os.path.join(self.results, 'mcp-%s-blob-%d.md' % (server, self.n))
         if write:
             with open(path, 'w', encoding='utf-8') as f:
                 f.write(body + ('extra' if wrong_size else ''))
-        self.lines.append(event(['<note/>', saved_line(as_name or name, path, server),
-                                 result_json(slug, name, rev, body, False)], hours_ago))
+        call_id = 'toolu_%d' % self.n
+        if call:
+            self.lines.append(call_event(call_id, slug, call, hours_ago))
+        self.lines.append(event(['<note/>', saved_line(as_name or shown or name, path, server),
+                                 result_json(slug, shown or name, rev, body, False)], hours_ago, call_id))
 
     def run(self, transcript=None):
         path = transcript or os.path.join(self.root, '-home-user-repo', 'abc.jsonl')
@@ -197,6 +213,57 @@ with tempfile.TemporaryDirectory() as tmp:
             c.saved(slug, name, rev=8)
     code, out = c.run()
     expect(code == 1 and 'MISSING: start-here.md' in out, "stale: last night's copy of a tab is not used", out)
+
+    # File names with the doc title in front (the tool's naming since mid-December 2026), with the call recorded
+    long_name = lambda slug, name: '%s – %s' % (DOC_TITLE[slug], name)
+    c = Case(tmp, 'long names, by id')
+    for slug, name, _ in TABS:
+        c.saved(slug, name, rev=7, shown=long_name(slug, name), call=TAB_ID[name])
+    code, out = c.run()
+    expect(code == 0 and all(c.written(f) == body_of(n, 7) for _, n, f in TABS), 'long names with calls: all six written', out)
+    expect(out.count('(by tab id') == 6, 'long names with calls: recognised by tab id', out)
+
+    # The same names with no call on record: the tab title after the prefix is enough
+    c = Case(tmp, 'long names, by name')
+    for slug, name, _ in TABS:
+        c.saved(slug, name, rev=7, shown=long_name(slug, name))
+    code, out = c.run()
+    expect(code == 0 and all(c.written(f) == body_of(n, 7) for _, n, f in TABS), 'long names without calls: all six written', out)
+    expect(out.count('(by name') == 6, 'long names without calls: recognised by name', out)
+
+    # A name that says nothing, with the call recorded: still the right tab
+    c = Case(tmp, 'opaque names')
+    for i, (slug, name, _) in enumerate(TABS):
+        c.saved(slug, name, rev=3, shown='export-%d.md' % i, call=TAB_ID[name])
+    code, out = c.run()
+    expect(code == 0 and all(c.written(f) == body_of(n, 3) for _, n, f in TABS), 'opaque names with calls: all six written', out)
+
+    # The call and the name disagree: the tab that was asked for wins
+    c = Case(tmp, 'call beats name')
+    for slug, name, _ in TABS:
+        if name not in ('Vocabulary.md', 'Grammar.md'):
+            c.saved(slug, name, call=TAB_ID[name])
+    c.saved(NOTES, 'Vocabulary.md', shown='Grammar.md', call=TAB_ID['Vocabulary.md'])
+    c.saved(NOTES, 'Grammar.md', shown='Vocabulary.md', call=TAB_ID['Grammar.md'])
+    code, out = c.run()
+    expect(code == 0 and c.written('vocabulary.md') == body_of('Vocabulary.md') and c.written('grammar.md') == body_of('Grammar.md'),
+           'call and name disagree: the requested tab wins', out)
+
+    # A whole-doc name that only ends in a tab's word is not that tab
+    c = Case(tmp, 'whole doc')
+    for slug, name, _ in TABS:
+        if name != 'Grammar.md':
+            c.saved(slug, name)
+    c.saved(NOTES, 'Grammar.md', shown='Korean Review Notes Vocabulary & Grammar.md')
+    code, out = c.run()
+    expect(code == 1 and 'MISSING: grammar.md' in out, 'whole-doc name: not taken for the Grammar tab', out)
+
+    # A call for a tab of the other doc, or an unknown tab id, is not guessed at
+    c = Case(tmp, 'unknown tab')
+    for slug, name, _ in TABS:
+        c.saved(slug, name, call='ffffffff-0000' if name == 'Practice.md' else TAB_ID[name])
+    code, out = c.run()
+    expect(code == 1 and 'MISSING: workbook-practice.md' in out, 'unknown tab id: reports the tab missing', out)
 
     # Old and new shapes side by side
     c = Case(tmp, 'mixed')

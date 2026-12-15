@@ -15,6 +15,12 @@ either way, and writes it under the name build.py expects. Only exports made in
 the last 12 hours count, so a session that publishes night after night never
 falls back to an earlier night's copy of a tab.
 
+A tab is recognised by the tab id its export was requested with: the transcript
+records each export call, and each result names the call it answers. The file
+name in the result is only a fallback, because the tool has changed how it names
+files ("Start here.md", later "Korean Review Notes Vocabulary & Grammar – Start
+here.md").
+
     python3 korean/tools/save_exports.py            # writes korean/source/*.md
     python3 korean/tools/save_exports.py --check    # only lists what it found
     --projects DIR   search DIR for transcripts instead of ~/.claude/projects (tests)
@@ -38,14 +44,16 @@ SRC = os.path.join(os.path.dirname(HERE), 'source')
 
 NOTES = '9945946e-4859-4d07-8ebb-27f3d6f546cd'      # Korean Review Notes
 WORKBOOK = '258d54e8-e09b-4437-8c0e-70851f8278f0'   # Korean Practice Workbook
-TABS = {
-    (NOTES, 'Start here.md'): 'start-here.md',
-    (NOTES, 'Vocabulary.md'): 'vocabulary.md',
-    (NOTES, 'Grammar.md'): 'grammar.md',
-    (NOTES, 'Mix-ups & mistakes.md'): 'mixups-and-mistakes.md',
-    (WORKBOOK, 'Practice.md'): 'workbook-practice.md',
-    (WORKBOOK, 'Answer key.md'): 'workbook-answers.md',
-}
+# (doc, tab id, tab title, the source file build.py reads)
+TABS = [
+    (NOTES, 'e57f2a75-0884', 'Start here', 'start-here.md'),
+    (NOTES, 'd3a069c3-2ffe', 'Vocabulary', 'vocabulary.md'),
+    (NOTES, 'ed288258-8046', 'Grammar', 'grammar.md'),
+    (NOTES, 'c9846a6c-a193', 'Mix-ups & mistakes', 'mixups-and-mistakes.md'),
+    (WORKBOOK, '82f57cf0-8828', 'Practice', 'workbook-practice.md'),
+    (WORKBOOK, '9fe48a70-df73', 'Answer key', 'workbook-answers.md'),
+]
+BY_ID = {(doc, tab): source for doc, tab, _, source in TABS}
 MAX_AGE_HOURS = 12
 # The line a result carries when the host saved the exported file to disk
 SAVED = re.compile(r'\[Resource from [^\]\n]*? at file:///([^\]\s]+)\] Binary content \([^)\n]*\) saved to (/[^\n]*?)\s*(?=\{"verdict"|\n|$)')
@@ -77,16 +85,45 @@ def candidate_files(projects=None):
     return out
 
 
-def tab_key(slug, name):
-    """The TABS key an export belongs to, or None.
+def by_name(doc, name):
+    """The source file for an exported file name: the tab title alone, or after a doc-title prefix."""
+    for tab_doc, _, title, source in TABS:
+        # "Grammar.md" or "… – Grammar.md", but not a whole-doc name that merely ends in the word
+        if tab_doc == doc and re.search(r'(?:^|\s[–—|·-]\s|:\s)' + re.escape(title) + r'\.md$', name or ''):
+            return source
+    return None
 
-    The export is named for its tab ("Start here.md") or, since December 2026,
-    for the doc and the tab ("Korean Review Notes … – Start here.md").
-    """
-    if (slug, name) in TABS:
-        return (slug, name)
-    tail = re.split(r'\s+[–—-]\s+', name)[-1]
-    return (slug, tail) if (slug, tail) in TABS else None
+
+def export_calls(lines):
+    """tool-use id → (doc, tab id) for every Markdown export requested in a transcript."""
+    calls = {}
+    for line in lines:
+        if 'tool_use' not in line or 'markdown' not in line:
+            continue
+        try:
+            event = json.loads(line)
+        except ValueError:
+            continue
+        message = event.get('message') if isinstance(event, dict) else None
+        content = message.get('content') if isinstance(message, dict) else None
+        for block in content if isinstance(content, list) else []:
+            args = block.get('input') if isinstance(block, dict) and block.get('type') == 'tool_use' else None
+            if not isinstance(args, dict) or args.get('format') != 'markdown':
+                continue
+            container = args.get('container')
+            if isinstance(container, dict) and isinstance(args.get('file'), str) and isinstance(block.get('id'), str):
+                calls[block['id']] = (container.get('id'), args['file'])
+    return calls
+
+
+def result_groups(event, when):
+    """(time, strings, tool-use id) for each tool result in a transcript event."""
+    message = event.get('message') if isinstance(event, dict) else None
+    content = message.get('content') if isinstance(message, dict) else None
+    results = [b for b in content if isinstance(b, dict) and b.get('type') == 'tool_result'] if isinstance(content, list) else []
+    if not results:
+        return [(when, list(walk_strings(event)), None)]
+    return [(when, list(walk_strings(b.get('content'))), b.get('tool_use_id')) for b in results]
 
 
 def exports_in_text(text):
@@ -165,7 +202,7 @@ def event_time(event, fallback):
 
 
 def find_exports(projects=None):
-    """(doc, tab name) → ((revision, time exported), Markdown, where it came from)."""
+    """source file → ((revision, time exported), Markdown, where it came from, how the tab was recognised)."""
     best = {}
     cutoff = time.time() - MAX_AGE_HOURS * 3600
     for path in candidate_files(projects):
@@ -179,32 +216,39 @@ def find_exports(projects=None):
         # One group of strings per transcript event: a result and its "saved to" line arrive together.
         # A transcript can span weeks, so each event is dated by its own timestamp, not the file's.
         mtime = os.path.getmtime(path)
-        groups = []
+        groups, calls = [], {}
         if path.endswith('.jsonl'):
-            for line in raw.splitlines():
+            lines = raw.splitlines()
+            calls = export_calls(lines)
+            for line in lines:
                 if 'verdict' not in line:
                     continue
                 try:
                     event = json.loads(line)
                 except ValueError:
-                    groups.append((mtime, [line]))
+                    groups.append((mtime, [line], None))
                     continue
-                groups.append((event_time(event, mtime), list(walk_strings(event))))
+                groups.extend(result_groups(event, event_time(event, mtime)))
         else:
             try:
-                groups.append((mtime, list(walk_strings(json.loads(raw)))))
+                groups.append((mtime, list(walk_strings(json.loads(raw))), None))
             except ValueError:
-                groups.append((mtime, [raw]))
-        for when, texts in groups:
+                groups.append((mtime, [raw], None))
+        for when, texts, call_id in groups:
             if when < cutoff:
                 continue
             saved = [(urllib.parse.unquote(m.group(1)), m.group(2)) for text in texts for m in SAVED.finditer(text)]
             for text in texts:
                 for obj in exports_in_text(text):
                     data = obj['data']
-                    slug = (obj.get('frame') or {}).get('slug', '')
-                    key = tab_key(slug, data.get('name', ''))
-                    if key is None:
+                    doc = (obj.get('frame') or {}).get('slug', '')
+                    call = calls.get(call_id)
+                    if call:
+                        # The tab that was asked for settles it, whatever the file is called
+                        source, how = (BY_ID.get(call) if call[0] == doc else None), 'tab id'
+                    else:
+                        source, how = by_name(doc, data.get('name')), 'name'
+                    if not source:
                         continue
                     body, where = inline_body(data), 'inline'
                     if body is None:
@@ -213,8 +257,8 @@ def find_exports(projects=None):
                             continue
                         body, where = found[0], os.path.basename(found[1])
                     rank = (obj.get('rev', 0), when)
-                    if key not in best or rank >= best[key][0]:
-                        best[key] = (rank, body, where)
+                    if source not in best or rank >= best[source][0]:
+                        best[source] = (rank, body, where, how)
     return best
 
 
@@ -224,20 +268,20 @@ def main(argv=()):
     projects = argv[argv.index('--projects') + 1] if '--projects' in argv else None
     out = os.path.abspath(argv[argv.index('--out') + 1]) if '--out' in argv else SRC
     best = find_exports(projects)
-    missing = [name for key, name in TABS.items() if key not in best]
-    for key, name in TABS.items():
-        if key in best:
-            (rev, _), body, where = best[key]
-            print('found %-28s rev %-4s %6d chars  → %s  (%s)' % (key[1], rev, len(body), name, where))
+    missing = [source for _, _, _, source in TABS if source not in best]
+    for _, _, title, source in TABS:
+        if source in best:
+            (rev, _), body, where, how = best[source]
+            print('found %-20s rev %-4s %6d chars  → %s  (by %s, %s)' % (title, rev, len(body), source, how, where))
     if missing:
         print('MISSING: %s. Export those tabs (Claude Docs export, format markdown) and run this again.'
               % ', '.join(missing))
         return 1
     if not check:
         os.makedirs(out, exist_ok=True)
-        for key, name in TABS.items():
-            with open(os.path.join(out, name), 'w', encoding='utf-8') as f:
-                f.write(best[key][1])
+        for _, _, _, source in TABS:
+            with open(os.path.join(out, source), 'w', encoding='utf-8') as f:
+                f.write(best[source][1])
         print('Wrote %d files to %s' % (len(TABS), os.path.relpath(out)))
     return 0
 
