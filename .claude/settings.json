@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Docs__export",
+      "mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c__export",
+      "Bash(git checkout main)",
+      "Bash(git pull --ff-only origin main)",
+      "Bash(git status)",
+      "Bash(git status *)",
+      "Bash(git log *)",
+      "Bash(git diff *)",
+      "Bash(git add korean)",
+      "Bash(git -c user.name=leoparmint -c user.email=32497587+leoparmint@users.noreply.github.com commit *)",
+      "Bash(git fetch origin main)",
+      "Bash(git rebase origin/main)",
+      "Bash(git push origin HEAD:main)",
+      "Bash(python3 korean/tools/save_exports.py)",
+      "Bash(python3 korean/tools/save_exports.py --check)",
+      "Bash(python3 korean/tools/build.py)",
+      "Bash(gh api 'repos/leoparmint/ai103-practice/commits?per_page=1' *)",
+      "Bash(gh api 'repos/leoparmint/ai103-practice/actions/runs?per_page=1' *)",
+      "Bash(sleep 10)"
+    ]
+  }
+}
