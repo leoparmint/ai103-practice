@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V39
+## Sets V12–V40
 
 ### V12 Shopping and money
 
@@ -997,3 +997,29 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 침실 | bedroom | 제 침실은 어두워서 영화를 보기가 좋아요 (G72) |
 | 시장 | market | 근처에 시장이 있는 집 = 시장이 가까운 집 · 벼룩시장 (V12) |
 | 건강에 좋다 | to be good for your health | 피클볼은 힘들지만 건강에 좋아요 · not -기가 좋다 (mix-up 74) |
+
+### V40 A café, your desk and things on the wall
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 장소 | place | 자주 가는 장소 · 청소 = cleaning (mix-up 76) |
+| 세다 | to be strong (coffee, a drink) | 한국 시장 커피가 너무 세요 |
+| 놓여 있다 | to be placed, be sitting (on something) | 책상에 컴퓨터가 놓여 있어요 (G67) |
+| 걸려 있다 | to be hung up, be hanging | 벽에 그림이 걸려 있어요 (G67) |
+| 책상 | desk | 책상 서랍 (V26) |
+| 벽 | wall | 벽에 달력이 걸려 있어요 |
+| 컴퓨터 · 스피커 · 키보드 | computer · speaker · keyboard | 책상에 컴퓨터하고 스피커하고 키보드가 놓여 있어요 |
+| 그림 · 액자 | picture, painting · picture frame | 벽에 액자가 걸려 있어요 · 그림을 그리다 (V5) |
+| 꽃 · 꽃병 | flower · vase | 테이블에 꽃병이 놓여 있어요 |
+| 조명 | lighting, lamp | 카페 조명이 예뻐요 |
+| 메뉴판 | menu, menu board | 벽에 메뉴판이 걸려 있어요 |
+| 달력 | calendar | 사무실 벽에 달력이 걸려 있어요 |
+| 식물 | plant | 창문 옆에 식물이 있어요 |
+| 접시 | plate | 테이블에 접시가 놓여 있어요 |
+| 커피잔 | coffee cup | 잔 = cup, glass, and the counter for cups (V11) |
+| 의자 · 테이블 | chair · table | 테이블 옆에 의자가 있어요 |
+| 쿠션 · 인형 | cushion · stuffed toy, doll | 의자에 쿠션이 놓여 있어요 |
+| 끝내다 | to finish (something) | 숙제를 아직 끝내지 못했어요 · 끝나다 = it ends (수업이 끝났어요) |
+| 문장 | sentence | 숙제로 문장을 네 개 썼어요 |
+| 맞아요 | That's right. | 한국 날씨가 춥죠? 맞아요. (G48) |
+| 개발하다 | to develop (software) | 개발하는 것이 아주 어렵죠? · 개발자 (V17) |

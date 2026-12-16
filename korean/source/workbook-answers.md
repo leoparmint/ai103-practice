@@ -194,6 +194,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A186 | \[감독\] | 감독 = (film) director · V39 |
 | A187 | \[식감\] | 식감 = texture of food · V39 |
 | A188 | \[주방\] | 주방 = kitchen · V39 |
+| A189 | \[놓여\] | 놓여 있다 = be sitting (on a desk, a table) · V40, G67 |
+| A190 | \[벽\] | 벽 = wall · V40 |
+| A191 | \[세요\] | 세다 = strong (coffee) · V40 |
+| A192 | \[끝내\] | 끝내다 = finish something; 끝나다 = it ends · V40, G10 |
 
 ## Part B answers
 
@@ -385,6 +389,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B184 | \[하지 못해요\] | V-지 못하다 = 못 해요 · G10 |
 | B185 | \[보기가\] | V-기가 좋다 · G72 |
 | B186 | \[싶지 않아요\] | -고 싶지 않다 = don't want to · G10 |
+| B187 | \[운동하면서\] | two actions at once = -(으)면서 · G24 |
+| B188 | \[들으면서\] | 듣다 → 들으면서 (ㄷ irregular) · G24, G19 |
+| B189 | \[넓지요\] | also \[넓죠\]; checking question = -지요? · G48 |
+| B190 | \[걸려 있어요\] | 걸다 → 걸리다 → 걸려 있다 = it's hanging there · G67 |
 
 ## Part C answers
 
@@ -466,6 +474,9 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C74 | \[좁아요\] | narrow = 좁다; 짧다 = short (length) · V38, mix-up 73 |
 | C75 | \[건강에 좋아요\] | good for your health = 건강에 좋다; -기가 좋다 = good for doing · G72, mix-up 74 |
 | C76 | \[어둡지 않아요\] | -지 못하다 doesn't go with adjectives · G10, mix-up 75 |
+| C77 | \[장소\] | 장소 = place; 청소 = cleaning · V40, mix-up 76 |
+| C78 | \[걸려 있어요\] | on a hanger or a wall = 걸려 있다 · G67, mix-up 77 |
+| C79 | \[산책하면서\] | at the same time = -(으)면서; -고 = one, then the next · G24, mix-up 78 |
 
 ## Part D answers
 

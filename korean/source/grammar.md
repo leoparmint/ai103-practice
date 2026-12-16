@@ -559,6 +559,8 @@ Examples:
 - -(으)면서 = two actions at the same time, same subject: 코딩하면서 음악을 들어요. Form: after 받침 -으면서, after a vowel or ㄹ -면서; 듣다 → 들으면서.
 - -다가 = you're in the middle of one action when something else happens, or you switch: 보다가 잤어요 (fell asleep while watching).
 - 운전하면서 음악을 들어요 (both at once) vs 운전하다가 사고가 났어요 (an accident interrupted the drive).
+- (teacher) -(으)면서 goes on verbs. The tense and ending go on the last verb only: 커피를 마시면서 책을 읽고 있어요.
+- Compare -고 (G22), one action and then the next: 커피를 마시고 책을 읽어요 = I drink coffee and then read. 커피를 마시면서 책을 읽어요 = I read while drinking coffee. See mix-up 78.
 
 Examples:
 
@@ -568,6 +570,11 @@ Examples:
 - 말실수를 할까 봐 항상 생각하면서 말을 해요. — I always think while I talk, in case I say something wrong.
 - 저는 퇴근 후에 집에서 밥을 먹고 영화를 보면서 휴식을 취해요. — After work, I eat at home and relax while watching a movie.
 - 저는 낚시를 하면서 휴식을 취했어요. — I relaxed while fishing.
+- (teacher) 저는 지금 커피를 마시면서 책을 읽고 있어요. — Right now I'm reading a book while drinking coffee.
+- (teacher) 시간이 있을 때 보통 공원에서 산책하면서 경치를 구경해요. — When I have time, I usually take a walk in the park and enjoy the view.
+- 한국 시장 커피를 마시면서 음악을 들어요. — I listen to music while drinking coffee from the Korean market.
+- 헬스장에서 운동하면서 음악을 들어요. — I listen to music while working out at the gym.
+- 여자친구를 만났을 때 보통 먹으면서 이야기를 해요. — When I meet my girlfriend, we usually talk while we eat.
 
 ### G25 It's been (time) since: -(으)ㄴ 지 + time + 되다
 
@@ -632,6 +639,8 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 15 | I wear a suit when there's a meeting at work. | 회사에서 회의가 있을 때 정장을 입어요. | G20 |
 | 16 | As soon as I wake up, I look at my phone. | 일어나자마자 핸드폰을 봐요. | G64 |
 | 17 | I was wearing thin clothes, so I was cold. | 얇은 옷을 입고 있어서 추웠어요. | G26 |
+| 18 | I listen to music while working out at the gym. | 헬스장에서 운동하면서 음악을 들어요. | G24 |
+| 19 | Right now I'm reading a book while drinking coffee. | 지금 커피를 마시면서 책을 읽고 있어요. | G24, G26 |
 
 ## Unit 4 · Reasons, background and contrast
 
@@ -1193,6 +1202,8 @@ Examples:
 - Fast: 빠르다 is the adjective (정말 빠르네요); 빨리 is the adverb and needs a verb (정말 빨리 달리네요).
 - -지 않아요? also checks what you think is true ("isn't it?"): 오늘은 일이 많지 않아요? = Aren't you busy today? Answer it like a normal question: 네, 발표를 해야 돼요.
 - -더라고요 is good for telling what you found on a trip: 생각보다 옷이 싸더라고요. 많더라고요 is said \[만터라고요\].
+- (teacher) -지요? form: verb or adjective stem + -지요? (넓지요?, 좋아하지요?). Nouns: after 받침 N이지요? (주말이지요?), after a vowel N지요? (개발자지요?). Past: -았/었지요? (만나기로 했지요?).
+- (teacher) -지요? is often shortened to -죠?: 좋아하지요? = 좋아하죠?, 했지요? = 했죠? Use it when you already think the answer is yes. The answer is often 네, 맞아요. 넓어요 is said \[널버요\].
 
 Examples:
 
@@ -1203,6 +1214,11 @@ Examples:
 - 일본에서 쇼핑을 했는데 생각보다 옷이 싸더라고요. — I went shopping in Japan, and the clothes were cheaper than I expected.
 - 도쿄는 사람이 많더라고요. 그래서 복잡하더라고요. — Tokyo had so many people. So it was really crowded.
 - 너무 오랫동안 앉아 있어서 허리가 아프더라고요. — I sat for so long that my back hurt.
+- (teacher) 우리 토요일에 만나기로 했지요? 네, 토요일 2시에 만나기로 했어요. — We agreed to meet on Saturday, right? Yes, we agreed to meet at 2 on Saturday.
+- 미국은 아주 넓죠? 네, 미국은 아주 넓어요. — America is really big, isn't it? Yes, it's really big.
+- 한국 날씨가 춥죠? 맞아요, 한국 날씨가 추워요. — The weather in Korea is cold, isn't it? That's right, it's cold.
+- 개발하는 것이 아주 어렵죠? 네, 개발하는 것이 아주 어려워요. — Developing software is really hard, isn't it? Yes, it's really hard.
+- '나를 찾아줘'가 재미있죠? 네, 정말 재밌었어요. — Gone Girl is fun, isn't it? Yes, it was really fun.
 
 ### Unit 7 self-test
 
@@ -1226,6 +1242,8 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 14 | I almost got to see a famous basketball player. | 유명한 농구 선수를 볼 뻔했어요. | G47 |
 | 15 | I had fluffy pancakes in Tokyo (on the trip I just took). | 도쿄에서 푹신푹신한 팬케이크를 먹었어요. | G45 |
 | 16 | Tokyo had a lot of people, so it was crowded (I noticed). | 도쿄는 사람이 많아서 복잡하더라고요. | G48 |
+| 17 | America is really big, isn't it? (short form) | 미국은 아주 넓죠? | G48 |
+| 18 | We agreed to meet on Saturday, right? | 우리 토요일에 만나기로 했지요? | G48, G39 |
 
 ## Unit 8 · Questions inside sentences, worries, quoting, making nouns
 
@@ -1619,7 +1637,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 
 ## Unit 10 · Getting things ready and sharing jobs
 
-### G67 Do it and leave it: -아/어 놓다, N이/가 들어 있다
+### G67 Do it and leave it: -아/어 놓다, N이/가 들어 있다, 놓여 있다, 걸려 있다
 
 - Form: verb stem + -아/어 놓다: 넣다 → 넣어 놓다, 저장하다 → 저장해 놓다, 준비하다 → 준비해 놓다. Past: -아/어 놓았어요.
 - Meaning: do V and leave it that way, so the result stays. Often for getting things ready ahead of time.
@@ -1628,6 +1646,8 @@ Cover the Answer column. Say each sentence in Korean, then check.
 - A past question gets a past answer: 서랍에 뭐를 넣어 놓았어요? → 드라이버를 넣어 놓았어요.
 - -아/어 두다 means the same as -아/어 놓다: 사 놓다 = 사 두다, 예약해 놓다 = 예약해 두다.
 - Two things done ahead: -아/어 놓았고, then 도 on the second thing: 표를 사 놓았고, 호텔도 예약해 놓았어요.
+- (Lesson 38) Two more "how it is now" forms, like 들어 있다: 놓다 (put) → 놓이다 (be put) → 놓여 있다 = it's sitting there; 걸다 (hang) → 걸리다 (be hung) → 걸려 있다 = it's hanging there.
+- The place takes 에 and the thing takes 이/가: 책상에 컴퓨터가 놓여 있어요. 벽에 그림이 걸려 있어요. On a desk or table → 놓여 있다; on a wall or a hanger → 걸려 있다. See mix-up 77.
 
 Examples:
 
@@ -1637,6 +1657,10 @@ Examples:
 - 낚시 가기 전에 낚싯줄을 미리 준비해 놓았어요. — Before going fishing, I got my fishing line ready ahead of time.
 - 고양이 밥을 미리 사 놓았어요. — I bought cat food ahead of time.
 - 여행 가기 전에 비행기 표를 미리 사 놓았고, 호텔도 예약해 놓았어요. — Before the trip, I bought my plane ticket ahead of time and booked the hotel too.
+- (teacher) 테이블에 꽃병이 놓여 있어요. 벽에 액자가 걸려 있어요. — There's a vase on the table. A picture frame is hanging on the wall.
+- 제 책상에 컴퓨터하고 스피커하고 키보드가 놓여 있어요. — On my desk there's a computer, speakers and a keyboard.
+- 제 방 벽에 낚시 사진이 걸려 있어요. — A fishing photo is hanging on my bedroom wall.
+- 옷장에 옷이 걸려 있어요. — Clothes are hanging in the closet.
 
 ### G68 I'll do this, so you do that: -(으)ㄹ 테니까
 
@@ -1665,3 +1689,5 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 4 | I'll pay for the meal, so Mark, you buy the coffee. | 제가 밥을 살 테니까 마크 씨는 커피를 사세요. | G68 |
 | 5 | (to a friend) I'll cook the ramen, so you set the table. | 내가 라면을 끓일 테니까 너는 상을 차려. | G68, G55 |
 | 6 | I'll explain it again so you can understand, so listen carefully. | 잘 이해할 수 있도록 다시 설명해 줄 테니까 잘 들으세요. | G68, G65 |
+| 7 | There's a computer and a keyboard on my desk. | 책상에 컴퓨터하고 키보드가 놓여 있어요. | G67 |
+| 8 | A picture is hanging on the wall. | 벽에 그림이 걸려 있어요. | G67 |

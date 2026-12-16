@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-529 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
+540 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
 
 ## How to use this workbook
 
@@ -10,9 +10,9 @@ Do one part per session, closed-book, and check it the moment you finish.
 
 | Part | What you do | Items | Time |
 | --- | --- | --- | --- |
-| A | Vocabulary in context: write the Korean word from an English cue | 188 | about 20 min |
-| B | Grammar forms: put the base word into the right form | 186 | about 25 min |
-| C | Mixed review: choose the pattern yourself | 76 | about 10 min |
+| A | Vocabulary in context: write the Korean word from an English cue | 192 | about 20 min |
+| B | Grammar forms: put the base word into the right form | 190 | about 25 min |
+| C | Mixed review: choose the pattern yourself | 79 | about 10 min |
 | D | Fix the mistake: correct the part in \[brackets\] | 69 | about 10 min |
 | E | Your turn: finish sentences about your own life | 10 | about 15 min |
 
@@ -121,7 +121,7 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A47 | 바다에서 수영할 때 물이 너무 ＿＿＿＿＿. (was cold to the touch) |
 | A48 | 길이 ＿＿＿＿＿ 조심하세요. (slippery, + so) |
 
-## Part A · Vocabulary in context (V9–V39)
+## Part A · Vocabulary in context (V9–V40)
 
 ### V9 Home, chores and repairs
 
@@ -417,6 +417,15 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A186 | 박찬욱 ＿＿＿＿＿의 '헤어질 결심'을 보려고 해요. (director) |
 | A187 | 타코야키를 먹지 못해요. ＿＿＿＿＿이 마음에 안 들어요. (texture) |
 | A188 | ＿＿＿＿＿이 깨끗한 집에서 살고 싶어요. (kitchen) |
+
+### V40 A café, your desk and things on the wall
+
+| # | Fill in the blank |
+| --- | --- |
+| A189 | 책상에 컴퓨터하고 키보드가 ＿＿＿＿＿ 있어요. (placed, sitting) |
+| A190 | 제 방 ＿＿＿＿＿에 낚시 사진이 걸려 있어요. (wall) |
+| A191 | 한국 시장 커피가 너무 ＿＿＿＿＿. (strong) |
+| A192 | 숙제를 아직 ＿＿＿＿＿지 못했어요. (finish) |
 
 ## Part B · Grammar forms (Units 1–3)
 
@@ -772,6 +781,15 @@ Put the word in parentheses into the form the sentence needs; the English says w
 | B185 | 제 침실은 어두워서 영화를 ＿＿＿＿＿ 좋아요. (보다) |
 | B186 | 추운 집에서 살고 ＿＿＿＿＿. (싶다: not, -지 않다) |
 
+### Lesson 38
+
+| # | Fill in the blank |
+| --- | --- |
+| B187 | 저는 헬스장에서 ＿＿＿＿＿ 음악을 들어요. (운동하다: while) |
+| B188 | 저는 음악을 ＿＿＿＿＿ 코딩을 해요. (듣다: while) |
+| B189 | 미국은 아주 ＿＿＿＿＿? (넓다: checking, -지요?) |
+| B190 | 제 방 벽에 그림이 ＿＿＿＿＿. (걸다: it's hanging there) |
+
 ## Part C · Mixed review
 
 No pattern names here. Read the whole sentence, decide which pattern fits, then write the form. Look-alike patterns are mixed on purpose.
@@ -854,6 +872,9 @@ No pattern names here. Read the whole sentence, decide which pattern fits, then 
 | C74 | (A narrow road) 이 길은 너무 ＿＿＿＿＿. (짧아요 or 좁아요) |
 | C75 | (Good for your health) 피클볼은 힘들지만 ＿＿＿＿＿. (건강에 좋아요 or 건강해지기가 좋아요) |
 | C76 | (The room isn't dark) 창문이 커서 제 방은 ＿＿＿＿＿. (어둡지 않아요 or 어둡지 못해요) |
+| C77 | (Where you often go) 제가 자주 가는 ＿＿＿＿＿는 블루리지 호수예요. (청소 or 장소) |
+| C78 | (Hanging in the closet) 옷장에 옷이 ＿＿＿＿＿. (놓여 있어요 or 걸려 있어요) |
+| C79 | (At the same time) 공원에서 ＿＿＿＿＿ 경치를 구경해요. (산책하고 or 산책하면서) |
 
 ## Part D · Fix the mistake
 

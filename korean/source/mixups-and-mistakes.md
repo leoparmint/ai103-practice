@@ -83,6 +83,9 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 73 | 작다 / 좁다 / 짧다 | small (size) vs narrow, cramped (space) vs short (length) | "The road is narrow": 길이 (짧아요 / 좁아요). | 좁아요 | V38, V35 |
 | 74 | 운동하기가 좋아요 / 건강에 좋아요 | it's a good place or time for doing it vs it's good for (your health) | "Pickleball is tiring, but it's good for your health": 피클볼은 힘들지만 (건강해지기가 좋아요 / 건강에 좋아요). | 건강에 좋아요 | G72, V39 |
 | 75 | -지 않아요 / -지 못해요 | not (verbs and adjectives) vs can't (verbs only) | "My room isn't dark": 제 방은 (어둡지 않아요 / 어둡지 못해요). | 어둡지 않아요 | G10 |
+| 76 | 청소 / 장소 | cleaning vs place (the teacher's note on the Lesson 38 slide) | "A place I often go is Lake Allatoona": 제가 자주 가는 (청소 / 장소)는 앨라투나 호수예요. | 장소 | V40 |
+| 77 | 놓여 있다 / 걸려 있다 | sitting on something (a desk, a table) vs hanging (on a wall, a hanger) | "There's a calendar on the wall": 벽에 달력이 (놓여 있어요 / 걸려 있어요). | 걸려 있어요 | G67, V40 |
+| 78 | -고 / -(으)면서 | one action and then the next vs two actions at the same time | "I read while drinking coffee": 커피를 (마시고 / 마시면서) 책을 읽어요. | 마시면서 | G24, G22 |
 
 ## Your recurring mistakes
 
