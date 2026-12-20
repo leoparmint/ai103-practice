@@ -4,6 +4,7 @@ Study site for Darren's Korean lessons: https://leoparmint.github.io/ai103-pract
 
 - **Study**: Anki-style spaced repetition over 1,700 cards: every word both ways, grammar points, example sentences, unit self-tests, mix-ups, recurring mistakes and all 319 workbook items. Scheduling is FSRS-6 (the scheduler Anki recommends) with its default parameters, Anki's learning steps (1m 10m, relearning 10m) and a 90% target recall that Options can change to 85% or 95%. English → Korean vocabulary cards unlock once their Korean → English card is scheduled 3+ days out, and cards forgotten 8 times are tagged Leech
 - **Practice**: run a workbook part, a unit self-test, the mix-up quiz or the mistakes straight through, with typed answers checked against the answer key
+- **Games**: two word games over the lesson vocabulary. Guess the word: find a lesson word in six tries, key by key. Rare words: answer six prompts with the words you've gone longest without meeting. See Games below
 - **Notes**: every word and grammar point, searchable, plus the lesson update log
 - **All notes on one page** (`notes.html`): the same vocabulary, grammar, mix-ups and mistakes as plain, fully open HTML with a table of contents, so the browser's own Find (<kbd>Ctrl</kbd>+<kbd>F</kbd>) reaches everything. A search box at the top narrows the page to what matches, with the same loose matching as the Notes tab (English words match on their root, words in any order). Codes like G51 or V21 link within the page, `notes.html#G51` opens straight to a point, and it uses the theme picked on the flashcard page
 - **Keyboard**: an on-screen 두벌식 Hangul keyboard for devices without a Korean layout, and a scratchpad to copy from. On a computer, typing in an answer box follows the Korean layout (<kbd>Shift</kbd>+<kbd>Space</kbd> switches)
@@ -19,6 +20,16 @@ Progress is saved in the browser only; Options and backup moves it between devic
 Content updates need no change to `sw.js`. Change `VERSION` in it only to throw away everything saved.
 
 Options › Offline use › Download the flashcards saves `korean-flashcards.html`: this page with the deck written into the empty `<script id="deckInline">` slot, so it opens straight from disk. A downloaded copy keeps its own progress (a backup moves it), stays at the lessons it was saved with, and fetches the notes page and the Anki deck reader from the website when they're needed.
+
+## Games
+
+Both games use the lesson vocabulary only, have a word or round of the day plus as many extra ones as you like, and leave the study schedule alone.
+
+**Guess the word** picks a one-word entry that takes 4 to 9 keys to type. A key is one press on a 두벌식 keyboard, so 학교 is ㅎ ㅏ ㄱ ㄱ ㅛ: ㅘ counts as ㅗ then ㅏ and a 받침 pair like ㄺ as ㄹ then ㄱ, while ㄲ ㄸ ㅃ ㅆ ㅉ ㅒ ㅖ are one key each. A guess is any Hangul with the same number of keys (it doesn't have to be a word), and each key comes back as in the right place, elsewhere in the word, or not in it. A guess that is a lesson word shows its meaning. The topic and the meaning are there as hints. Words come from the ones already started in Study once there are 30 of them, or from every lesson word.
+
+**Rare words** gives six prompts a round: three topics (vocabulary sets), a first sound, a syllable and an ending. One answer each, against a 30 or 60 second timer or none. An answer scores by how long it has been since you last met that word here, in Study or as an answer in this game: 10 points for today or yesterday (Fresh), 30 up to 6 days (Recent), 50 up to 13 (Dusty), 75 up to 29 (Rare), and 100 from 30 days or for a word that hasn't come up yet (Buried). So the easy answers are cheap and the points are in the words Study isn't showing you at the moment. After each prompt it lists other words that would have fit, highest scoring first. Besides whole entries it accepts each side of a `·` or `↔` pair, and the noun or the verb of a verb phrase (스트레스 or 받다 for 스트레스를 받다).
+
+Records, streaks and the date each answer was last given are saved with the rest of the progress and travel in a backup. `python3 korean/tools/test_games.py` runs the games' own code against the current `deck.json`: key counting, marking, accepted answers, points, and that every prompt it can draw has at least six answers.
 
 ## Added Anki decks
 

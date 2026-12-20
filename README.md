@@ -15,4 +15,4 @@ It works offline: after one visit with a connection, the page opens without one 
 
 Cards and questions cite the Microsoft Learn pages they come from. Practice questions are original and are not real exam questions.
 
-Also here: [Korean flashcards](https://leoparmint.github.io/ai103-practice/korean/) from lesson notes, with spaced repetition, practice questions and an on-screen Hangul keyboard. See `korean/README.md`.
+Also here: [Korean flashcards](https://leoparmint.github.io/ai103-practice/korean/) from lesson notes, with spaced repetition, practice questions, two word games and an on-screen Hangul keyboard. See `korean/README.md`.

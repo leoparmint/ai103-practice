@@ -372,6 +372,72 @@ body.coarse .finekeys{display:none}
 .key.shiftkey.locked{background:var(--accent); color:var(--accent-ink)}
 @media (max-width:420px){ .key{height:44px; font-size:1.18rem} .kbrow{gap:4px} .key small{display:none} }
 
+/* Games */
+.gcard{background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:16px 18px 18px; display:flex; flex-direction:column; gap:10px; min-width:0}
+.gcard h2 .ko{font-weight:500; color:var(--muted); font-size:.95rem; margin-left:6px}
+.gcard p{margin:0}
+.gdesc{color:var(--muted)}
+.gstat{font-size:.92rem; color:var(--muted)}
+.gstat b{color:var(--ink); font-weight:600; font-variant-numeric:tabular-nums}
+.ggrid{display:flex; flex-direction:column; gap:7px}
+.grow{display:flex; flex-direction:column; gap:3px; min-width:0}
+.gword{font-size:.92rem; line-height:1.3; color:var(--ink); overflow-wrap:anywhere}
+.gword .en{color:var(--muted); margin-left:6px}
+.gtiles{display:flex; gap:5px}
+.gt{flex:1 1 0; min-width:0; max-width:48px; aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-family:var(--ko); font-size:1.3rem; font-weight:500; line-height:1; border:1px solid var(--line); border-radius:9px; background:var(--bg); color:var(--ink)}
+.gt.on{border-color:var(--accent)}
+.gt.over{border-color:var(--miss); color:var(--miss)}
+/* Three results, told apart by shape as well as color: filled, dashed outline, flat and dim */
+.gt.hit{background:var(--good); border-color:var(--good); color:var(--accent-ink); font-weight:700}
+.gt.near{background:var(--rev-soft); border:2px dashed var(--rev); color:var(--rev); font-weight:700}
+.gt.miss{background:var(--code-bg); border-color:transparent; color:var(--muted)}
+.glegend{display:flex; flex-wrap:wrap; gap:4px 14px; font-size:.86rem; color:var(--muted)}
+.glegend span{display:inline-flex; align-items:center; gap:6px}
+.glegend .gt{flex:none; width:22px; font-size:.8rem; border-radius:6px}
+.gjamo{display:flex; flex-direction:column; gap:4px}
+/* With the on-screen keyboard open, its keys show the same thing */
+body.kbopen .gjamo{display:none}
+.gjamo div{display:flex; flex-wrap:wrap; gap:3px}
+.gj{width:24px; height:24px; display:inline-flex; align-items:center; justify-content:center; font-family:var(--ko); font-size:.86rem; line-height:1; border-radius:6px; border:1px solid var(--row-line); color:var(--ink)}
+.gj.hit{background:var(--good); border-color:var(--good); color:var(--accent-ink); font-weight:700}
+.gj.near{border:1px dashed var(--rev); background:var(--rev-soft); color:var(--rev); font-weight:700}
+.gj.miss{border-color:transparent; background:var(--code-bg); color:var(--faint); text-decoration:line-through}
+.gmsg{margin:0; min-height:1.5em; font-size:.95rem; color:var(--muted)}
+.gmsg.bad{color:var(--miss)}
+.ghints{display:flex; flex-wrap:wrap; gap:6px 16px; align-items:baseline; font-size:.95rem; color:var(--muted)}
+.ghints b{color:var(--ink); font-weight:600}
+.gbars{display:grid; grid-template-columns:auto minmax(0,1fr); gap:3px 8px; align-items:center; font-family:var(--mono); font-size:.78rem; color:var(--muted)}
+.gbars i{display:block; height:12px; min-width:2px; border-radius:3px; background:var(--line)}
+.gbars i.me{background:var(--good)}
+/* The keys on the on-screen keyboard carry the same three results */
+.key[data-g]::after{content:""; position:absolute; left:22%; right:22%; bottom:4px; height:3px; border-radius:2px}
+.key[data-g="hit"]::after{background:var(--good)}
+.key[data-g="near"]::after{background:var(--rev)}
+.key[data-g="miss"] > span{opacity:.3}
+.rq{margin:0; font-family:var(--display); font-weight:600; font-size:1.4rem; line-height:1.3; overflow-wrap:anywhere}
+.rq .ko{font-family:var(--ko); font-weight:700; color:var(--accent)}
+.rq em{font-style:normal; color:var(--accent)}
+.rtime{height:6px; border-radius:999px; background:var(--code-bg); overflow:hidden}
+.rtime i{display:block; height:100%; width:100%; border-radius:999px; background:var(--accent)}
+.rtime.low i{background:var(--miss)}
+.rres{display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px}
+.rpts{font-family:var(--display); font-weight:700; font-size:1.9rem; line-height:1; font-variant-numeric:tabular-nums}
+.tier{font-family:var(--mono); font-size:.7rem; letter-spacing:.06em; text-transform:uppercase; padding:2px 8px; border-radius:999px; border:1px solid currentColor}
+/* Five colors that stay readable as small text on a card and on the page in every theme */
+.t0{color:var(--muted)} .t1{color:var(--new)} .t2{color:var(--yellow)} .t3{color:var(--rev)} .t4{color:var(--good)}
+.rlist{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px}
+.rlist li{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 10px; padding:9px 12px; border-radius:10px; background:var(--bg); border-left:3px solid var(--line)}
+.rlist .q{grid-column:1 / -1; font-size:.86rem; color:var(--muted)}
+.rlist .a{font-family:var(--ko); overflow-wrap:anywhere}
+.rlist .a .en{font-family:var(--body); color:var(--muted); margin-left:6px}
+.rlist .p{font-family:var(--mono); font-variant-numeric:tabular-nums; text-align:right}
+.rlist li.none .a{color:var(--muted); font-family:var(--body)}
+.fits{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:6px}
+.fits li{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:0 10px; align-items:baseline; padding-left:10px; border-left:2px solid var(--line)}
+.fits .ko{font-size:1.04rem}
+.fits .en{grid-column:1; color:var(--muted); font-size:.94rem}
+.fits .tier{grid-row:1; grid-column:2}
+
 /* Note pop-up */
 .modal{position:fixed; inset:0; z-index:40; background:var(--overlay); display:flex; align-items:flex-end; justify-content:center; padding:16px}
 @media (min-width:700px){ .modal{align-items:center} }
@@ -390,7 +456,7 @@ body.focus .banner.warn:not([hidden]){display:flex}
 .banner.warn{border-color:color-mix(in srgb, var(--miss) 45%, transparent); border-left-color:var(--miss); background:color-mix(in srgb, var(--miss) 10%, transparent)}
 .banner.warn b{color:var(--miss)}
 .err-load{padding:16px; border:1px solid var(--miss); border-radius:12px; background:var(--miss-soft)}
-@media (max-width:420px){ .big.ko{font-size:1.75rem} .kcard{padding:14px 16px 16px} .keys{display:none} .mode{padding:8px 11px} }
+@media (max-width:420px){ .big.ko{font-size:1.75rem} .kcard{padding:14px 16px 16px} .keys{display:none} .modes{gap:2px} .mode{padding:8px 6px} .gt{max-width:40px; font-size:1.1rem; border-radius:7px} .gtiles{gap:4px} .rq{font-size:1.25rem} }
 @media (prefers-reduced-motion: reduce){ .kback{animation:none} }
 </style>
 </head>
@@ -409,7 +475,7 @@ body.focus .banner.warn:not([hidden]){display:flex}
     <div class="row pagelink"><a class="btn small" href="notes.html"><span aria-hidden="true">&#9776;</span>All notes on one page</a><span class="optnote">Every word and grammar point, ready for <kbd>Ctrl</kbd>+<kbd>F</kbd></span></div>
     <details class="howto"><summary>How this deck works</summary>
       <p class="lede">Everything comes from your Korean Review Notes and Practice Workbook, and the deck refreshes on its own after each lesson update. <b>Study</b> works like Anki with its FSRS scheduler: pick a deck, recall the answer, then grade yourself honestly. Each grade updates an estimate of how well you know that card, and it comes back just as your chance of remembering it drops to your target recall (90% unless you change it in Options). Again brings it back within minutes; Hard, Good and Easy push it further out.</p>
-      <p class="lede">New words start Korean → English; the English → Korean card unlocks once the Korean → English one is scheduled 3 or more days out, so you recognize a word before you have to produce it. Cards you keep forgetting get a Leech tag. Fill-in-the-blank and fix-the-mistake cards check what you type. <b>Practice</b> runs a workbook part or self-test straight through without touching the schedule. <b>Notes</b> has every word and grammar point, searchable; <a href="notes.html">All notes on one page</a> opens them all at once with a table of contents, for your browser's Find (<kbd>Ctrl</kbd>+<kbd>F</kbd>). Options can also add a shared Anki deck (.apkg); it is read and kept in this browser only.</p>
+      <p class="lede">New words start Korean → English; the English → Korean card unlocks once the Korean → English one is scheduled 3 or more days out, so you recognize a word before you have to produce it. Cards you keep forgetting get a Leech tag. Fill-in-the-blank and fix-the-mistake cards check what you type. <b>Practice</b> runs a workbook part or self-test straight through without touching the schedule. <b>Games</b> has two word games over your lesson vocabulary: guess a word key by key, or answer prompts with the words you’ve gone longest without meeting. <b>Notes</b> has every word and grammar point, searchable; <a href="notes.html">All notes on one page</a> opens them all at once with a table of contents, for your browser's Find (<kbd>Ctrl</kbd>+<kbd>F</kbd>). Options can also add a shared Anki deck (.apkg); it is read and kept in this browser only.</p>
       <p class="lede">No Korean keyboard? Tap 한 next to any answer box for the on-screen Hangul keyboard. On a computer, just type: your keys follow the standard Korean layout (r = ㄱ, k = ㅏ). <kbd>Shift</kbd>+<kbd>Space</kbd> switches between Korean and English.</p>
     </details>
   </header>
@@ -426,6 +492,7 @@ body.focus .banner.warn:not([hidden]){display:flex}
   <div class="modes" role="tablist" aria-label="Mode">
     <button class="mode" role="tab" id="tab-study" aria-selected="true" aria-controls="studyView" type="button">Study<span class="n" id="dueN"></span></button>
     <button class="mode" role="tab" id="tab-practice" aria-selected="false" aria-controls="practiceView" type="button">Practice</button>
+    <button class="mode" role="tab" id="tab-games" aria-selected="false" aria-controls="gamesView" type="button">Games</button>
     <button class="mode" role="tab" id="tab-notes" aria-selected="false" aria-controls="notesView" type="button">Notes</button>
     <button class="mode" role="tab" id="tab-keyboard" aria-selected="false" aria-controls="keyboardView" type="button">Keyboard</button>
   </div>
@@ -496,6 +563,11 @@ body.focus .banner.warn:not([hidden]){display:flex}
     <div id="pRun" class="view" hidden></div>
   </section>
 
+  <section class="view" id="gamesView" role="tabpanel" aria-labelledby="tab-games" hidden>
+    <div id="gHome" class="view"></div>
+    <div id="gRun" class="view" hidden></div>
+  </section>
+
   <section class="view" id="notesView" role="tabpanel" aria-labelledby="tab-notes" hidden>
     <div class="nsearch"><input id="nq" class="kin" type="search" data-ko="opt" placeholder="Search words, grammar, mistakes…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"><button class="kbtn" type="button" data-kbfor="nq" aria-pressed="false" title="Type Korean in the search box">한</button></div>
     <div class="row" id="nChips"></div>
@@ -559,6 +631,7 @@ function loadState() {
   s.hist = s.hist || {};
   s.bury = s.bury || {n: -1, notes: {}};
   s.log = s.log || {};   // review log per card: [unix seconds, grade, state before], for fitting FSRS to you later
+  s.games = gamesState(s.games);
   return s;
 }
 let saveTimer = 0;
@@ -1226,7 +1299,7 @@ function initOptions() {
   $('#bFileIn').onchange = async e => { const f = e.target.files[0]; if (f) restore(await f.text()); e.target.value = ''; };
   $('#bPaste').onclick = () => restore($('#restoreBox').value);
   $('#unsusp').onclick = () => { for (const id in S.cards) if (S.cards[id].susp) delete S.cards[id].susp; save(); renderDecks(); };
-  armed($('#resetAll'), 'Tap again to erase all progress', () => { S.cards = {}; S.day = {n: -1}; S.missed = {}; S.hist = {}; S.bury = {n: -1, notes: {}}; S.log = {}; save(true); renderDecks(); });
+  armed($('#resetAll'), 'Tap again to erase all progress', () => { S.cards = {}; S.day = {n: -1}; S.missed = {}; S.hist = {}; S.bury = {n: -1, notes: {}}; S.log = {}; S.games = gamesState({}); gamesHome(); save(true); renderDecks(); });
 }
 function armed(btn, prompt, fn) {
   const label = btn.textContent; let t = 0;
@@ -1241,7 +1314,7 @@ function saveFile(name, text, type) {
   a.download = name; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
-function backupData() { return {kind: 'korean-flashcards', v: 1, at: new Date().toISOString(), cards: S.cards, missed: S.missed, hist: S.hist, log: S.log}; }
+function backupData() { return {kind: 'korean-flashcards', v: 1, at: new Date().toISOString(), cards: S.cards, missed: S.missed, hist: S.hist, log: S.log, games: S.games}; }
 function restore(text) {
   let d;
   try { d = JSON.parse(text); } catch (e) { $('#bMsg').textContent = 'That isn’t a backup.'; return; }
@@ -1259,6 +1332,7 @@ function restore(text) {
     const add = arr.filter(e => Array.isArray(e) && typeof e[0] === 'number' && !seen.has(e[0]));
     if (add.length) S.log[id] = mine.concat(add).sort((a, b) => a[0] - b[0]);
   }
+  if (d.games && typeof d.games === 'object') mergeGames(gamesState(d.games));
   save(true); renderDecks();
   $('#bMsg').textContent = `Restored ${n} card${n === 1 ? '' : 's'}.`;
   $('#restoreBox').value = '';
@@ -1794,6 +1868,7 @@ function setShift(n) {
   $('#kb').classList.toggle('shift', n > 0);
   const sk = $('.shiftkey'); sk.setAttribute('aria-pressed', n > 0); sk.classList.toggle('locked', n === 2);
   for (const k of $$('.key[data-s]')) k.firstElementChild.textContent = n ? k.dataset.s : k.dataset.k;
+  paintKeys();
 }
 function openKb(target) {
   if (target) kbTarget = target;
@@ -1915,8 +1990,428 @@ $('#themeGrid').addEventListener('keydown', e => {
 $('#themePick').addEventListener('focusout', e => { if (e.relatedTarget && !$('#themePick').contains(e.relatedTarget)) $('#themePick').open = false; });
 document.addEventListener('click', e => { const d = $('#themePick'); if (d.open && !d.contains(e.target)) d.open = false; });
 
+/* ---------- Games ----------
+   Two word games over the lesson vocabulary. Like Practice, neither one changes the study schedule.
+   Guess the word: find a lesson word in six tries. A guess is any Hangul that takes as many keys to type as the
+   answer, and each key comes back as in the right place, elsewhere in the word, or not in it.
+   Rare words: six prompts, one answer each. An answer scores more the longer it has been since you last met that
+   word here, in Study or in this game, so the points sit with the words Study isn't showing you right now. */
+const J_CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+const J_JUNG = ['ㅏ', 'ㅐ', 'ㅑ', 'ㅒ', 'ㅓ', 'ㅔ', 'ㅕ', 'ㅖ', 'ㅗ', 'ㅗㅏ', 'ㅗㅐ', 'ㅗㅣ', 'ㅛ', 'ㅜ', 'ㅜㅓ', 'ㅜㅔ', 'ㅜㅣ', 'ㅠ', 'ㅡ', 'ㅡㅣ', 'ㅣ'];
+const J_JONG = ['', 'ㄱ', 'ㄲ', 'ㄱㅅ', 'ㄴ', 'ㄴㅈ', 'ㄴㅎ', 'ㄷ', 'ㄹ', 'ㄹㄱ', 'ㄹㅁ', 'ㄹㅂ', 'ㄹㅅ', 'ㄹㅌ', 'ㄹㅍ', 'ㄹㅎ', 'ㅁ', 'ㅂ', 'ㅂㅅ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'];
+const J_LOOSE = {'ㅘ': 'ㅗㅏ', 'ㅙ': 'ㅗㅐ', 'ㅚ': 'ㅗㅣ', 'ㅝ': 'ㅜㅓ', 'ㅞ': 'ㅜㅔ', 'ㅟ': 'ㅜㅣ', 'ㅢ': 'ㅡㅣ', 'ㄳ': 'ㄱㅅ', 'ㄵ': 'ㄴㅈ', 'ㄶ': 'ㄴㅎ', 'ㄺ': 'ㄹㄱ', 'ㄻ': 'ㄹㅁ', 'ㄼ': 'ㄹㅂ', 'ㄽ': 'ㄹㅅ', 'ㄾ': 'ㄹㅌ', 'ㄿ': 'ㄹㅍ', 'ㅀ': 'ㄹㅎ', 'ㅄ': 'ㅂㅅ'};
+const SYLLABLES = /^[가-힣]+$/;
+// The keys you press to type it on a 두벌식 keyboard: ㅘ is ㅗ then ㅏ and ㄺ is ㄹ then ㄱ, while ㄲ ㄸ ㅃ ㅆ ㅉ ㅒ ㅖ are one key each (with Shift)
+function keysOf(str) {
+  let out = '';
+  for (const ch of str.normalize('NFC')) {
+    const c = ch.charCodeAt(0) - 0xAC00;
+    if (c >= 0 && c < 11172) out += J_CHO[Math.floor(c / 588)] + J_JUNG[Math.floor(c % 588 / 28)] + J_JONG[c % 28];
+    else out += J_LOOSE[ch] || ch;
+  }
+  return [...out];
+}
+// One result per key: 'hit' (right place), 'near' (in the word, somewhere else) or 'miss'. A key that is in the answer
+// once is marked once, however many times it was guessed.
+function markGuess(guess, answer) {
+  const res = guess.map((k, i) => k === answer[i] ? 'hit' : 'miss'), left = {};
+  answer.forEach((k, i) => { if (res[i] !== 'hit') left[k] = (left[k] || 0) + 1; });
+  guess.forEach((k, i) => { if (res[i] !== 'hit' && left[k]) { res[i] = 'near'; left[k]--; } });
+  return res;
+}
+function rng(seed) {
+  return () => { seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+}
+function gamesState(g) {
+  g = g && typeof g === 'object' ? g : {};
+  const a = g.guess = g.guess && typeof g.guess === 'object' ? g.guess : {};
+  a.pool = a.pool === 'all' ? 'all' : 'known';
+  a.stats = Object.assign({played: 0, won: 0, streak: 0, best: 0, last: -1}, a.stats);
+  a.stats.dist = Array.from({length: 6}, (_, i) => +(a.stats.dist || [])[i] || 0);
+  a.recent = Array.isArray(a.recent) ? a.recent : [];
+  const r = g.rare = g.rare && typeof g.rare === 'object' ? g.rare : {};
+  r.used = r.used && typeof r.used === 'object' ? r.used : {};   // answer → when it was last given, in ms
+  r.rounds = r.rounds || 0; r.best = r.best || 0;
+  r.timer = [0, 30, 60].includes(r.timer) ? r.timer : 30;
+  return g;
+}
+// A backup from another device: keep the later use of each answer and the better records
+function mergeGames(o) {
+  const mine = S.games;
+  for (const [k, t] of Object.entries(o.rare.used)) if (typeof t === 'number' && t > (mine.rare.used[k] || 0)) mine.rare.used[k] = t;
+  mine.rare.best = Math.max(mine.rare.best, o.rare.best); mine.rare.rounds = Math.max(mine.rare.rounds, o.rare.rounds);
+  if (o.guess.stats.played > mine.guess.stats.played) mine.guess.stats = o.guess.stats;
+}
+
+let game = null;    // the game on screen: {kind: 'guess' | 'rare', …}
+const GUESS = {tries: 6, min: 4, max: 9, enough: 30};
+const RARE = {prompts: 6, top: 100, tiers: [[1, 10, 'Fresh'], [6, 30, 'Recent'], [13, 50, 'Dusty'], [29, 75, 'Rare'], [Infinity, 100, 'Buried']]};
+
+// Every answer Rare words accepts, by its text without spaces. Besides each whole entry (and each side of a "·" or
+// "↔" pair), a verb phrase also gives its noun and its verb: 스트레스를 받다 lets 스트레스 and 받다 through.
+let LEX = null;
+function lexicon() {
+  if (LEX) return LEX;
+  LEX = new Map();
+  for (const set of D.vocab) for (const it of set.items) {
+    // full: the answer is this whole entry, not just a word out of it
+    const add = (text, full) => {
+      const key = text.replace(/ /g, '');
+      let a = LEX.get(key);
+      if (!a) { a = {key, show: text, items: [], full: false}; LEX.set(key, a); }
+      if (full && !a.full) { a.full = true; a.show = text; }
+      const y = a.items.find(y => y.it === it);
+      if (!y) a.items.push({it, set, full}); else if (full) y.full = true;
+    };
+    for (const part of it.ko.split(/\s*[·↔]\s*/)) for (const [v] of variants(part)) {
+      const text = norm(v);
+      if (!SYLLABLES.test(text.replace(/ /g, ''))) continue;
+      add(text, true);
+      const tok = text.split(' ');
+      if (tok.length < 2 || !tok[tok.length - 1].endsWith('다')) continue;
+      add(tok[tok.length - 1], false);
+      const m = /^([가-힣]+?)(을|를|이|가|에|로|으로|와|과|도)$/.exec(tok[0]);
+      if (m) add(m[1], false);
+    }
+  }
+  return LEX;
+}
+const metInStudy = it => Math.max(0, ...[':r', ':p'].map(k => (S.cards[it.id + k] || {}).last || 0));
+const lastMet = a => Math.max(S.games.rare.used[a.key] || 0, ...a.items.map(x => metInStudy(x.it)));
+function rarity(t, now = Date.now()) {
+  if (!t) return {pts: RARE.top, tier: 4, name: 'First time', why: 'It hasn’t come up here before.'};
+  const days = Math.max(0, dayNum(now) - dayNum(t)), i = RARE.tiers.findIndex(x => days <= x[0]);
+  return {pts: RARE.tiers[i][1], tier: i, name: RARE.tiers[i][2], why: days === 0 ? 'You met it earlier today.' : days === 1 ? 'You met it yesterday.' : `You last met it ${days} days ago.`};
+}
+const tierPill = r => `<span class="tier t${r.tier}">${esc(r.name)} · ${r.pts}</span>`;
+
+function showGame() {
+  $('#gHome').hidden = true; $('#gRun').hidden = false; document.body.classList.add('focus');
+  window.scrollTo({top: 0});
+}
+function gamesHome() {
+  if (game && game.tick) clearInterval(game.tick);
+  game = null;
+  closeKb(); paintKeys();
+  $('#gRun').hidden = true; $('#gRun').innerHTML = ''; $('#gHome').hidden = false;
+  renderGamesHome();
+}
+// The timer on a Rare words prompt stops while another tab of the page is open
+function gamesPause() { if (game && game.tick) { clearInterval(game.tick); game.tick = 0; game.left = game.ends - Date.now(); } }
+function gamesResume() { if (game && game.kind === 'rare' && game.timer && !game.cur && !game.tick) { game.ends = Date.now() + game.left; game.tick = setInterval(rareTick, 100); } }
+function renderGamesHome() {
+  document.body.classList.remove('focus');
+  const n = dayNum(), gs = S.games.guess, rs = S.games.rare, words = guessWords();
+  const d = gs.daily && gs.daily.n === n ? gs.daily : null, st = gs.stats, streak = st.last >= n - 1 ? st.streak : 0;
+  const rd = rs.daily && rs.daily.n === n ? rs.daily : null;
+  const some = words.all.length > 0, usesKnown = words.use === words.known;
+  const today = d ? (d.done ? (d.won ? `Today’s word: <b>got it in ${d.rows.length}</b>` : 'Today’s word: <b>missed</b>') : d.rows.length ? `Today’s word: <b>${d.rows.length} of ${GUESS.tries} tries used</b>` : '') : '';
+  const gstat = [today, st.played ? `Played <b>${st.played}</b>` : '', st.played ? `Won <b>${Math.round(st.won / st.played * 100)}%</b>` : '', streak ? `Daily streak <b>${streak}</b>` : ''].filter(Boolean).join(' · ');
+  const rstat = [rd ? `Today’s round: <b>${rd.score}</b> of ${rd.max}` : '', rs.rounds ? `Best <b>${rs.best}</b>` : '', rs.rounds ? `Rounds <b>${rs.rounds}</b>` : ''].filter(Boolean).join(' · ');
+  const box = $('#gHome');
+  box.innerHTML = `<div class="gcard"><h2>Guess the word<span class="ko" lang="ko">단어 맞히기</span></h2>
+      <p class="gdesc">Find one of your lesson words in six tries. Guess with any Hangul that takes the same number of keys to type; each key then shows whether it’s in the right place, elsewhere in the word, or not in it.</p>
+      <p class="gdesc">A key is one press on a Korean keyboard: <span class="ko" lang="ko">학교</span> is <span class="ko" lang="ko">ㅎ ㅏ ㄱ ㄱ ㅛ</span>, five keys. <span class="ko" lang="ko">ㅘ</span> is two (<span class="ko" lang="ko">ㅗ ㅏ</span>); <span class="ko" lang="ko">ㄲ</span> is one, with Shift.</p>
+      ${gstat ? `<p class="gstat">${gstat}</p>` : ''}
+      <div class="row"><button class="btn${d && d.done ? '' : ' primary'}" type="button" data-play="guess-daily"${some ? '' : ' disabled'}>${d && d.done ? 'See today’s word' : d && d.rows.length ? 'Continue today’s word' : 'Play today’s word'}</button><button class="btn${d && d.done ? ' primary' : ''}" type="button" data-play="guess-extra"${some ? '' : ' disabled'}>Extra word</button></div>
+      <div class="group"><span class="glabel">Words come from</span><div class="row"><button class="chip" type="button" data-pool="known" aria-pressed="${usesKnown}"${words.known.length >= GUESS.enough ? '' : ' disabled'}>Words I’ve started <span class="n">${words.known.length}</span></button><button class="chip" type="button" data-pool="all" aria-pressed="${!usesKnown}">All lesson words <span class="n">${words.all.length}</span></button></div>
+      ${words.known.length >= GUESS.enough ? '' : `<p class="optnote">Words I’ve started opens once you have started ${GUESS.enough} of these words in Study.</p>`}</div></div>
+    <div class="gcard"><h2>Rare words<span class="ko" lang="ko">드문 단어</span></h2>
+      <p class="gdesc">Six prompts, one lesson word each. The longer since you last met a word here, in Study or in this game, the more it scores: 10 points for one from today, up to 100 for one you haven’t met in a month. The easy answers are the cheap ones.</p>
+      ${rstat ? `<p class="gstat">${rstat}</p>` : ''}
+      <div class="row"><button class="btn${rd ? '' : ' primary'}" type="button" data-play="rare-daily"${rd ? ' disabled' : ''}>${rd ? 'Today’s round is done' : 'Play today’s round'}</button><button class="btn${rd ? ' primary' : ''}" type="button" data-play="rare-extra">Extra round</button></div>
+      <div class="group"><span class="glabel">Time for each prompt</span><div class="row">${[[30, '30 seconds'], [60, '60 seconds'], [0, 'No timer']].map(([s, l]) => `<button class="chip" type="button" data-timer="${s}" aria-pressed="${rs.timer === s}">${l}</button>`).join('')}</div></div></div>
+    <p class="optnote">Games don’t change your study schedule.</p>`;
+  box.onclick = e => {
+    const p = e.target.closest('[data-play]'), pool = e.target.closest('[data-pool]'), tm = e.target.closest('[data-timer]');
+    if (pool) { gs.pool = pool.dataset.pool; save(); renderGamesHome(); }
+    else if (tm) { rs.timer = +tm.dataset.timer; save(); renderGamesHome(); }
+    else if (p) { const [kind, when] = p.dataset.play.split('-'); (kind === 'guess' ? startGuess : startRare)(when === 'daily'); }
+  };
+}
+
+/* Guess the word */
+function guessWords() {
+  const seen = new Set(), all = [];
+  for (const set of D.vocab) for (const it of set.items) {
+    if (!SYLLABLES.test(it.ko) || seen.has(it.ko)) continue;
+    const n = keysOf(it.ko).length;
+    if (n < GUESS.min || n > GUESS.max) continue;
+    seen.add(it.ko); all.push({it, set});
+  }
+  const known = all.filter(w => [':r', ':p'].some(k => (S.cards[w.it.id + k] || {}).s));
+  return {all, known, use: S.games.guess.pool === 'known' && known.length >= GUESS.enough ? known : all};
+}
+// Today's word is picked once and kept, so it doesn't change as you study or switch the word list
+function dailyWord(words) {
+  const gs = S.games.guess, n = dayNum();
+  if (gs.daily && gs.daily.n === n) { const w = words.all.find(x => x.it.id === gs.daily.id); if (w) return w; }
+  const pool = words.use, recent = new Set(gs.recent);
+  let i = hash('guess:' + n) % pool.length;
+  for (let k = 0; k < pool.length && recent.has(pool[i].it.id); k++) i = (i + 1) % pool.length;
+  gs.daily = {n, id: pool[i].it.id, rows: [], hint: 0, done: 0, won: 0};
+  gs.recent = gs.recent.concat(pool[i].it.id).slice(-60);
+  save();
+  return pool[i];
+}
+function startGuess(daily) {
+  const words = guessWords();
+  if (!words.all.length) return;
+  let w;
+  if (daily) w = dailyWord(words);
+  else {
+    const d = S.games.guess.daily, skip = [d && d.id, game && game.w && game.w.it.id];
+    const pool = words.use.filter(x => !skip.includes(x.it.id));
+    w = (pool.length ? pool : words.use)[Math.floor(Math.random() * (pool.length || words.use.length))];
+  }
+  const keys = keysOf(w.it.ko), like = words.all.filter(x => x !== w && keysOf(x.it.ko).length === keys.length);
+  game = {kind: 'guess', daily, w, keys, rows: [], hint: 0, done: false, won: false, like: like.length ? like[hash(w.it.id) % like.length].it.ko : ''};
+  if (daily) {
+    const d = S.games.guess.daily;
+    game.rows = d.rows.map(text => ({text, keys: keysOf(text)})).filter(r => r.keys.length === keys.length).map(r => Object.assign(r, {marks: markGuess(r.keys, keys)}));
+    game.hint = d.hint || 0; game.done = !!d.done; game.won = !!d.won;
+  }
+  showGame();
+  const n = keys.length, box = $('#gRun');
+  box.innerHTML = `<div class="pbar"><button class="btn small" type="button" id="gBack">← Games</button><span class="where">${daily ? 'Today’s word' : 'Extra word'}</span><span class="tally" id="gTry"></span></div>
+    <div class="kcard"><div class="kfront">
+      <p class="ktag"><b>${n} keys</b> to type it</p>
+      <div class="ggrid" id="gGrid"></div>
+      <div id="gPlay" class="kfront">
+        <div class="glegend" aria-hidden="true"><span><i class="gt hit"></i>right place</span><span><i class="gt near"></i>elsewhere</span><span><i class="gt miss"></i>not in it</span></div>
+        <p class="gmsg" id="gMsg" role="status"></p>
+        <div class="gjamo" id="gJamo" aria-label="Keys tried so far"></div>
+        <div class="ghints" id="gHints"></div>
+      </div></div><div class="kback" id="gEnd" hidden></div></div>
+    <div class="pctl" id="gCtl"></div>`;
+  $('#gMsg').before(inputRow(`Any Hangul that takes ${n} keys`));
+  const inp = $('.kin', box);
+  inp.addEventListener('input', () => { paintGuess(keysOf(norm(inp.value).replace(/ /g, ''))); guessMsg(''); });
+  inp.addEventListener('keydown', e => { if (e.key !== 'Enter') return; e.preventDefault(); e.stopPropagation(); guessSubmit(); });
+  $('#gBack').onclick = gamesHome;
+  $('#gHints').onclick = e => { const b = e.target.closest('[data-hint]'); if (!b) return; game.hint |= +b.dataset.hint; saveGuess(); paintGuess(); inp.focus({preventScroll: true}); };
+  $('#gCtl').onclick = e => {
+    const b = e.target.closest('[data-do]'); if (!b) return;
+    if (b.dataset.do === 'guess') guessSubmit();
+    else if (b.dataset.do === 'more') startGuess(false);
+    else if (b.dataset.do === 'home') gamesHome();
+  };
+  paintGuess();
+  if (!game.done) inp.focus({preventScroll: true});
+}
+function guessMsg(text, bad) { const m = $('#gMsg'); if (m) { m.textContent = text; m.className = 'gmsg' + (bad ? ' bad' : ''); } }
+function guessMarks() {
+  const m = {}, rank = {miss: 1, near: 2, hit: 3};
+  for (const r of game.rows) r.keys.forEach((k, i) => { if (!m[k] || rank[r.marks[i]] > rank[m[k]]) m[k] = r.marks[i]; });
+  return m;
+}
+// The keys on the on-screen keyboard show what the guesses have found, for the letter each key types right now
+function paintKeys() {
+  const m = game && game.kind === 'guess' && !game.done ? guessMarks() : null;
+  for (const k of $$('#kbRows .key[data-k]')) { const v = m && k.firstElementChild ? m[k.firstElementChild.textContent] : ''; if (v) k.dataset.g = v; else delete k.dataset.g; }
+}
+function saveGuess() {
+  if (game.daily) Object.assign(S.games.guess.daily, {rows: game.rows.map(r => r.text), hint: game.hint, done: +game.done, won: +game.won});
+  save();
+}
+function paintGuess(typed) {
+  const g = game, n = g.keys.length, said = {hit: 'right place', near: 'elsewhere in the word', miss: 'not in it'};
+  typed = typed || [];
+  const lex = lexicon();
+  let html = g.rows.map(r => {
+    const a = lex.get(r.text), en = a && a.full ? a.items[0].it.en : '';
+    return `<div class="grow"><span class="gword ko" lang="ko">${esc(r.text)}${en ? `<span class="en" lang="en">${esc(en)}</span>` : ''}</span><div class="gtiles" role="img" aria-label="${r.keys.map((k, i) => k + ' ' + said[r.marks[i]]).join(', ')}">${r.keys.map((k, i) => `<span class="gt ${r.marks[i]}">${k}</span>`).join('')}</div></div>`;
+  }).join('');
+  // The row being typed: one box per key, red once there are too many
+  if (!g.done) html += `<div class="grow"><div class="gtiles">${Array.from({length: n}, (_, i) => `<span class="gt${typed[i] ? (typed.length > n ? ' over' : ' on') : ''}">${esc(typed[i] || '')}</span>`).join('')}</div></div>`;
+  $('#gGrid').innerHTML = html;
+  $('#gTry').textContent = g.done ? '' : `Try ${g.rows.length + 1} of ${GUESS.tries}`;
+  const m = guessMarks(), chips = s => `<div>${[...s].map(k => `<span class="gj${m[k] ? ' ' + m[k] : ''}">${k}</span>`).join('')}</div>`;
+  $('#gJamo').innerHTML = chips(J_CHO) + chips(VOWELS);
+  const it = g.w.it, set = g.w.set;
+  $('#gHints').innerHTML = (g.hint & 1 ? `<span>Topic: <b>${esc(set.code)} · ${esc(set.title)}</b></span>` : '<button class="textbtn" type="button" data-hint="1">Hint: its topic</button>')
+    + (g.hint & 2 ? `<span>Meaning: <b>${esc(it.en)}</b></span>` : '<button class="textbtn" type="button" data-hint="2">Hint: its meaning</button>');
+  if (!g.rows.length && !typed.length && g.like && !$('#gMsg').textContent) guessMsg(`For example ${g.like}. It doesn’t have to be a real word.`);
+  $('#gPlay').hidden = g.done;
+  const end = $('#gEnd');
+  end.hidden = !g.done;
+  if (g.done) {
+    const st = S.games.guess.stats, streak = st.last >= dayNum() - 1 ? st.streak : 0, top = Math.max(1, ...st.dist);
+    const hint = g.hint & 2 ? ' with the meaning as a hint' : g.hint & 1 ? ' with the topic as a hint' : '';
+    end.innerHTML = `<p class="verdict ${g.won ? 'ok' : 'no'}">${g.won ? `✓ Got it in ${g.rows.length}${hint}` : '✗ Not this time. The word was'}</p>
+      <p class="ans ko" lang="ko">${esc(it.ko)}</p><p class="ans en">${esc(it.en)}</p>${notesLine(it.notes)}${seeRow([set.code])}
+      <p class="gstat">Played <b>${st.played}</b> · Won <b>${st.played ? Math.round(st.won / st.played * 100) : 0}%</b> · Daily streak <b>${streak}</b> · Longest <b>${st.best}</b></p>
+      <div class="gbars" aria-label="Tries it took, over every word won">${st.dist.map((c, i) => `<span>${i + 1}</span><i class="${g.won && i === g.rows.length - 1 ? 'me' : ''}" style="width:${Math.max(2, Math.round(c / top * 100))}%" title="${c}"></i>`).join('')}</div>`;
+  }
+  $('#gCtl').innerHTML = g.done ? '<button class="btn primary" type="button" data-do="more">Extra word</button><button class="textbtn" type="button" data-do="home">Back to games</button>'
+    : '<button class="btn primary" type="button" data-do="guess">Guess</button><button class="textbtn" type="button" id="gGive">Give up</button>';
+  const give = $('#gGive'); if (give) armed(give, 'Tap again to see the word', () => guessEnd(false));
+  paintKeys();
+}
+function guessSubmit() {
+  const g = game;
+  if (!g || g.done) return;
+  IME.commit();
+  const inp = $('#gRun .kin'), text = norm(inp.value).replace(/ /g, ''), n = g.keys.length;
+  if (!text) return;
+  if (!SYLLABLES.test(text)) return guessMsg('Finish every syllable first: a guess is whole blocks, like 학교.', true);
+  const keys = keysOf(text);
+  if (keys.length !== n) return guessMsg(`${text} takes ${keys.length} keys to type. The word takes ${n}.`, true);
+  if (g.rows.some(r => r.text === text)) return guessMsg(`You’ve already tried ${text}.`, true);
+  g.rows.push({text, keys, marks: markGuess(keys, g.keys)});
+  inp.value = ''; guessMsg('');
+  if (keys.join('') === g.keys.join('')) return guessEnd(true);
+  if (g.rows.length >= GUESS.tries) return guessEnd(false);
+  saveGuess(); paintGuess();
+  // Each guess adds a row: keep the answer box clear of the on-screen keyboard
+  const kb = $('#kb'), over = kb.hidden ? 0 : inp.getBoundingClientRect().bottom + 12 - (innerHeight - kb.offsetHeight);
+  if (over > 0) window.scrollBy({top: over, behavior: 'smooth'});
+}
+function guessEnd(won) {
+  const g = game, st = S.games.guess.stats, n = dayNum();
+  g.done = true; g.won = won;
+  st.played++;
+  if (won) { st.won++; st.dist[g.rows.length - 1]++; }
+  if (g.daily) {
+    if (won) { st.streak = st.last === n - 1 ? st.streak + 1 : 1; st.last = n; st.best = Math.max(st.best, st.streak); }
+    else st.streak = 0;
+  }
+  saveGuess(); save(true);
+  IME.commit(); closeKb();
+  const inp = $('#gRun .kin'); if (inp) inp.blur();
+  paintGuess();
+  const b = $('#gCtl .btn'); if (b && !coarse) b.focus({preventScroll: true});
+}
+
+/* Rare words */
+const fitsPrompt = (p, a) => p.t === 'topic' ? a.items.some(x => x.set.code === p.v) : p.t === 'starts' ? keysOf(a.key[0])[0] === p.v
+  : p.t === 'has' ? a.key.includes(p.v) : a.key.length > p.v.length && a.key.endsWith(p.v);
+// The notes entry to show an answer with: one from the prompt's topic, and the one that is this answer whole before one that only contains it
+const entryFor = (p, a, whole) => { const ok = a.items.filter(x => (!whole || x.full) && (p.t !== 'topic' || x.set.code === p.v)); return ok.find(x => x.full) || ok[0] || (whole ? null : a.items[0]); };
+const koSpan = t => `<span class="ko" lang="ko">${esc(t)}</span>`;
+function promptHTML(p) {
+  if (p.t === 'topic') return `Name something from <em>${esc(NOTEIDX.get(p.v).set.title)}</em>`;
+  return p.t === 'starts' ? `A word that starts with ${koSpan(p.v)}` : p.t === 'has' ? `A word with ${koSpan(p.v)} in it` : `A word that ends in ${koSpan(p.v)}`;
+}
+const promptTag = p => p.t === 'topic' ? `<b>${esc(p.v)}</b> Topic` : p.t === 'starts' ? '<b>First sound</b>' : p.t === 'has' ? '<b>Syllable</b>' : '<b>Ending</b>';
+// Three topics, a first sound, a syllable and an ending, each with enough lesson words behind it to leave a real choice
+function rarePrompts(rand) {
+  const top = new Map(), ini = new Map(), syl = new Map(), end = new Map();
+  const count = (m, k) => m.set(k, (m.get(k) || 0) + 1);
+  for (const a of lexicon().values()) {
+    if (!a.full) continue;
+    for (const code of new Set(a.items.filter(x => x.full).map(x => x.set.code))) count(top, code);
+    count(ini, keysOf(a.key[0])[0]);
+    for (const ch of new Set(a.key)) count(syl, ch);
+    for (const n of [1, 2]) if (a.key.length > n) count(end, a.key.slice(-n));
+  }
+  const pick = (list, k) => { const out = []; list = [...list]; while (out.length < k && list.length) out.push(list.splice(Math.floor(rand() * list.length), 1)[0]); return out; };
+  const some = (m, lo, hi, skip = '') => [...m].filter(([k, n]) => n >= lo && n <= hi && !skip.includes(k)).map(([k]) => k);
+  const list = [
+    ...pick(some(top, 6, Infinity), 3).map(v => ({t: 'topic', v})),
+    ...pick(some(ini, 8, Infinity), 1).map(v => ({t: 'starts', v})),
+    ...pick(some(syl, 8, 60, '을를이가에은는의도로와과하다'), 1).map(v => ({t: 'has', v})),
+    ...pick(some(end, 6, 150, '다'), 1).map(v => ({t: 'ends', v})),
+  ];
+  return pick(list, list.length);
+}
+function startRare(daily) {
+  const seed = daily ? hash('rare:' + dayNum()) : Math.floor(Math.random() * 2 ** 32);
+  const prompts = rarePrompts(rng(seed));
+  if (!prompts.length) return;
+  game = {kind: 'rare', daily, seed, prompts, i: 0, score: 0, answers: [], used: new Set(), cur: null, timer: S.games.rare.timer, tick: 0, ends: 0, left: 0};
+  showGame(); showRare();
+}
+function showRare() {
+  const g = game, p = g.prompts[g.i], box = $('#gRun');
+  g.cur = null;
+  box.innerHTML = `<div class="pbar"><button class="btn small" type="button" id="gBack">← Games</button><span class="where">${g.daily ? 'Today’s round' : 'Extra round'} · ${g.i + 1} of ${g.prompts.length}</span><span class="tally"><span><b>${g.score}</b> points</span></span></div>
+    <div class="kcard"><div class="kfront"><p class="ktag">${promptTag(p)}</p><p class="rq">${promptHTML(p)}</p>
+      ${g.timer ? '<div class="rtime" id="rTime" role="timer" aria-label="Time left"><i></i></div>' : ''}
+      <p class="gmsg" id="gMsg" role="status"></p></div><div class="kback" id="rBack" hidden></div></div>
+    <div class="pctl"><button class="btn primary" type="button" id="rGo">Answer</button><button class="textbtn" type="button" id="rPass">Pass</button></div>`;
+  $('#gMsg').before(inputRow('A word from your lessons'));
+  const inp = $('.kin', box);
+  inp.addEventListener('keydown', e => { if (e.key !== 'Enter') return; e.preventDefault(); e.stopPropagation(); g.cur ? rareNext() : rareAnswer(); });
+  inp.addEventListener('input', () => guessMsg(''));
+  $('#gBack').onclick = gamesHome;
+  $('#rGo').onclick = () => g.cur ? rareNext() : rareAnswer();
+  $('#rPass').onclick = () => rareResolve(null, 'pass');
+  if (g.timer) { g.left = g.timer * 1000; gamesResume(); }
+  inp.focus({preventScroll: true});
+}
+function rareTick() {
+  const g = game, left = g.ends - Date.now(), bar = $('#rTime');
+  if (bar) { bar.firstElementChild.style.width = Math.max(0, left / (g.timer * 1000) * 100) + '%'; bar.classList.toggle('low', left < 8000); }
+  if (left <= 0) rareResolve(null, 'time');
+}
+function rareAnswer() {
+  const g = game, p = g.prompts[g.i];
+  IME.commit();
+  const inp = $('#gRun .kin'), typed = norm(inp.value), key = typed.replace(/ /g, '');
+  if (!key) return;
+  const no = t => { guessMsg(t, true); inp.select(); };
+  if (!SYLLABLES.test(key)) return no('Type a Korean word, with every syllable finished.');
+  const a = lexicon().get(key);
+  if (!a) return no(`${typed} isn’t in your lesson vocabulary. Try another.`);
+  if (g.used.has(key)) return no(`You’ve already used ${a.show} this round.`);
+  if (!fitsPrompt(p, a)) {
+    const s = a.items[0].set;
+    return no(p.t === 'topic' ? `${a.show} is in ${s.code} ${s.title}, not this topic.` : p.t === 'starts' ? `${a.show} doesn’t start with ${p.v}.` : p.t === 'has' ? `${a.show} has no ${p.v} in it.` : `${a.show} doesn’t end in ${p.v}.`);
+  }
+  rareResolve(a);
+}
+// a is the answer given, or null for a pass or a prompt that ran out of time
+function rareResolve(a, how) {
+  const g = game, p = g.prompts[g.i], now = Date.now();
+  if (g.cur) return;
+  clearInterval(g.tick); g.tick = 0;
+  IME.commit(); closeKb();
+  const inp = $('#gRun .kin'); inp.readOnly = true; inp.blur();
+  const r = a ? rarity(lastMet(a), now) : null;
+  // What else would have done, the highest scoring first: one line per notes entry, never the words already used
+  const seen = new Set(a ? a.items.map(x => x.it) : []), others = [];
+  for (const x of lexicon().values()) {
+    if (!x.full || x === a || g.used.has(x.key) || !fitsPrompt(p, x)) continue;
+    const y = entryFor(p, x, true);
+    if (!y || seen.has(y.it)) continue;
+    seen.add(y.it); others.push({x, it: y.it, r: rarity(lastMet(x), now)});
+  }
+  others.sort((m, n) => n.r.pts - m.r.pts || hash(m.x.key + g.seed) - hash(n.x.key + g.seed));
+  if (a) { g.score += r.pts; g.used.add(a.key); S.games.rare.used[a.key] = now; save(); }
+  const src = a ? entryFor(p, a) : null, whole = src && norm(src.it.ko).replace(/ /g, '') === a.key;
+  g.cur = {a, r};
+  g.answers.push({p, a, r, src});
+  const back = $('#rBack');
+  back.innerHTML = (a
+    ? `<div class="rres"><span class="rpts">+${r.pts}</span>${tierPill(r)}</div><p class="ans ko" lang="ko">${esc(a.show)}</p>
+       <p class="notes">${whole ? esc(src.it.en) : `In your notes: ${koSpan(src.it.ko)} · ${esc(src.it.en)}`}</p><p class="alts">${esc(r.why)}</p>` + seeRow([src.set.code])
+    : `<div class="rres"><span class="rpts">+0</span><span class="verdict no">${how === 'time' ? 'Out of time' : 'Passed'}</span></div>`)
+    + (others.length ? `<p class="glabel">${a ? 'Also fits' : 'These would have done'}</p><ul class="fits">${others.slice(0, 4).map(o => `<li>${koSpan(o.x.show)}${tierPill(o.r)}<span class="en">${esc(o.it.en)}</span></li>`).join('')}</ul>` : '');
+  back.hidden = false;
+  $('#gRun .tally').innerHTML = `<span><b>${g.score}</b> points</span>`;
+  $('#rPass').hidden = true;
+  const go = $('#rGo');
+  go.textContent = g.i + 1 < g.prompts.length ? 'Next →' : 'See the score';
+  go.focus({preventScroll: true});
+}
+function rareNext() { const g = game; g.i++; if (g.i < g.prompts.length) { showRare(); window.scrollTo({top: 0}); } else rareDone(); }
+function rareDone() {
+  const g = game, rs = S.games.rare, max = g.prompts.length * RARE.top, best = g.score > rs.best && rs.rounds > 0;
+  rs.rounds++; rs.best = Math.max(rs.best, g.score);
+  if (g.daily) rs.daily = {n: dayNum(), score: g.score, max};
+  save(true);
+  $('#gRun').innerHTML = `<div class="pscore"><p class="glabel">Rare words · ${g.daily ? 'Today’s round' : 'Extra round'}</p><p class="big">${g.score} <span class="prompt">of ${max} points</span></p>
+    <p class="prompt">${best ? 'Your best round so far. ' : ''}Best ${rs.best} · ${rs.rounds} round${rs.rounds === 1 ? '' : 's'} played</p>
+    <ul class="rlist">${g.answers.map(x => `<li class="${x.a ? '' : 'none'}"><span class="q">${esc(plain(promptHTML(x.p)))}</span><span class="a" lang="ko">${x.a ? esc(x.a.show) + `<span class="en" lang="en">${esc(x.src.it.en)}</span>` : 'No answer'}</span><span class="p">${x.a ? tierPill(x.r) : '0'}</span></li>`).join('')}</ul>
+    <div class="row"><button class="btn small primary" type="button" id="rMore">Play another round</button><button class="btn small" type="button" id="rHome">Back to games</button></div></div>`;
+  $('#rMore').onclick = () => startRare(false);
+  $('#rHome').onclick = gamesHome;
+  window.scrollTo({top: 0});
+}
+
 /* ---------- Modes and keys ---------- */
-const VIEWS = {study: 'studyView', practice: 'practiceView', notes: 'notesView', keyboard: 'keyboardView'};
+const VIEWS = {study: 'studyView', practice: 'practiceView', games: 'gamesView', notes: 'notesView', keyboard: 'keyboardView'};
 let mode = 'study';
 function setMode(m, opts = {}) {
   if (!VIEWS[m]) m = 'study';
@@ -1925,6 +2420,7 @@ function setMode(m, opts = {}) {
   for (const [k, id] of Object.entries(VIEWS)) { $('#tab-' + k).setAttribute('aria-selected', k === m); $('#' + id).hidden = k !== m; }
   if (m === 'study' && !sess) renderDecks();
   if (m === 'practice' && !prac.run) renderPracticeSetup();
+  if (m !== 'games') gamesPause(); else if (game) gamesResume(); else renderGamesHome();
   if (m === 'notes') { renderNotesChips(); renderNotes(opts.note); }
   const hash = '#' + m + (opts.note ? '/' + opts.note.replace(/ /g, '-') : '');
   if (location.hash !== hash) history.replaceState(null, '', hash);
