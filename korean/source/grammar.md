@@ -419,6 +419,7 @@ Examples:
 - 하늘이 어두워져서 호텔에 가고 싶었어요. — The sky got dark, so I wanted to go to the hotel.
 - 늦게까지 청소를 해서 집이 많이 깨끗해졌어요. — I cleaned until late, so the house got a lot cleaner. (see mistake 71)
 - 어렸을 때 제 성격이 어두웠어요. 근데 대학교에 간 후에 더 밝아졌어요. — When I was young I was gloomy. But after I went to college, I got more cheerful.
+- (teacher) 피클볼을 치고 나면 몸이 피곤해져서 집에 빨리 가서 자요. — After pickleball I get tired, so I go home quickly and sleep. (see mistake 92)
 
 ### G18 Other people's feelings and wishes
 
@@ -505,6 +506,7 @@ Examples:
 - 퇴근할 때 기분이 좋아요. = 퇴근할 때마다 기분이 좋아요. — I'm in a good mood when (every time) I finish work.
 - 일본에 갔을 때 꼭 오마카세를 먹고 싶어요. — When I go to Japan, I really want to have omakase.
 - 대학교 때 미식축구 경기가 있을 때 가끔 비행기를 날렸어요. — In college, when there was a football game, I sometimes flew a plane.
+- (teacher) 그런데 가끔 질 때는 기분이 안 좋아요. = 가끔 져서 기분이 안 좋아요. — But sometimes when we lose, I’m in a bad mood.
 
 ### G21 After and before: -(으)ㄴ 후에, -기 전에
 
@@ -546,6 +548,7 @@ Examples:
 
 - V-고 나면 + result = once you finish V, this follows. The result is often a change: -아/어지다 (G17) or -(으)ㄹ 거예요.
 - vs -(으)면 (G37): 먹으면 = if or when I eat; 먹고 나면 = once I've finished eating.
+- (teacher) -고 나면 goes right on the stem: 치다 → 치고 나면, 끝나다 → 끝나고 나면 (see mistake 91).
 
 Examples:
 
@@ -553,6 +556,8 @@ Examples:
 - 잠시 쉬고 나면 집중력이 좋아져요. — After a short break, my focus improves.
 - 여름이 가고 나면 날씨가 쌀쌀해져요. — Once summer is over, it gets chilly.
 - 낚시를 하고 나면 마음이 편안해져요. — After I go fishing, I feel relaxed.
+- (teacher) 운동을 하고 나면 기분이 좋아져요. — After I work out, I feel better.
+- 피클볼을 치고 나면 몸이 피곤해져요. — After I play pickleball, my body gets tired.
 
 ### G24 While: -(으)면서 vs -다가
 
@@ -561,6 +566,7 @@ Examples:
 - 운전하면서 음악을 들어요 (both at once) vs 운전하다가 사고가 났어요 (an accident interrupted the drive).
 - (teacher) -(으)면서 goes on verbs. The tense and ending go on the last verb only: 커피를 마시면서 책을 읽고 있어요.
 - Compare -고 (G22), one action and then the next: 커피를 마시고 책을 읽어요 = I drink coffee and then read. 커피를 마시면서 책을 읽어요 = I read while drinking coffee. See mix-up 78.
+- -(으)면서 needs a verb: say 밥을 먹으면서, not 밥으면서.
 
 Examples:
 
@@ -575,6 +581,9 @@ Examples:
 - 한국 시장 커피를 마시면서 음악을 들어요. — I listen to music while drinking coffee from the Korean market.
 - 헬스장에서 운동하면서 음악을 들어요. — I listen to music while working out at the gym.
 - 여자친구를 만났을 때 보통 먹으면서 이야기를 해요. — When I meet my girlfriend, we usually talk while we eat.
+- (teacher) 저는 음악을 들으면서 집안일을 해요. — I do housework while listening to music.
+- 저는 음악을 들으면서 운동해요. 그래서 헬스장에 갈 때 항상 헤드폰을 가지고 가요. — I work out while listening to music, so I always take headphones to the gym.
+- 밥을 먹으면서 보통 유튜브를 봐요. — I usually watch YouTube while I eat.
 
 ### G25 It's been (time) since: -(으)ㄴ 지 + time + 되다
 
@@ -641,6 +650,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 17 | I was wearing thin clothes, so I was cold. | 얇은 옷을 입고 있어서 추웠어요. | G26 |
 | 18 | I listen to music while working out at the gym. | 헬스장에서 운동하면서 음악을 들어요. | G24 |
 | 19 | Right now I'm reading a book while drinking coffee. | 지금 커피를 마시면서 책을 읽고 있어요. | G24, G26 |
+| 20 | After I play pickleball, my body gets tired. | 피클볼을 치고 나면 몸이 피곤해져요. | G23, G17 |
 
 ## Unit 4 · Reasons, background and contrast
 
@@ -834,6 +844,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 - Form: after 받침 -을 수 있다 (먹을 수 있어요); after a vowel -ㄹ 수 있다 (갈 수 있어요); ㄹ stems add only 수 있다 (만들 수, 벌 수). Past: -(으)ㄹ 수 있었어요 / 없었어요.
 - -(으)ㄹ 수 없다 = 못 + V (G10). It also covers possibility: 자격증을 따면 다른 직업에 지원할 수 있어요.
 - -(으)ㄹ 줄 알다/모르다 = know / don't know how (a learned skill). Knowing how is not being good at it: 탈 줄 알지만 잘 못 타요.
+- Answer 어떤 운동을 할 줄 알아요? with the skill itself: 피클볼을 칠 줄 알아요 (치다 → 칠 줄). 잘하다 = to be good at it.
 
 Examples:
 
@@ -841,6 +852,9 @@ Examples:
 - 마지막에 공부를 정말 열심히 해서 졸업할 수 있었어요. — I studied really hard at the end, so I was able to graduate.
 - 한식을 만들 줄 알아요. — I know how to make Korean food.
 - 스케이트를 탈 줄 알지만 잘 못 타요. — I know how to skate, but I'm not good at it.
+- (teacher) 수영할 줄 알지만 스키를 탈 줄 몰라요. — I know how to swim, but I don’t know how to ski.
+- 저는 피클볼을 칠 줄 알아요. — I know how to play pickleball.
+- 짜장면은 아직 만들 줄 몰라요. 그래서 배우고 싶어요. — I don’t know how to make jajangmyeon yet, so I want to learn.
 
 ### G34 May and must not: -아/어도 되다, -(으)면 안 되다
 
@@ -941,6 +955,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 13 | If I had enough money and time, I'd like to learn scuba diving. | 돈과 시간이 충분하다면 스쿠버다이빙을 배우고 싶어요. | G37 |
 | 14 | When I'm fishing, time goes by fast. | 낚시를 하다 보면 시간이 빨리 가요. | G69 |
 | 15 | If you keep practicing pickleball, you'll get good at it. | 피클볼을 연습하다 보면 잘 치게 될 거예요. | G69, G17 |
+| 16 | I know how to play pickleball. | 피클볼을 칠 줄 알아요. | G33 |
 
 ## Unit 6 · Plans, intentions and purpose
 
@@ -957,6 +972,8 @@ Cover the Answer column. Say each sentence in Korean, then check.
 - -(으)ㄹ게요 is only for "I" or "we", only with verbs, and answers someone. Negative: 안 늦을게요 = 늦지 않을게요. 돕다 → 도울게요.
 - -(으)ㄹ 거예요 can also guess about others: 아마 집에서 잘 거예요. A softer guess is -(으)ㄹ 것 같아요 (G15).
 - -(으)려고 했는데 = I meant to, but … -(으)려고요 = I'm going to (a short, casual answer): 공원에 가서 걸으려고요.
+- (teacher) -(으)ㄹ까 하다 = be thinking of doing: an idea, not a fixed plan. After 받침 -을까 해요 (먹을까 해요); after a vowel add ㄹ: 배우 + ㄹ까 해요 = 배울까 해요, 가다 → 갈까 해요. See mix-up 80.
+- Keep the place particle: 크리스마스 마켓에 갈까 해요 (see mistakes 87–88).
 
 Examples:
 
@@ -965,6 +982,10 @@ Examples:
 - 미안해요, 스케줄이 나오면 전화할게요. — Sorry, I'll call you when my schedule comes out.
 - 밤에 별을 보려고 했는데 날씨가 흐렸어요. — I meant to see the stars at night, but it was cloudy.
 - 건강이 나빠지지 않도록 평소에 건강 관리를 잘할게요. — I'll take good care of my health so it doesn't get worse. (할게요 = I promise; 할 거예요 = plain future)
+- (teacher) 이번 주말에는 친구를 만날까 해요. — This weekend I’m thinking of meeting a friend.
+- 이번 주말에 크리스마스 마켓에 갈까 해요. — This weekend I’m thinking of going to the Christmas market.
+- 크리스마스 기념품을 살까 해요. — I’m thinking of buying a Christmas souvenir.
+- 내년에 새로운 한국 요리를 배울까 해요. — Next year I’m thinking of learning a new Korean dish.
 
 ### G39 Decided: -기로 하다
 
@@ -1009,6 +1030,7 @@ Examples:
 - (teacher) 할로윈을 위해서 테네시에 갔어요? 아니요, 산하고 폭포를 보려고 갔어요. — Did you go to Tennessee for Halloween? No, I went to see the mountains and waterfalls.
 - 추수감사절에 여자친구가 우리 가족한테 인사하러 와요. — At Thanksgiving my girlfriend is coming to say hello to my family.
 - 하코네 경치가 예뻐서 형하고 구경하러 갔어요. — The views in Hakone are pretty, so my brother and I went to look around.
+- 시간이 있으면 항상 여자친구하고 피클볼을 치러 가요. — When I have time, I always go play pickleball with my girlfriend. (see mistake 90)
 
 ### G41 If you want to: -(으)려면 … -아/어야 돼요
 
@@ -1115,6 +1137,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 18 | I run every day to stay healthy. | 건강하도록 매일 러닝을 해요. | G65 |
 | 19 | I had decided to go to Japan this weekend (but now I can't). | 이번 주말에 일본에 가기로 했었어요. | G39 |
 | 20 | On the first day, I decided to rest at the hotel. | 첫날에는 호텔에서 쉬기로 했어요. | G39 |
+| 21 | This weekend I’m thinking of going to the Christmas market. | 이번 주말에 크리스마스 마켓에 갈까 해요. | G38 |
 
 ## Unit 7 · Experience, wishes and reactions
 
@@ -1331,6 +1354,7 @@ Examples:
 - Drop 다 from the dictionary form before 대요: 유명하다대요 → 유명하대요.
 - Change the speaker's words when you report them: "저 사람이 제 친구예요" → 저 사람이 대런 씨 친구래요.
 - Quoting word for word: "…"(이)라고 말했어요.
+- (teacher) What someone wants, when they told you: -고 싶다고 했어요. 여자친구가 먹고 싶어해요 = you can see she wants it (G18); 여자친구가 먹고 싶다고 했어요 = she said she wants it. See mix-up 79.
 - N(이)라고 해요 also names or introduces something: 저는 대런이라고 해요. 'Hello'를 한국어로 뭐라고 해요? → '안녕하세요'라고 해요. 받침 → 이라고, no 받침 → 라고.
 - News you heard: -ㄴ/는다고 들었어요 = I heard that …: 올해 눈이 온다고 들었어요.
 - About yourself, just use N이에요/예요: 저는 개발자예요. N(이)라고 해요 gives the name of a job: 차를 수리하는 사람을 정비공이라고 해요.
@@ -1535,6 +1559,7 @@ Examples:
 - 반말: drop 요 from the polite form (사요 → 사, 해요 → 해, 더워요 → 더워). Words change too: 저 → 나, 제가 → 내가, 네 → 응, 아니요 → 아니. Let's = -자 (같이 가자).
 - Honorific -(으)시- respects the person you talk about: 가세요, 가셨어요, 뭐라고 하셨어요?
 - Special words: 먹다/마시다 → 드시다 (먹으세요 → 드세요), 자다 → 주무시다, 생일 → 생신, 에게 → 께. Humble words, for what you do for an elder: 주다 → 드리다, 만나다 → 뵙다 (when an elder gives, use 주시다).
+- (teacher) 반말 with a noun: N(이)야 (커피야, 주말이야). With verbs and adjectives: -아/어 (바빠, 많아).
 
 Examples:
 
@@ -1542,6 +1567,8 @@ Examples:
 - 어머니가 지난 여름에 고향에 가셨어요. — My mother went to her hometown last summer.
 - 제 어머니는 은퇴하셨어요. — My mother has retired.
 - (반말) 응, 김치를 만들 줄 알아. — Yeah, I know how to make kimchi.
+- (teacher, 반말) 나는 요즘 좀 바빠. 오늘도 일이 많아. — I’m kind of busy these days. I have a lot of work today too.
+- (반말) 어제 여자친구하고 피클볼을 쳤어. — Yesterday I played pickleball with my girlfriend.
 
 ### G56 Any at all: 아무 N(이)나
 
@@ -1550,6 +1577,7 @@ Examples:
 - For bad habits it means "just anywhere": 쓰레기를 아무 데나 버려요.
 - vs 아무것도 / 아무도 + negative = nothing / nobody (G10).
 - 아무거나 잘 먹어요 = I'll eat anything (not picky). 아무 때나 is said with a strong ㄸ: \[아뭇때나\].
+- (teacher) To answer “what do you want?”, say what you don’t want first, then 아무 N(이)나: 너무 매운 음식 빼고 아무 음식이나 괜찮아요. For days and times, 다 is enough: 일요일 빼고 다 좋아요.
 
 Examples:
 
@@ -1559,6 +1587,11 @@ Examples:
 - 아무 데나 침을 뱉는 사람이 싫어요. — I don't like people who spit just anywhere.
 - 떡볶이 빼고 아무거나 잘 먹어요. — I eat anything except tteokbokki.
 - 요즘은 한가해요. 아무 때나 좋아요. — I'm not busy these days. Any time is fine.
+- (teacher) 저는 아무 음식이나 잘 먹어요. — I eat any kind of food.
+- 너무 매운 음식 빼고 아무 음식이나 괜찮아요. — Any food is fine except food that’s too spicy.
+- 저는 한국 음식은 아무 음식이나 다 좋아요! — When it comes to Korean food, I like anything!
+- 너무 쓴 음료수 빼고 아무거나 괜찮아요. — Anything is fine except drinks that are too bitter.
+- 저는 일요일 빼고 다 좋아요. 평일은 일해서 주말이 좋아요. — Any day but Sunday is fine. I work on weekdays, so weekends are good.
 
 ### G57 Instead of, on top of: 대신에, 에다가 … 까지
 
@@ -1634,6 +1667,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 14 | The thief got caught by the police. | 도둑이 경찰한테 잡혔어요. | G58 |
 | 15 | When I fish, I wear a hat and a jacket. | 낚시를 할 때는 모자에다가 재킷을 입어요. | G57 |
 | 16 | In Japan, I want to eat sushi and ramen. | 일본에서 초밥에다가 라멘을 먹고 싶어요. | G57 |
+| 17 | Anything is fine except drinks that are too bitter. | 너무 쓴 음료수 빼고 아무거나 괜찮아요. | G56 |
 
 ## Unit 10 · Getting things ready and sharing jobs
 

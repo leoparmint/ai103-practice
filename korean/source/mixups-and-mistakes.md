@@ -86,6 +86,8 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 76 | 청소 / 장소 | cleaning vs place (the teacher's note on the Lesson 38 slide) | "A place I often go is Lake Allatoona": 제가 자주 가는 (청소 / 장소)는 앨라투나 호수예요. | 장소 | V40 |
 | 77 | 놓여 있다 / 걸려 있다 | sitting on something (a desk, a table) vs hanging (on a wall, a hanger) | "There's a calendar on the wall": 벽에 달력이 (놓여 있어요 / 걸려 있어요). | 걸려 있어요 | G67, V40 |
 | 78 | -고 / -(으)면서 | one action and then the next vs two actions at the same time | "I read while drinking coffee": 커피를 (마시고 / 마시면서) 책을 읽어요. | 마시면서 | G24, G22 |
+| 79 | -고 싶어해요 / -고 싶다고 했어요 | what someone seems to want (you can see it) vs what they told you they want | “My girlfriend said she wants to eat jajangmyeon”: 여자친구가 짜장면을 (먹고 싶어해요 / 먹고 싶다고 했어요). | 먹고 싶다고 했어요 | G52, G18 |
+| 80 | -(으)ㄹ까 해요 / -(으)ㄹ 거예요 | I’m thinking of it (not decided) vs I will (decided) | “I’m thinking of buying a Christmas souvenir, but I’m not sure yet”: 크리스마스 기념품을 (살까 해요 / 살 거예요). | 살까 해요 | G38 |
 
 ## Your recurring mistakes
 
@@ -179,3 +181,9 @@ Each line is a real correction from your lessons. Cover the Say column, read the
 | 84 | 피클볼이 힘들는 때 건강해져기가 좋아요. | 피클볼은 힘들지만 건강에 좋아요. | teacher's rewrite: "tiring, but good for you" = -지만; good for your health = 건강에 좋다, not -기가 좋다 | G72, G31 |
 | 85 | 헬스장이 밝하고 깨끗해서 운동하기가 좋아요. | 헬스장이 밝고 깨끗해서 운동하기가 좋아요. | 밝다 is not a 하다 word: 밝 + 고 = 밝고, said \[발꼬\] | V19 |
 | 86 | 조지아는 겨울에 날씨가 주워서 달리기를 하기가 힘들어요. | 조지아는 겨울에 날씨가 추워서 달리기를 하기가 힘들어요. | spelling: 춥다 → 추워서 (ㅊ, not ㅈ) | V8 |
+| 87 | 이번 주말에 크리스마스 마켓 갈까 해요. | 이번 주말에 크리스마스 마켓에 갈까 해요. | 가다 takes 에 for the place (the teacher added 에) | G2, G38 |
+| 88 | 내년에 새로운 한국 요리를 배우까 해요. | 내년에 새로운 한국 요리를 배울까 해요. | after a vowel, add ㄹ: 배우 + ㄹ까 해요 = 배울까 해요 (the teacher added ㄹ) | G38 |
+| 89 | 제 여자친구는 제일 좋아하는 음식 짜장면이에요. | 제 여자친구는 제일 좋아하는 음식이 짜장면이에요. | the thing you’re naming takes 이/가 (the teacher added 이) | G1 |
+| 90 | 시간이 있으면 여자친구하고 피클볼을 치 가요. | 시간이 있으면 여자친구하고 피클볼을 치러 가요. | go to do it = V-(으)러 가다 (the teacher added 러) | G40 |
+| 91 | 피클볼을 치 나면 항상 재밌어요. | 피클볼을 치고 나면 항상 재밌어요. | once you’ve done it = V-고 나면 (the teacher added 고) | G23 |
+| 92 | 몸이 피곤해서 집에 빨리 가서 자요. | 몸이 피곤해져서 집에 빨리 가서 자요. | you get tired after playing, a change = A-아/어지다 (the teacher added 져) | G17 |

@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V40
+## Sets V12–V41
 
 ### V12 Shopping and money
 
@@ -1023,3 +1023,27 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 문장 | sentence | 숙제로 문장을 네 개 썼어요 |
 | 맞아요 | That's right. | 한국 날씨가 춥죠? 맞아요. (G48) |
 | 개발하다 | to develop (software) | 개발하는 것이 아주 어렵죠? · 개발자 (V17) |
+
+### V41 A Christmas market, YouTube and anything but coffee
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 안부 · 근황 | how someone is doing · what they’ve been up to lately | 안부와 근황 (unit title) · 안부를 묻다 = to ask how someone is |
+| 크리스마스 마켓 | Christmas market | 이번 주말에 크리스마스 마켓에 갈까 해요 |
+| 일 년에 한 번 | once a year | 크리스마스 마켓은 일 년에 한 번 있어요 |
+| 헤드폰 | headphones | 헬스장에 갈 때 항상 헤드폰을 가지고 가요 |
+| 유튜브 | YouTube | 밥을 먹으면서 유튜브를 봐요 |
+| 동물 다큐멘터리 | animal documentary | 동물 = animal · 요즘은 동물 다큐멘터리 유튜브를 봐요 |
+| 영화 리뷰 | movie review | 영화 리뷰 유튜브를 많이 봐요 |
+| 짜장면 | jajangmyeon, black-bean noodles | 제 여자친구가 제일 좋아하는 음식이 짜장면이에요 |
+| 레시피 | recipe | 짜장면 레시피 |
+| 스파게티 면 | spaghetti noodles | 면 = noodles · the teacher wrote 스파게티 누들 |
+| 새롭게 | newly, as something new | 올해 새롭게 배우고 싶은 것 · 새롭다 → 새로운 (V28) |
+| 음료수 | drink, beverage | 너무 쓴 음료수 빼고 아무거나 괜찮아요 · 쓰다 = bitter (V11) |
+| 언제든지 | anytime, whenever | = 아무 때나 (G56) |
+| 어느 곳이든 | anywhere at all | = 아무 데나 (G56) |
+| 특별히 | especially, in particular | 특별히 먹고 싶은 음식이 없어요 |
+| 글쎄요 | Well…, hmm (when you’re not sure) | 글쎄요… 음… |
+| 배가 아프다 | to have a stomachache | 너무 매우면 배가 아파요 |
+| 피곤해지다 | to get tired | 피클볼을 치고 나면 몸이 피곤해져요 (G17) |
+| 반말 | casual speech (for close friends) | 친한 친구에게 반말로 이야기해요 (G55) · ↔ 존댓말 = polite speech |

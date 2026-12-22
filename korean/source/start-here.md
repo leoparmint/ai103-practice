@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-Vocabulary and grammar from every lesson with both teachers through December 15, 2026: 816 words and phrases in 40 sets, 72 grammar points in 10 units, and your most common mix-ups and mistakes, set up so you test yourself first and read second.
+Vocabulary and grammar from every lesson with both teachers through December 21, 2026: 835 words and phrases in 41 sets, 72 grammar points in 10 units, and your most common mix-ups and mistakes, set up so you test yourself first and read second.
 
 ## How to study
 
@@ -71,6 +71,7 @@ Write the date and how many items you missed in each cell (10/9 · 3). If you mi
 | V38 | A bright living room and a trip to Lake Tahoe |  |  |  |  |  |
 | V39 | A thriller night, food you can't eat and the home you want |  |  |  |  |  |
 | V40 | A café, your desk and things on the wall |  |  |  |  |  |
+| V41 | A Christmas market, YouTube and anything but coffee |  |  |  |  |  |
 | Unit 1 | Particles and basics (G1–G10, G63, G70) |  |  |  |  |  |
 | Unit 2 | Describing (G11–G19) |  |  |  |  |  |
 | Unit 3 | Time and order (G20–G26, G64) |  |  |  |  |  |
@@ -110,6 +111,7 @@ Write the date and how many items you missed in each cell (10/9 · 3). If you mi
 - Lesson 36 (Dec 7, 2026), 거실 창문이 커서 경치를 구경하기가 좋아요, with Sooyoung: 대런-260531 and the A-36 lesson PDF; homework five sentences with -기가 좋다. A hard PC game with your girlfriend, working on the weekend, a planned trip to Lake Tahoe, and describing your home (messy or clean, spacious or narrow, bright or dark, lots of stuff). Added V38, new G72 (V-기(가) 좋다) with Unit 8 self-test rows 26–27, examples in G6, G9, G17, G31, G37, G45 and G52, mix-ups 72–73 and mistake 81.
 - Lesson 37 (Dec 14, 2026), 거실 창문이 커서 경치를 구경하기가 좋아요(2), with Sooyoung: 대런-260531, pages 7–9 of the A-36 lesson PDF, and homework feedback 대런-숙제-261207.pdf (your five -기가 좋다 sentences); homework 우리 집 소개. Watching Gone Girl, Korean movies you've seen, food you don't or can't eat, and the home you'd like to live in. Added V39, G10 -지 않다 / -지 못하다 (4 rules, 5 examples, Unit 1 self-test rows 24–25), G72 homework examples and the teacher's fix (Unit 8 self-test rows 28–29), mix-ups 74–75 and mistakes 82–86.
 - Lesson 38 (Dec 15, 2026), 커피를 마시면서 음악을 들어요, with Sooyoung: 대런-260531 and the A-38 lesson PDF; homework 자주 가는 장소 소개 (-(으)면서, -지요?). Strong coffee from the Korean market, what's on your desk and on a café wall (놓여 있다, 걸려 있다), doing two things at once, and checking questions. Added V40, new rules and examples in G24 (-(으)면서 vs -고; Unit 3 self-test rows 18–19), G48 (-지요? / -죠? forms; Unit 7 self-test rows 17–18) and G67 (놓여 있다, 걸려 있다; Unit 10 self-test rows 7–8), and mix-ups 76–78. The linked homework feedback 대런-숙제-261214.pdf (your 우리 집 소개 homework) could not be opened yet, so its corrections are not in.
+- Dec 21, 2026 lesson, 대런\_말하기 연습(1).pdf (teacher’s folder): speaking practice from 세종학당 실용한국어 회화 3, units 1–3 (-(으)면서, -(으)ㄹ까 하다, -(으)ㄹ 줄 알다/모르다, -고 나면, 반말, 아무 N(이)나), with your answers and the teacher’s fixes: music at the gym, YouTube at dinner, a Christmas market this weekend, learning to make jajangmyeon, pickleball with your girlfriend, and “anything but …” answers. Added V41, new rules and examples in G23, G24, G33, G38, G52, G55 and G56, examples in G17, G20 and G40, Unit 3 self-test row 20, Unit 5 self-test row 16, Unit 6 self-test row 21, Unit 9 self-test row 17, mix-ups 79–80 and mistakes 87–92. 대런-260531 has no Lesson 39 yet, and the homework feedback 대런-숙제-261214.pdf still can’t be opened.
 
 ## Sources
 

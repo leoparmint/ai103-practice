@@ -198,6 +198,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A190 | \[벽\] | 벽 = wall · V40 |
 | A191 | \[세요\] | 세다 = strong (coffee) · V40 |
 | A192 | \[끝내\] | 끝내다 = finish something; 끝나다 = it ends · V40, G10 |
+| A193 | \[헤드폰\] | 헤드폰 = headphones · V41 |
+| A194 | \[크리스마스 마켓\] | 크리스마스 마켓 = Christmas market · V41 |
+| A195 | \[음료수\] | 음료수 = drink; 쓰다 = bitter · V41 |
+| A196 | \[배가 아파요\] | 배가 아프다 = to have a stomachache · V41 |
 
 ## Part B answers
 
@@ -393,6 +397,11 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B188 | \[들으면서\] | 듣다 → 들으면서 (ㄷ irregular) · G24, G19 |
 | B189 | \[넓지요\] | also \[넓죠\]; checking question = -지요? · G48 |
 | B190 | \[걸려 있어요\] | 걸다 → 걸리다 → 걸려 있다 = it's hanging there · G67 |
+| B191 | \[갈까 해요\] | -(으)ㄹ까 하다 = be thinking of doing · G38 |
+| B192 | \[칠 줄\] | 치다 → 칠 줄 알다 = know how to play · G33 |
+| B193 | \[하고 나면\] | once you’ve done it = -고 나면 · G23 |
+| B194 | \[먹으면서\] | two actions at once = -(으)면서 · G24 |
+| B195 | \[아무거나\] | N 빼고 아무거나 = anything except N · G56 |
 
 ## Part C answers
 
@@ -477,6 +486,8 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C77 | \[장소\] | 장소 = place; 청소 = cleaning · V40, mix-up 76 |
 | C78 | \[걸려 있어요\] | on a hanger or a wall = 걸려 있다 · G67, mix-up 77 |
 | C79 | \[산책하면서\] | at the same time = -(으)면서; -고 = one, then the next · G24, mix-up 78 |
+| C80 | \[살까 해요\] | not decided yet = -(으)ㄹ까 해요; -(으)ㄹ 거예요 = decided · G38, mix-up 80 |
+| C81 | \[먹고 싶다고 했어요\] | she told you = -고 싶다고 했어요; -고 싶어해요 = she seems to want it · G52, mix-up 79 |
 
 ## Part D answers
 
@@ -551,6 +562,12 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D67 | \[피클볼은 힘들지만 건강에 좋아요\] | teacher's rewrite: -지만 + 건강에 좋다 · G72, G31, mistake 84 |
 | D68 | \[밝고\] | 밝 + 고 = 밝고, said like 발꼬 · V19, mistake 85 |
 | D69 | \[추워서\] | 춥다 → 추워서 · V8, mistake 86 |
+| D70 | \[블루리지에 갈까 해요\] | 가다 takes 에 for the place · G38, mistake 87 |
+| D71 | \[배울까 해요\] | 배우 + ㄹ까 해요 · G38, mistake 88 |
+| D72 | \[운동이 피클볼이에요\] | also \[운동은 피클볼이에요\]; the noun you name needs a particle · G1, mistake 89 |
+| D73 | \[낚시하러 가요\] | go to do it = V-(으)러 가다 · G40, mistake 90 |
+| D74 | \[하고 나면\] | once you’ve done it = V-고 나면 · G23, mistake 91 |
+| D75 | \[피곤해져요\] | a change = A-아/어지다 · G17, mistake 92 |
 
 ## Part E model answers
 

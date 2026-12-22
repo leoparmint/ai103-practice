@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-540 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
+557 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
 
 ## How to use this workbook
 
@@ -10,10 +10,10 @@ Do one part per session, closed-book, and check it the moment you finish.
 
 | Part | What you do | Items | Time |
 | --- | --- | --- | --- |
-| A | Vocabulary in context: write the Korean word from an English cue | 192 | about 20 min |
-| B | Grammar forms: put the base word into the right form | 190 | about 25 min |
-| C | Mixed review: choose the pattern yourself | 79 | about 10 min |
-| D | Fix the mistake: correct the part in \[brackets\] | 69 | about 10 min |
+| A | Vocabulary in context: write the Korean word from an English cue | 196 | about 20 min |
+| B | Grammar forms: put the base word into the right form | 195 | about 25 min |
+| C | Mixed review: choose the pattern yourself | 81 | about 10 min |
+| D | Fix the mistake: correct the part in \[brackets\] | 75 | about 10 min |
 | E | Your turn: finish sentences about your own life | 10 | about 15 min |
 
 1. **Close the notes.** Write in pencil or on a separate sheet so you can redo the workbook later.
@@ -121,7 +121,7 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A47 | 바다에서 수영할 때 물이 너무 ＿＿＿＿＿. (was cold to the touch) |
 | A48 | 길이 ＿＿＿＿＿ 조심하세요. (slippery, + so) |
 
-## Part A · Vocabulary in context (V9–V40)
+## Part A · Vocabulary in context (V9–V41)
 
 ### V9 Home, chores and repairs
 
@@ -426,6 +426,15 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A190 | 제 방 ＿＿＿＿＿에 낚시 사진이 걸려 있어요. (wall) |
 | A191 | 한국 시장 커피가 너무 ＿＿＿＿＿. (strong) |
 | A192 | 숙제를 아직 ＿＿＿＿＿지 못했어요. (finish) |
+
+### V41 A Christmas market, YouTube and anything but coffee
+
+| # | Fill in the blank |
+| --- | --- |
+| A193 | 헬스장에 갈 때 항상 ＿＿＿＿＿을 가지고 가요. (headphones) |
+| A194 | 이번 주말에 ＿＿＿＿＿에 갈까 해요. (Christmas market) |
+| A195 | 너무 쓴 ＿＿＿＿＿ 빼고 아무거나 괜찮아요. (drink) |
+| A196 | 너무 매운 음식을 먹으면 ＿＿＿＿＿. (to have a stomachache) |
 
 ## Part B · Grammar forms (Units 1–3)
 
@@ -790,6 +799,16 @@ Put the word in parentheses into the form the sentence needs; the English says w
 | B189 | 미국은 아주 ＿＿＿＿＿? (넓다: checking, -지요?) |
 | B190 | 제 방 벽에 그림이 ＿＿＿＿＿. (걸다: it's hanging there) |
 
+### Dec 21 lesson
+
+| # | Fill in the blank |
+| --- | --- |
+| B191 | 다음 휴가에는 일본에 다시 ＿＿＿＿＿. (가다: thinking of, -(으)ㄹ까 하다) |
+| B192 | 저는 피클볼을 ＿＿＿＿＿ 알아요. (치다: know how to) |
+| B193 | 운동을 ＿＿＿＿＿ 기분이 좋아져요. (하다: once you’ve done it) |
+| B194 | 밥을 ＿＿＿＿＿ 보통 유튜브를 봐요. (먹다: while) |
+| B195 | 저는 커피 빼고 ＿＿＿＿＿ 다 좋아요. (anything) |
+
 ## Part C · Mixed review
 
 No pattern names here. Read the whole sentence, decide which pattern fits, then write the form. Look-alike patterns are mixed on purpose.
@@ -875,6 +894,8 @@ No pattern names here. Read the whole sentence, decide which pattern fits, then 
 | C77 | (Where you often go) 제가 자주 가는 ＿＿＿＿＿는 블루리지 호수예요. (청소 or 장소) |
 | C78 | (Hanging in the closet) 옷장에 옷이 ＿＿＿＿＿. (놓여 있어요 or 걸려 있어요) |
 | C79 | (At the same time) 공원에서 ＿＿＿＿＿ 경치를 구경해요. (산책하고 or 산책하면서) |
+| C80 | (Not decided yet) 크리스마스 기념품을 ＿＿＿＿＿. (살까 해요 or 살 거예요) |
+| C81 | (She told me) 여자친구가 짜장면을 ＿＿＿＿＿. (먹고 싶어해요 or 먹고 싶다고 했어요) |
 
 ## Part D · Fix the mistake
 
@@ -951,6 +972,12 @@ Each sentence has one mistake, shown in \[brackets\]. Write the correct form in 
 | D67 | \[피클볼이 힘들는 때 건강해져기가 좋아요\]. (Pickleball is tiring, but it's good for your health.) | ＿＿＿＿＿ |
 | D68 | 헬스장이 \[밝하고\] 깨끗해서 운동하기가 좋아요. (bright and) | ＿＿＿＿＿ |
 | D69 | 조지아는 겨울에 날씨가 \[주워서\] 달리기를 하기가 힘들어요. (cold) | ＿＿＿＿＿ |
+| D70 | 다음 주말에 \[블루리지 갈까 해요\]. (thinking of going to Blue Ridge) | ＿＿＿＿＿ |
+| D71 | 내년에 한국어를 더 \[배우까 해요\]. (thinking of learning) | ＿＿＿＿＿ |
+| D72 | 제가 제일 좋아하는 \[운동 피클볼이에요\]. (My favorite sport is pickleball.) | ＿＿＿＿＿ |
+| D73 | 주말에 앨라투나 호수에 \[낚시하 가요\]. (go fishing) | ＿＿＿＿＿ |
+| D74 | 달리기를 \[하 나면\] 기분이 좋아져요. (once I’ve run) | ＿＿＿＿＿ |
+| D75 | 밤늦게까지 일을 하다 보면 점점 \[피곤해요\]. (get tired) | ＿＿＿＿＿ |
 
 ## Part E · Your turn
 
