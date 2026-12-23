@@ -88,6 +88,9 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 78 | -고 / -(으)면서 | one action and then the next vs two actions at the same time | "I read while drinking coffee": 커피를 (마시고 / 마시면서) 책을 읽어요. | 마시면서 | G24, G22 |
 | 79 | -고 싶어해요 / -고 싶다고 했어요 | what someone seems to want (you can see it) vs what they told you they want | “My girlfriend said she wants to eat jajangmyeon”: 여자친구가 짜장면을 (먹고 싶어해요 / 먹고 싶다고 했어요). | 먹고 싶다고 했어요 | G52, G18 |
 | 80 | -(으)ㄹ까 해요 / -(으)ㄹ 거예요 | I’m thinking of it (not decided) vs I will (decided) | “I’m thinking of buying a Christmas souvenir, but I’m not sure yet”: 크리스마스 기념품을 (살까 해요 / 살 거예요). | 살까 해요 | G38 |
+| 81 | 좋아하다 / 좋다 | verb “to like”, the thing takes 을/를 vs adjective “to be good, nice”, the thing takes 이/가 | “I like sitting”: 앉아 있는 것이 (좋아해요 / 좋아요). | 좋아요 | G12 |
+| 82 | -다 보면 / -다 보니 | if you keep doing it (a general or future result) vs because I kept doing it (it already happened) | “As I kept studying, my Korean improved”: 한국어를 계속 (공부하다 보면 / 공부하다 보니) 실력이 늘었어요. | 공부하다 보니 | G69, G74 |
+| 83 | -느라(고) / -는 바람에 | I was busy doing it, so … vs something happened, so … (a bad result) | “I didn’t bring my paddle, so I couldn’t play”: 패들을 안 (가지고 오느라 / 가지고 오는 바람에) 못 쳤어요. | 가지고 오는 바람에 | G59, G73 |
 
 ## Your recurring mistakes
 
@@ -187,3 +190,9 @@ Each line is a real correction from your lessons. Cover the Say column, read the
 | 90 | 시간이 있으면 여자친구하고 피클볼을 치 가요. | 시간이 있으면 여자친구하고 피클볼을 치러 가요. | go to do it = V-(으)러 가다 (the teacher added 러) | G40 |
 | 91 | 피클볼을 치 나면 항상 재밌어요. | 피클볼을 치고 나면 항상 재밌어요. | once you’ve done it = V-고 나면 (the teacher added 고) | G23 |
 | 92 | 몸이 피곤해서 집에 빨리 가서 자요. | 몸이 피곤해져서 집에 빨리 가서 자요. | you get tired after playing, a change = A-아/어지다 (the teacher added 져) | G17 |
+| 93 | 회사가 멀어서 단니기가 좋지 않아요. | 회사가 멀어서 다니기가 좋지 않아요. | spelling: 다니다 has no ㄴ 받침 on 다 (the teacher crossed out 단) | G72 |
+| 94 | 집 근처에 많이 한국 식당이 있어서 먹기가 좋아요. | 집 근처에 많은 한국 식당이 있어서 한국 음식을 먹기가 좋아요. | before a noun use 많은; 많이 goes before a verb. The teacher also added what you eat: 한국 음식을 | G11, G72 |
+| 95 | 제가 자주 가는 곳는 영화관이에요. | 제가 자주 가는 곳은 영화관이에요. | after a 받침 the topic marker is 은: 곳 + 은 | G1 |
+| 96 | 보통 여자 친구하나 형하고 갈 가요. | 보통 여자 친구나 형하고 같이 가요. | or = N(이)나 (친구 + 나); together = 같이 | G7 |
+| 97 | 제가 제일 좋아하는 영화가 무서 영화예요. | 제가 제일 좋아하는 영화가 무서운 영화예요. | 무섭다 is ㅂ irregular: 무섭 + 은 → 무서운 | G11, G19 |
+| 98 | 피커볼장이 너무 재밌어요. | 피클볼장이 너무 재밌어요. | spelling: pickleball = 피클볼 (the teacher wrote 피클볼장) | V23 |

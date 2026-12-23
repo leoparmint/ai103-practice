@@ -202,6 +202,14 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A194 | \[크리스마스 마켓\] | 크리스마스 마켓 = Christmas market · V41 |
 | A195 | \[음료수\] | 음료수 = drink; 쓰다 = bitter · V41 |
 | A196 | \[배가 아파요\] | 배가 아프다 = to have a stomachache · V41 |
+| A197 | \[건물\] | 건물 = building · V42 |
+| A198 | \[실내\] | 실내 = indoors ↔ 밖 · V42 |
+| A199 | \[에어컨\] | 에어컨 = air conditioning · V42 |
+| A200 | \[가까워요\] | 가깝다 is ㅂ irregular: 가까워요 · V42 |
+| A201 | \[설렘\] | 설렘 = excitement, butterflies · V43 |
+| A202 | \[살이 쪘어요\] | 살이 찌다 = to gain weight · V43 |
+| A203 | \[앉아 있는\] | 앉아 있다 = to be sitting; before a noun 앉아 있는 · V43, G12 |
+| A204 | \[노력해요\] | 노력하다 = to make an effort · V43 |
 
 ## Part B answers
 
@@ -402,6 +410,11 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B193 | \[하고 나면\] | once you’ve done it = -고 나면 · G23 |
 | B194 | \[먹으면서\] | two actions at once = -(으)면서 · G24 |
 | B195 | \[아무거나\] | N 빼고 아무거나 = anything except N · G56 |
+| B196 | \[가지고 오는 바람에\] | something happened, so (bad result) = V-는 바람에 · G73 |
+| B197 | \[공부하다 보니\] | as I kept doing it (already happened) = -다 보니 · G74 |
+| B198 | \[편하기는 하지만\] | it’s true that …, but = -기는 하지만 · G31 |
+| B199 | \[거는 편이에요\] | 걸다 drops ㄹ: 거는 편이에요 · G16 |
+| B200 | \[못할까 봐\] | worried it might = -(으)ㄹ까 봐 · G51 |
 
 ## Part C answers
 
@@ -488,6 +501,9 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C79 | \[산책하면서\] | at the same time = -(으)면서; -고 = one, then the next · G24, mix-up 78 |
 | C80 | \[살까 해요\] | not decided yet = -(으)ㄹ까 해요; -(으)ㄹ 거예요 = decided · G38, mix-up 80 |
 | C81 | \[먹고 싶다고 했어요\] | she told you = -고 싶다고 했어요; -고 싶어해요 = she seems to want it · G52, mix-up 79 |
+| C82 | \[보니\] | it already happened = -다 보니; -다 보면 = if you keep doing it · G74, mix-up 82 |
+| C83 | \[좋아요\] | after 이/가 use the adjective 좋다; 을/를 + 좋아하다 · G12, mix-up 81 |
+| C84 | \[오는 바람에\] | the rain happened, so (bad result) = -는 바람에; -느라 = busy doing it yourself · G73, mix-up 83 |
 
 ## Part D answers
 
@@ -568,6 +584,12 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D73 | \[낚시하러 가요\] | go to do it = V-(으)러 가다 · G40, mistake 90 |
 | D74 | \[하고 나면\] | once you’ve done it = V-고 나면 · G23, mistake 91 |
 | D75 | \[피곤해져요\] | a change = A-아/어지다 · G17, mistake 92 |
+| D76 | \[다니고\] | 다니다 has no ㄴ 받침 on 다 · G72, mistake 93 |
+| D77 | \[많은\] | before a noun use 많은 · G11, mistake 94 |
+| D78 | \[곳은\] | 곳 + 은 after a 받침 · G1, mistake 95 |
+| D79 | \[여자친구나\] | or = N(이)나 · G7, mistake 96 |
+| D80 | \[무서운 영화\] | 무섭다 → 무서운 (ㅂ irregular) · G11, mistake 97 |
+| D81 | \[피클볼\] | spelling: 피클볼 · V23, mistake 98 |
 
 ## Part E model answers
 

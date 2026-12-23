@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-557 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
+579 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
 
 ## How to use this workbook
 
@@ -10,10 +10,10 @@ Do one part per session, closed-book, and check it the moment you finish.
 
 | Part | What you do | Items | Time |
 | --- | --- | --- | --- |
-| A | Vocabulary in context: write the Korean word from an English cue | 196 | about 20 min |
-| B | Grammar forms: put the base word into the right form | 195 | about 25 min |
-| C | Mixed review: choose the pattern yourself | 81 | about 10 min |
-| D | Fix the mistake: correct the part in \[brackets\] | 75 | about 10 min |
+| A | Vocabulary in context: write the Korean word from an English cue | 204 | about 20 min |
+| B | Grammar forms: put the base word into the right form | 200 | about 25 min |
+| C | Mixed review: choose the pattern yourself | 84 | about 10 min |
+| D | Fix the mistake: correct the part in \[brackets\] | 81 | about 10 min |
 | E | Your turn: finish sentences about your own life | 10 | about 15 min |
 
 1. **Close the notes.** Write in pencil or on a separate sheet so you can redo the workbook later.
@@ -121,7 +121,7 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A47 | 바다에서 수영할 때 물이 너무 ＿＿＿＿＿. (was cold to the touch) |
 | A48 | 길이 ＿＿＿＿＿ 조심하세요. (slippery, + so) |
 
-## Part A · Vocabulary in context (V9–V41)
+## Part A · Vocabulary in context (V9–V43)
 
 ### V9 Home, chores and repairs
 
@@ -435,6 +435,24 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A194 | 이번 주말에 ＿＿＿＿＿에 갈까 해요. (Christmas market) |
 | A195 | 너무 쓴 ＿＿＿＿＿ 빼고 아무거나 괜찮아요. (drink) |
 | A196 | 너무 매운 음식을 먹으면 ＿＿＿＿＿. (to have a stomachache) |
+
+### V42 Moving day and a pickleball gym in another neighborhood
+
+| # | Fill in the blank |
+| --- | --- |
+| A197 | 피클볼장 ＿＿＿＿＿이 커요. 사람도 많아요. (building) |
+| A198 | 우리 동네 피클볼장은 밖에 있어요. 다른 동네 피클볼장은 ＿＿＿＿＿에 있어요. (indoors) |
+| A199 | 조지아 여름은 너무 더워서 ＿＿＿＿＿이 아주 중요해요. (air conditioning) |
+| A200 | 피클볼장은 집에서 ＿＿＿＿＿. 차를 타고 20분 걸려요. (to be close) |
+
+### V43 A drama night: hangovers, ruts and love triangles
+
+| # | Fill in the blank |
+| --- | --- |
+| A201 | 오랫동안 만나다 보니 ＿＿＿＿＿이 없어요. (butterflies, excitement) |
+| A202 | 요즘 야식을 많이 먹는 바람에 ＿＿＿＿＿. (gained weight) |
+| A203 | 재택근무를 하면 ＿＿＿＿＿ 시간이 너무 많아요. (to be sitting) |
+| A204 | 불편한 상황에서 저는 상대방을 이해해 주려고 ＿＿＿＿＿. (to make an effort) |
 
 ## Part B · Grammar forms (Units 1–3)
 
@@ -809,6 +827,16 @@ Put the word in parentheses into the form the sentence needs; the English says w
 | B194 | 밥을 ＿＿＿＿＿ 보통 유튜브를 봐요. (먹다: while) |
 | B195 | 저는 커피 빼고 ＿＿＿＿＿ 다 좋아요. (anything) |
 
+### Dec 22 lessons
+
+| # | Fill in the blank |
+| --- | --- |
+| B196 | 피클볼 패들을 안 ＿＿＿＿＿ 여자친구하고 같이 못 쳤어요. (가지고 오다: because of, a bad result) |
+| B197 | 한국어를 계속 ＿＿＿＿＿ 한국어 실력이 늘었어요. (공부하다: as I kept doing it) |
+| B198 | 재택근무는 ＿＿＿＿＿ 집중이 잘 안 돼요. (편하다: it’s true that …, but) |
+| B199 | 저는 처음 만난 사람에게 말을 잘 ＿＿＿＿＿. (걸다: I tend to) |
+| B200 | 여자친구의 아버지가 제 한국어를 이해하지 ＿＿＿＿＿ 걱정돼요. (못하다: worried it might) |
+
 ## Part C · Mixed review
 
 No pattern names here. Read the whole sentence, decide which pattern fits, then write the form. Look-alike patterns are mixed on purpose.
@@ -896,6 +924,9 @@ No pattern names here. Read the whole sentence, decide which pattern fits, then 
 | C79 | (At the same time) 공원에서 ＿＿＿＿＿ 경치를 구경해요. (산책하고 or 산책하면서) |
 | C80 | (Not decided yet) 크리스마스 기념품을 ＿＿＿＿＿. (살까 해요 or 살 거예요) |
 | C81 | (She told me) 여자친구가 짜장면을 ＿＿＿＿＿. (먹고 싶어해요 or 먹고 싶다고 했어요) |
+| C82 | (Already happened) 매일 운동하다 ＿＿＿＿＿ 건강해졌어요. (보면 or 보니) |
+| C83 | (Adjective) 앉아 있는 것이 ＿＿＿＿＿. (좋아해요 or 좋아요) |
+| C84 | (Something happened) 비가 갑자기 ＿＿＿＿＿ 낚시를 못 했어요. (오느라 or 오는 바람에) |
 
 ## Part D · Fix the mistake
 
@@ -978,6 +1009,12 @@ Each sentence has one mistake, shown in \[brackets\]. Write the correct form in 
 | D73 | 주말에 앨라투나 호수에 \[낚시하 가요\]. (go fishing) | ＿＿＿＿＿ |
 | D74 | 달리기를 \[하 나면\] 기분이 좋아져요. (once I’ve run) | ＿＿＿＿＿ |
 | D75 | 밤늦게까지 일을 하다 보면 점점 \[피곤해요\]. (get tired) | ＿＿＿＿＿ |
+| D76 | 형은 집에서 먼 회사를 \[단니고\] 있어요. (goes to work at) | ＿＿＿＿＿ |
+| D77 | 블루리지 근처에 \[많이\] 좋은 호수가 있어요. (many) | ＿＿＿＿＿ |
+| D78 | 제가 주말에 자주 가는 \[곳는\] 앨라투나 호수예요. (the place I often go) | ＿＿＿＿＿ |
+| D79 | 주말에는 \[여자친구하나\] 형하고 같이 피클볼을 쳐요. (my girlfriend or) | ＿＿＿＿＿ |
+| D80 | 저는 \[무서 영화\]를 혼자 못 봐요. (scary movies) | ＿＿＿＿＿ |
+| D81 | 주말에 여자친구하고 \[피커볼\]을 쳤어요. (pickleball) | ＿＿＿＿＿ |
 
 ## Part E · Your turn
 

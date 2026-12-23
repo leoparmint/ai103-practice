@@ -126,6 +126,7 @@ Examples:
 - Each verb keeps its own particle: 호수에서 낚시를 하거나 카페에 가요 (에서 for the activity, 에 for where you go).
 - Put the tense on the last verb only: 낚시를 하거나 피클볼을 쳤어요.
 - A different 이나 comes right after a number and means "as many as": 두 개나 (G63).
+- With people: join the two people with (이)나, then add 하고 같이: 여자친구나 형하고 같이 가요 = I go with my girlfriend or my brother. See mistake 96.
 
 Examples:
 
@@ -139,6 +140,7 @@ Examples:
 - 비가 오면 집에서 빵 만들기나 게임을 추천해요. — If it rains, I recommend baking bread or playing games at home.
 - 제주도나 플로리다에서 스쿠버다이빙을 배우고 싶어요. — I want to learn scuba diving in Jeju or Florida.
 - 긴자 푸드 코트에서 식사나 디저트를 먹을 수 있어요. — At the Ginza food court you can have a meal or dessert.
+- (teacher) 보통 여자친구나 형하고 같이 영화관에 가요. — I usually go to the movies with my girlfriend or my brother.
 
 ### G8 에게/한테/께, 처럼, 같은, 에 대해
 
@@ -197,6 +199,8 @@ Examples:
 - 파스타를 먹지 않아요. 이탈리안 음식을 좋아하지 않아요. — I don't eat pasta. I don't like Italian food.
 - 타코야키를 먹지 못해요. 식감이 마음에 안 들어요. — I can't eat takoyaki. I don't like the texture.
 - 추운 집에서 살고 싶지 않아요. — I don't want to live in a cold house.
+- (teacher) 지금은 일이 많지 않아요. — I don’t have much work right now.
+- (teacher) 그곳까지 걸어가는 것은 흔하지 않아요. 그곳까지 잘 안 걸어가요. — It’s not common to walk there. People don’t usually walk there.
 
 ### G63 As many as: number + (이)나
 
@@ -298,6 +302,7 @@ Examples:
 - Describing a job: V-는 일을 해요 = my work is \~ing. 만들다 → 만드는: 프로그램 만드는 일을 해요. 교사는 가르치는 일을 해요.
 - Say what the work is about. 만드는 일을 해요 alone is incomplete → 프로그램 만드는 일을 해요. 형은 차를 수리하는 일을 해요.
 - Teacher's pattern for trip memories: 제일 + A-았/었던 + N = the most … N (back then): 좋았던 곳, 재밌었던 것, 맛있었던 것. 재밌었던 is said \[재미써떤\].
+- (teacher) 좋아하다 is a verb: the thing you like takes 을/를 (앉아 있는 것을 좋아해요). 좋다 is an adjective: it takes 이/가 (앉아 있는 것이 좋아요). Before a noun: 제가 좋아하는 N.
 
 Examples:
 
@@ -313,6 +318,10 @@ Examples:
 - 제일 좋았던 곳은 긴자예요. — The place I liked best was Ginza.
 - 제일 재밌었던 것은 아키하바라예요. — The most fun thing was Akihabara.
 - 긴자 정원이 제일 맛있었던 것 같아요. — I think the Ginza food court was the most delicious.
+- (teacher) 재택근무를 하면 앉아 있는 시간이 너무 많아요. — When I work from home, I spend too much time sitting.
+- (teacher) 제가 가장 좋아하는 음식은 짬뽕이에요. — My favorite food is jjamppong.
+- (teacher) 제가 좋아하는 사람은 잘 웃는 사람이에요. — I like people who smile a lot.
+- 제가 자주 가는 피클볼장은 다른 동네에 있어요. — The pickleball place I often go to is in another neighborhood.
 
 ### G13 Adverbs: A-게, 많이, 열심히
 
@@ -374,6 +383,7 @@ Examples:
 - Verbs: stem + -는 편이다 (자주 하는 편이에요). Adjectives: -(으)ㄴ 편이다 (조용한 편이에요).
 - Past: -는 편이었어요. "Because I tend to": -는 편이라서.
 - It softens statements about habits and personality, often with 자주, 많이, 잘, 더.
+- To ask about someone’s habits: -는 편이에요? (이해해 주는 편이에요?). ㄹ stems drop ㄹ: 걸다 → 말을 거는 편이에요.
 
 Examples:
 
@@ -390,6 +400,8 @@ Examples:
 - 저는 농구를 좋아하는 편이에요. 그래서 매일 농구를 봐요. — I tend to like basketball, so I watch it every day.
 - 저는 보통 여자친구하고 수다를 떠는 편이에요. — I usually chat with my girlfriend. (ㄹ stems drop ㄹ before -는: 떨다 → 떠는)
 - 저는 추수감사절 음식을 안 좋아하는 편이에요. 입맛에 안 맞아요. — I tend not to like Thanksgiving food. It doesn't suit my taste.
+- (teacher) 정인 씨는 처음 만난 사람에게 말을 잘 거는 편이에요. — Jeong-in tends to start conversations easily with people she’s just met.
+- (teacher) 불편한 상황에서 상대방을 이해해 주는 편이에요? 네, 이해해 주려고 노력해요. — Do you tend to be understanding in uncomfortable situations? Yes, I try to be.
 
 ### G17 Change: A-아/어지다 vs V-게 되다
 
@@ -420,6 +432,8 @@ Examples:
 - 늦게까지 청소를 해서 집이 많이 깨끗해졌어요. — I cleaned until late, so the house got a lot cleaner. (see mistake 71)
 - 어렸을 때 제 성격이 어두웠어요. 근데 대학교에 간 후에 더 밝아졌어요. — When I was young I was gloomy. But after I went to college, I got more cheerful.
 - (teacher) 피클볼을 치고 나면 몸이 피곤해져서 집에 빨리 가서 자요. — After pickleball I get tired, so I go home quickly and sleep. (see mistake 92)
+- (teacher) 하루 종일 쉬다 보니 컨디션이 좋아졌어요. — After resting all day, I felt better. (G74)
+- 지난 주말에는 다시 바빠졌어요. — Last weekend I got busy again.
 
 ### G18 Other people's feelings and wishes
 
@@ -507,6 +521,7 @@ Examples:
 - 일본에 갔을 때 꼭 오마카세를 먹고 싶어요. — When I go to Japan, I really want to have omakase.
 - 대학교 때 미식축구 경기가 있을 때 가끔 비행기를 날렸어요. — In college, when there was a football game, I sometimes flew a plane.
 - (teacher) 그런데 가끔 질 때는 기분이 안 좋아요. = 가끔 져서 기분이 안 좋아요. — But sometimes when we lose, I’m in a bad mood.
+- (teacher) 어렸을 때 누나하고 영화관에 갔어요. 영화관에 가서 아이언맨을 봤어요. — When I was little, I went to the movie theater with my older sister and saw Iron Man.
 
 ### G21 After and before: -(으)ㄴ 후에, -기 전에
 
@@ -584,6 +599,7 @@ Examples:
 - (teacher) 저는 음악을 들으면서 집안일을 해요. — I do housework while listening to music.
 - 저는 음악을 들으면서 운동해요. 그래서 헬스장에 갈 때 항상 헤드폰을 가지고 가요. — I work out while listening to music, so I always take headphones to the gym.
 - 밥을 먹으면서 보통 유튜브를 봐요. — I usually watch YouTube while I eat.
+- 저는 팝콘을 먹으면서 영화를 봐요. — I watch movies while eating popcorn. (your homework)
 
 ### G25 It's been (time) since: -(으)ㄴ 지 + time + 되다
 
@@ -730,6 +746,7 @@ Examples:
 - -지만 = but, after any stem: 일이 어렵지만 재미있어요. Past: -았/었지만.
 - -기는 하다 = it's true that …, but. It concedes the point, then a 'but' follows: 먹기는 하지만, 보기는 했는데.
 - For the past, use -기는 했어요. Don't say 'but' twice: 바쁘기는 하지만 하지만 → 바쁘기는 해요. 하지만 …
+- Adjectives and nouns work the same way: 편하기는 하지만, 맛있기는 하지만. Nouns: N이기는 하지만 (연인이기는 하지만).
 
 Examples:
 
@@ -737,6 +754,10 @@ Examples:
 - 우리 회사는 월급을 많이 주기는 하지만 일이 많아서 힘들어요. — My company does pay well, but there's so much work that it's hard.
 - 3D 프린터를 사고 싶었지만 결국 사지 않았어요. — I wanted to buy a 3D printer, but in the end I didn't.
 - (teacher) 주말에 여자친구하고 게임을 했는데 재밌었지만 어려웠어요. — This weekend I played a game with my girlfriend; it was fun, but it was hard. (past on both sides: 재밌었지만 … 어려웠어요)
+- (teacher) 야식은 맛있기는 하지만 건강에 안 좋아요. — Late-night snacks are tasty, but they’re bad for your health.
+- (teacher) 재택근무는 편하기는 하지만 집중이 잘 안 돼요. — Working from home is convenient, but it’s hard to focus.
+- (teacher) 재택근무는 편하기는 하지만 앉아 있는 시간이 많아요. — Working from home is convenient, but I spend a lot of time sitting.
+- (teacher) 오랫동안 만난 연인이기는 하지만 설렘이 없어요. — They’ve been a couple for a long time, but there are no butterflies.
 
 ### G32 Even if: -아/어도, 아무리 -아/어도
 
@@ -807,6 +828,24 @@ Examples:
 - 너무 더워 가지고 바다에서 수영하고 싶어요. — It's so hot that I want to go swimming in the ocean.
 - 여자친구에게 선물을 받아 가지고 기분이 좋아요. — I got a present from my girlfriend, so I'm in a good mood.
 
+### G73 Because of (bad result): V-는 바람에
+
+- Form: verb stem + 는 바람에, the same for every stem: 마시는 바람에, 오는 바람에, 먹는 바람에. ㄹ stems drop ㄹ: 놀다 → 노는 바람에.
+- Meaning: because A happened (often something sudden or a slip-up), B happened. B is a bad or unexpected result.
+- No past tense before 는 바람에. The tense goes on the last verb: 마시는 바람에 … 샀어요.
+- Not for good results (use N 덕분에, G61), and not before a request or suggestion.
+- It’s mostly used with verbs. The teacher also used it with an adjective: 바쁘다 → 너무 바쁜 바람에.
+- vs -느라(고) (G59): -느라 = I was busy doing A, so B. -는 바람에 = something happened, so B, and A and B can have different subjects.
+
+Examples:
+
+- (teacher) 술을 많이 마시는 바람에 약국에 가서 술 깨는 약을 샀어요. — She drank too much, so she went to the pharmacy and bought hangover medicine.
+- (teacher) 정인 씨는 지갑을 안 가지고 오는 바람에 약국에서 약값을 못 냈어요. — Jeong-in didn’t bring her wallet, so she couldn’t pay for the medicine.
+- (teacher) 지난주에 피클볼 패들을 안 가지고 오는 바람에 여자친구하고 같이 못 쳤어요. — Last week I didn’t bring my pickleball paddle, so I couldn’t play with my girlfriend.
+- (teacher) 저는 요즘 야식을 많이 먹는 바람에 살이 쪘어요. — I’ve been eating a lot of late-night snacks, so I’ve gained weight.
+- (teacher) 기석 씨가 너무 바쁜 바람에 정인 씨가 행복하지 않아요. — Gi-seok is too busy, so Jeong-in isn’t happy.
+- 비가 갑자기 오는 바람에 낚시를 못 했어요. — It suddenly rained, so I couldn’t fish.
+
 ### Unit 4 self-test
 
 Cover the Answer column. Say each sentence in Korean, then check.
@@ -836,6 +875,9 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 21 | My girlfriend looks pretty whatever she wears. | 여자친구는 어떤 옷을 입어도 예뻐요. | G32 |
 | 22 | Maybe because it was cold yesterday, I couldn't catch any fish. | 어제 날씨가 추워서 그런지 물고기를 못 잡았어요. | G28 |
 | 23 | Even if I want to buy those clothes, I won't wait in line. | 그 옷을 사고 싶어도 저는 안 기다릴 거예요. | G32 |
+| 24 | I didn’t bring my pickleball paddle, so I couldn’t play with my girlfriend. | 피클볼 패들을 안 가지고 오는 바람에 여자친구하고 같이 못 쳤어요. | G73 |
+| 25 | It suddenly rained, so I couldn’t fish. | 비가 갑자기 오는 바람에 낚시를 못 했어요. | G73 |
+| 26 | Working from home is convenient, but I spend a lot of time sitting. | 재택근무는 편하기는 하지만 앉아 있는 시간이 많아요. | G31 |
 
 ## Unit 5 · Can, may, must, must not, if
 
@@ -934,6 +976,23 @@ Examples:
 - 여행을 자주 다니다 보면 행복해질 수도 있어요. — If you travel often, you might become happier.
 - 스트레스를 받다 보면 낚시를 하고 싶어져요. — When the stress keeps building, I start wanting to go fishing.
 
+### G74 As I kept doing it: V-다(가) 보니
+
+- Form: verb stem + -다(가) 보니. 가 usually drops: 운동하다 보니, 공부하다 보니, 만나다 보니. No 받침 change.
+- Meaning: as I kept doing V (again and again, for a while), this happened or I found this. The result has already happened, so the second part is past or a state now: 건강해졌어요, 실력이 늘었어요, 설렘이 없어요.
+- vs -다(가) 보면 (G69): 보면 = if you keep doing it (a general or future result). 보니 = because I kept doing it (what already happened).
+- A change in the result (teacher’s note): adjective → -아/어졌어요 (건강해졌어요, 좋아졌어요); verb → -게 되었어요 (좋아하게 되었어요). See G17.
+
+Examples:
+
+- (teacher) 열심히 운동하다 보니 건강해졌어요. — As I kept working out hard, I got healthier.
+- (teacher) 한국어를 계속 공부하다 보니 한국어 실력이 늘었어요. — As I kept studying Korean, my Korean improved.
+- (teacher) 커피를 매일 마시다 보니 좋아하게 되었어요. — After drinking coffee every day, I came to like it.
+- (teacher) 하루 종일 쉬다 보니 컨디션이 좋아졌어요. — After resting all day, I felt better.
+- (teacher) 바빠서 일을 많이 하다 보니 점심을 못 먹었어요. — I was busy and kept working, so I couldn’t eat lunch.
+- (teacher) 오랫동안 만나다 보니 설렘이 없어요. — After dating for a long time, there are no butterflies anymore.
+- 피클볼을 자주 치다 보니 잘 치게 되었어요. — Playing pickleball often, I got good at it.
+
 ### Unit 5 self-test
 
 Cover the Answer column. Say each sentence in Korean, then check.
@@ -956,6 +1015,8 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 14 | When I'm fishing, time goes by fast. | 낚시를 하다 보면 시간이 빨리 가요. | G69 |
 | 15 | If you keep practicing pickleball, you'll get good at it. | 피클볼을 연습하다 보면 잘 치게 될 거예요. | G69, G17 |
 | 16 | I know how to play pickleball. | 피클볼을 칠 줄 알아요. | G33 |
+| 17 | As I kept studying Korean, my Korean improved. | 한국어를 계속 공부하다 보니 한국어 실력이 늘었어요. | G74 |
+| 18 | After resting all day, I felt better. | 하루 종일 쉬다 보니 컨디션이 좋아졌어요. | G74, G17 |
 
 ## Unit 6 · Plans, intentions and purpose
 
@@ -1242,6 +1303,8 @@ Examples:
 - 한국 날씨가 춥죠? 맞아요, 한국 날씨가 추워요. — The weather in Korea is cold, isn't it? That's right, it's cold.
 - 개발하는 것이 아주 어렵죠? 네, 개발하는 것이 아주 어려워요. — Developing software is really hard, isn't it? Yes, it's really hard.
 - '나를 찾아줘'가 재미있죠? 네, 정말 재밌었어요. — Gone Girl is fun, isn't it? Yes, it was really fun.
+- (teacher) 약사를 처음 만났는데도 말을 잘하더라고요. — I noticed she talked easily with the pharmacist, even though they’d just met.
+- 영화관에서 보는 영화가 더 재미있죠? — Movies are more fun at the theater, right? (your homework)
 
 ### Unit 7 self-test
 
@@ -1340,6 +1403,8 @@ Examples:
 - 선생님한테 혼날까 봐 미리 숙제를 했어요. — I did my homework ahead of time because I was worried the teacher would scold me.
 - 자격증 시험에 떨어질까 봐 미리미리 공부했어요. — I studied well ahead of time because I was worried I'd fail my certification exam.
 - 발표할 때 실수할까 봐 미리미리 준비해요. — I prepare well ahead in case I make a mistake in a presentation.
+- (teacher) 이 드라마에서 주인공들이 삼각관계가 될까 봐 걱정돼요. — I’m worried the main characters in this drama will end up in a love triangle.
+- (teacher) 여자친구의 아버지가 제 한국어를 이해하지 못할까 봐 더 열심히 공부하고 있어요. — I’m worried my girlfriend’s father won’t understand my Korean, so I’m studying harder.
 
 ### G52 Reporting what people say: -다고 하다, -대요
 
@@ -1397,6 +1462,7 @@ Examples:
 - 후지산을 볼 수 있다고 들었는데 날씨가 흐려서 잘 못 봤어요. — I heard you could see Mount Fuji, but it was cloudy, so I couldn't see it well.
 - 하코네에서 후지산을 볼 수 있을 거라고 들었어요. — I heard we'd be able to see Mount Fuji from Hakone.
 - 여자친구가 봄에는 꽃가루 때문에 타호 호수가 흐리다고 했어요. — My girlfriend said Lake Tahoe is hazy in spring because of the pollen.
+- (teacher) 오늘 밤에 어벤저스를 보러 가는데, 사람들이 이 영화가 나쁘다고 했어요. 그래도 보러 가려고 해요. — I’m going to see The Avengers tonight. People said it’s bad, but I’m still going to see it.
 
 ### G53 Making nouns: -는 것, -기
 
@@ -1492,6 +1558,10 @@ Examples:
 - 헬스장이 밝고 깨끗해서 운동하기가 좋아요. — The gym is bright and clean, so it's a nice place to work out.
 - 조지아는 겨울에 날씨가 추워서 달리기를 하기가 힘들어요. — In Georgia it's cold in winter, so it's hard to go running.
 - (teacher) 피클볼은 힘들지만 건강에 좋아요. 날씨가 안 좋지만 피클볼 하기가 좋아요. — Pickleball is tiring, but it's good for your health. The weather isn't nice, but it's a good day for pickleball.
+- 집에 사무실이 있어서 집에서 일하기가 좋아요. — I have an office at home, so it’s good for working from home. (your homework)
+- 회사가 멀어서 다니기가 좋지 않아요. — The company is far, so it’s not easy to commute there. (멀어서 is said \[머러서\]; see mistake 93)
+- (teacher) 집 근처에 많은 한국 식당이 있어서 한국 음식을 먹기가 좋아요. — There are lots of Korean restaurants near my house, so it’s easy to eat Korean food. (see mistake 94)
+- (teacher) 바다가 너무 멀어서 낚시를 하기가 좋지 않아요. — The ocean is too far, so it’s not easy to go fishing there.
 
 ### Unit 8 self-test
 

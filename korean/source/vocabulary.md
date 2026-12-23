@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V41
+## Sets V12–V43
 
 ### V12 Shopping and money
 
@@ -1047,3 +1047,51 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 배가 아프다 | to have a stomachache | 너무 매우면 배가 아파요 |
 | 피곤해지다 | to get tired | 피클볼을 치고 나면 몸이 피곤해져요 (G17) |
 | 반말 | casual speech (for close friends) | 친한 친구에게 반말로 이야기해요 (G55) · ↔ 존댓말 = polite speech |
+
+### V42 Moving day and a pickleball gym in another neighborhood
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 진행되다 | to be in progress, to move along | 일이 천천히 진행되고 있어요 |
+| 천천히 | slowly | ↔ 빨리 · 휴가라서 일이 천천히 되고 있어요 |
+| 수업을 바꾸다 | to change (reschedule) a class | 지난주에 너무 바빠서 수업을 바꿨어요 |
+| 한국인 | Korean (person) | = 한국 사람 |
+| 모두 | all, everyone | 친구의 남자친구의 친구들이 모두 한국인이에요 |
+| 짬뽕 | jjamppong, spicy seafood noodle soup | 이사가 끝난 후에 짜장면하고 짬뽕을 먹었어요 |
+| 모습 | the look of a place or person | 피클볼장의 모습을 설명해 주세요 = describe what it looks like |
+| 건물 | building | 피클볼장 건물이 커요 |
+| 샤워장 · 드레스룸 | showers · changing room | 이 건물에 샤워장하고 드레스룸이 있어요 |
+| 층 · 몇 층 | floor, story · which floor | 1층 = 일 층 · 몇 층에 있어요? |
+| 시설 | facility | 1층에 많은 시설이 있어요 · 숙박 시설 = lodging |
+| 가깝다 ↔ 멀다 | to be close ↔ far | ㅂ irregular: 가까워요 · 집에서부터 차를 타고 20분 걸려요 |
+| 걸어서 | on foot | 걸어서 20분 걸려요? · by car = 차를 타고, 차로 (V28) |
+| 흔하다 · 흔하지 않다 | to be common · not common | 그곳까지 걸어가는 것은 흔하지 않아요 = 잘 안 걸어가요 |
+| 동네 | neighborhood | 이 동네는 비싸서 아주 깨끗해요 · 다른 동네 |
+| 에어컨 | air conditioning | 조지아 여름은 너무 더워서 에어컨이 아주 중요해요 |
+| 실내 ↔ 밖 | indoors ↔ outside | 우리 동네 피클볼장은 밖에 있어요. 다른 동네 피클볼장은 실내에 있어요 |
+| 영화관 | movie theater | 제가 자주 가는 곳은 영화관이에요 |
+| 무섭다 · 무서운 영화 | to be scary · a scary movie | ㅂ irregular: 무서워요, 무서운 (see mistake 97) |
+
+### V43 A drama night: hangovers, ruts and love triangles
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 술 깨는 약 | hangover medicine | 깨다 = to sober up, wake up · 미국에는 술 깨는 약이 없어요 |
+| 숙취 | hangover | 술을 마신 후에 숙취가 있어요 |
+| 약국 · 약사 · 약값 | pharmacy · pharmacist · cost of medicine | 약국에서 약값을 못 냈어요 |
+| 전화를 받다 | to answer the phone | 친구가 전화를 안 받았어요 |
+| 계산(을) 하다 | to pay (the bill) | 계산을 못 했어요 = she couldn’t pay |
+| 똑바로 | properly, straight | 계산을 똑바로 하고 싶었어요 |
+| 연인 · 연인 사이 | couple · a couple’s relationship | 심심한 연인 사이인 것 같아요 |
+| 권태기 | a rut in a relationship | 두 사람은 권태기인 것 같아요 |
+| 설렘 | excitement, butterflies | 오랫동안 만나다 보니 설렘이 없어요 (G74) |
+| 관계 · 삼각관계 | relationship · love triangle | 어색한 관계가 될 것 같아요 · 인간관계 (V25) |
+| 살이 찌다 | to gain weight | ↔ 살을 빼다 · 야식을 많이 먹는 바람에 살이 쪘어요 (G73) |
+| 패들 | (pickleball) paddle | 피클볼 패들을 안 가지고 왔어요 |
+| 상황 | situation | 불편한 상황에서도 다 이해해 줘요 |
+| 상대방 | the other person | 상대방을 이해해 주는 편이에요? |
+| 참다 | to put up with, hold it in | 아니요, 저는 안 참아요 |
+| 노력하다 | to try hard, make an effort | 이해해 주려고 노력해요 |
+| 컨디션이 좋아지다 | to feel better (body, energy) | 하루 종일 쉬다 보니 컨디션이 좋아졌어요 |
+| 앉아 있다 | to be sitting | 재택근무를 하면 앉아 있는 시간이 많아요 |
+| 줌 미팅 | Zoom meeting | 여자친구의 아버지를 줌 미팅으로 만났어요 |
