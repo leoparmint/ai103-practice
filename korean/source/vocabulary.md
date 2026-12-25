@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V43
+## Sets V12–V44
 
 ### V12 Shopping and money
 
@@ -1095,3 +1095,33 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 컨디션이 좋아지다 | to feel better (body, energy) | 하루 종일 쉬다 보니 컨디션이 좋아졌어요 |
 | 앉아 있다 | to be sitting | 재택근무를 하면 앉아 있는 시간이 많아요 |
 | 줌 미팅 | Zoom meeting | 여자친구의 아버지를 줌 미팅으로 만났어요 |
+
+### V44 A letdown movie, forgotten keys and small joys
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 해장(을) 하다 · 해장 방법 | to cure a hangover · a hangover remedy | 술을 마신 후에 배를 편안하게 해요 · 저는 술을 안 마셔서 해장 방법이 없어요 |
+| 취하다 | to get drunk | 저는 한 번도 취한 적이 없어요 (G45) · not 휴식을 취하다 (V29) |
+| 표를 구하다 | to get (hold of) a ticket | 인기가 많아서 표를 구하기가 힘들었어요 (G72) |
+| 역시 | as expected, just as I thought | 역시 재미없었어요 · ↔ 생각보다 · see mix-up 85 |
+| 돈이 아깝다 | to be a waste of money | 영화가 재미없어서 돈이 아까워요! |
+| 이해가 안 가다 | to not get it, to make no sense | 왜 인기가 많은지 이해가 안 가요 |
+| 깜빡하다 | to forget (for a moment) | 저는 열쇠를 자주 깜빡해요 · like 잊어버리다 |
+| 열쇠 | key | 여자친구 집에도 열쇠가 있어요 |
+| 곤란하다 | to be in a tough spot | 열쇠를 깜빡해서 곤란했던 적이 있어요 |
+| 왔다 갔다 하다 · 왕복 | to go back and forth · round trip | 왔다 갔다 하는 데 1시간 걸려요 (G75) |
+| 모르는 사람 | a stranger | 모르는 사람에게 도움을 받은 적이 없어요 |
+| 도움을 받다 ↔ 도움을 주다 | to get help ↔ to give help | 모르는 사람에게 도움을 준 적이 있어요 |
+| 할머니 | an elderly woman, grandmother | 시장에 모르는 할머니가 있었어요 |
+| 대신 | in someone’s place, for them | 제가 대신 계산해 줬어요 (G57) |
+| 첫인상 | first impression | said \[처딘상\] · 그 친구의 첫인상이 무서웠어요 |
+| 실제 · 실제 성격 | real, actual · someone’s real personality | 실제 성격은 친절했어요 |
+| 친절하다 | to be kind | 생각보다 친절했어요 |
+| 알고 보니 | it turned out | 알고 보니 친절한 사람이었어요 (G9) |
+| 편안하다 | to be comfortable, at ease | 편안한 사람이 더 좋아요 · 마음이 편안해지다 (V32) |
+| 솔직하게 | honestly, openly | 솔직하게 저 자신을 보여 줄 수 있어요 |
+| 심장마비 | heart attack | 심장마비에 걸리다, like 감기에 걸리다 · 만날 때마다 설레면 심장마비에 걸릴 것 같아요 |
+| 일상 · 반복되다 | daily life · to be repeated | 일상 is said \[일쌍\] · 반복되는 일상이 지루해요 |
+| 재미를 찾다 | to look for something fun | 새로운 취미나 재미를 찾아요 |
+| 소확행 | a small but sure happiness | 제 소확행은 호수에서 친구하고 낚시하는 것이에요 |
+| 사장 | boss, owner | not 시장 (market) · see mix-up 84 |

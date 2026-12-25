@@ -93,6 +93,7 @@ Examples:
 - 여행 갈 때마다 카메라를 가져가요. — Every time I travel, I take a camera.
 - 두 시간 반 동안 청소를 했어요. — I cleaned for two and a half hours.
 - 밤 열두 시까지 청소를 했어요. — I cleaned until midnight. (까지 = until)
+- (teacher) 만날 때마다 설레면 너무 힘들 것 같아요. — I think it would be exhausting to get butterflies every time we meet.
 
 ### G6 도, 만, 밖에, 빼고
 
@@ -141,6 +142,8 @@ Examples:
 - 제주도나 플로리다에서 스쿠버다이빙을 배우고 싶어요. — I want to learn scuba diving in Jeju or Florida.
 - 긴자 푸드 코트에서 식사나 디저트를 먹을 수 있어요. — At the Ginza food court you can have a meal or dessert.
 - (teacher) 보통 여자친구나 형하고 같이 영화관에 가요. — I usually go to the movies with my girlfriend or my brother.
+- (teacher) 반복되는 일상이 지루할 때는 새로운 취미나 재미를 찾아요. — When my daily routine gets boring, I look for a new hobby or something fun.
+- (teacher) 예를 들어 새로운 운동을 시작하거나 여행을 가요. — For example, I start a new sport or go on a trip.
 
 ### G8 에게/한테/께, 처럼, 같은, 에 대해
 
@@ -167,6 +170,7 @@ Examples:
 - 가장 = 제일 = the most. Put the adjective or verb right after it: 가장 빠른 차.
 - To pick one from a group, use N 중에서, not 보다: 모든 영화 중에서 제일 좋아요.
 - Frame from class: 가장 중요하게 보는 것은 N이에요 = what I value most is N.
+- 생각보다 = it turned out differently from what you expected (often better). 역시 = just as you expected. 알고 보니 = it turned out (you found out the truth later). See mix-up 85.
 
 Examples:
 
@@ -176,6 +180,8 @@ Examples:
 - 물건을 살 때 퀄리티를 가장 중요하게 봐요. — When I buy things, quality matters most to me.
 - 저보다 여자친구가 피클볼을 더 잘해요. — My girlfriend is better at pickleball than me.
 - (teacher) 봄보다 여름이 더 좋아요. 봄에는 꽃가루가 많아요. — Summer is better than spring. There's a lot of pollen in spring.
+- (teacher) 역시 재미없었어요. ↔ 생각보다 재미있었어요. — As expected, it wasn’t fun. ↔ It was more fun than I expected.
+- (teacher) 그 친구의 첫인상이 무서웠어요. 근데 알고 보니 실제 성격은 친절했어요. — My first impression of that friend was that he was scary. But it turned out he’s actually kind.
 
 ### G10 Negatives: 안, 못, -지 않다, -지 못하다, 하나도, 아무것도
 
@@ -322,6 +328,7 @@ Examples:
 - (teacher) 제가 가장 좋아하는 음식은 짬뽕이에요. — My favorite food is jjamppong.
 - (teacher) 제가 좋아하는 사람은 잘 웃는 사람이에요. — I like people who smile a lot.
 - 제가 자주 가는 피클볼장은 다른 동네에 있어요. — The pickleball place I often go to is in another neighborhood.
+- (teacher) 저는 편안한 사람이 더 좋아요. = 저는 편안한 사람을 더 좋아해요. — I prefer people who make me feel at ease. (이/가 좋아요, 을/를 좋아해요)
 
 ### G13 Adverbs: A-게, 많이, 열심히
 
@@ -402,6 +409,9 @@ Examples:
 - 저는 추수감사절 음식을 안 좋아하는 편이에요. 입맛에 안 맞아요. — I tend not to like Thanksgiving food. It doesn't suit my taste.
 - (teacher) 정인 씨는 처음 만난 사람에게 말을 잘 거는 편이에요. — Jeong-in tends to start conversations easily with people she’s just met.
 - (teacher) 불편한 상황에서 상대방을 이해해 주는 편이에요? 네, 이해해 주려고 노력해요. — Do you tend to be understanding in uncomfortable situations? Yes, I try to be.
+- (teacher) 저는 처음 만난 사람과 쉽게 친해지는 편이에요. 특히 취미가 같으면 빨리 친해져요. — I tend to make friends easily with people I’ve just met, especially if we have the same hobby.
+- (teacher) 저는 사실 낯을 가리는 편이에요. 그래서 말을 별로 안 해요. — Actually, I tend to be shy around new people, so I don’t talk much.
+- (teacher) 저는 집에 있는 것을 좋아하는 편이에요. — I tend to like staying home.
 
 ### G17 Change: A-아/어지다 vs V-게 되다
 
@@ -641,6 +651,20 @@ Examples:
 - 집에 오자마자 고양이한테 밥을 줬어요. — As soon as I got home, I fed my cat.
 - 너무 피곤해서 호텔에 가자마자 잤어요. — I was so tired that I fell asleep as soon as I got to the hotel.
 
+### G75 It takes (time) to do it: V-는 데 + time + 걸리다
+
+- Form: verb stem + -는 데, with no 받침 difference: 가는 데, 만드는 데, 왔다 갔다 하는 데. Then the time and 걸리다 (V28): 1시간 걸려요.
+- Meaning: how long an action takes. Past: 걸렸어요. Ask with 얼마나: 가는 데 얼마나 걸려요?
+- Spacing: 데 is a noun here (“for doing it”), so write a space: 하는 데. 하는데 with no space is the “and, but” ending (G30). See mix-up 86.
+- With places you can also use N에서 N까지: 집에서 피클볼장까지 20분 걸려요.
+
+Examples:
+
+- (teacher) 왔다 갔다 하는 데 1시간 걸리네요! — It takes an hour to go there and back!
+- 여자친구 집에 가는 데 30분 정도 걸려요. — It takes about 30 minutes to get to my girlfriend’s place.
+- 김치찌개를 만드는 데 1시간 걸렸어요. — It took an hour to make kimchi stew.
+- 블루리지 호수에 가는 데 차로 2시간 정도 걸려요. — It takes about two hours by car to get to Lake Blue Ridge.
+
 ### Unit 3 self-test
 
 Cover the Answer column. Say each sentence in Korean, then check.
@@ -667,6 +691,8 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 18 | I listen to music while working out at the gym. | 헬스장에서 운동하면서 음악을 들어요. | G24 |
 | 19 | Right now I'm reading a book while drinking coffee. | 지금 커피를 마시면서 책을 읽고 있어요. | G24, G26 |
 | 20 | After I play pickleball, my body gets tired. | 피클볼을 치고 나면 몸이 피곤해져요. | G23, G17 |
+| 21 | It takes about 30 minutes to get to my girlfriend’s place. | 여자친구 집에 가는 데 30분 정도 걸려요. | G75 |
+| 22 | It takes an hour to go there and back! | 왔다 갔다 하는 데 1시간 걸리네요! | G75, G48 |
 
 ## Unit 4 · Reasons, background and contrast
 
@@ -716,6 +742,8 @@ Examples:
 - 호수가 잔잔해서 그런지 낚시를 하고 싶어요. — Maybe because the lake is calm, I want to go fishing.
 - 지난번에 낚시를 했을 때 날씨가 추워서 그런지 물고기가 별로 없었어요. — Last time I went fishing, maybe because it was cold, there weren't many fish.
 - 하코네에는 호수가 있어서 그런지 날씨가 추웠어요. — Maybe because Hakone has a lake, it was cold.
+- (teacher) 그 할머니가 돈이 없어서 그런지 계산을 못 하고 있었어요. — Maybe because she had no money, the elderly woman couldn’t pay.
+- (teacher) 저는 긴장되는 것이 싫어서 그런지 편안한 사람이 좋아요. — Maybe because I don’t like feeling nervous, I like people who put me at ease.
 
 ### G29 You see: -거든요
 
@@ -1227,6 +1255,7 @@ Examples:
 - Most common with -아/어 보다: 가 본 적이 있어요? Answer: 네, … 적이 있어요 / 아니요, … 적이 없어요.
 - "I don't think I've ever": -(으)ㄴ 적이 없는 것 같아요.
 - Teacher's note: -(으)ㄴ 적이 있어요 is for an experience from some time before (have you ever). For something you did on the trip you just took, use the plain past: 팬케이크를 먹었어요. See mix-up 61.
+- Never once: 한 번도 V-(으)ㄴ 적이 없다: 한 번도 취한 적이 없어요. For a past state, use -았/었던 적: 곤란했던 적이 있어요 = there have been times I was in a tough spot.
 
 Examples:
 
@@ -1237,6 +1266,10 @@ Examples:
 - (teacher) 바다에서 낚시를 해 본 적 있어요? 아니요, 없어요. — Have you ever fished in the ocean? No, I haven't.
 - 타호 호수에 가 본 적이 없어요. 처음이에요. — I've never been to Lake Tahoe. It'll be my first time.
 - 도쿄에서 푹신푹신한 팬케이크를 먹었어요. 전에도 먹은 적이 있어요. — I had fluffy pancakes in Tokyo. I've had them before, too.
+- (teacher) 저는 술을 안 마셔서 한 번도 취한 적이 없어요. — I don’t drink, so I’ve never once been drunk.
+- (teacher) 모르는 사람에게 도움을 받은 적이 있어요? 아니요, 도움을 받은 적이 없어요. — Have you ever gotten help from a stranger? No, I haven’t.
+- 어렸을 때 모르는 사람에게 도움을 준 적이 있어요. — When I was young, I once helped a stranger.
+- 열쇠를 깜빡해서 곤란했던 적이 있어요. — There have been times I forgot my keys and was in a tough spot.
 
 ### G46 I hope: -았/었으면 좋겠다
 
@@ -1330,6 +1363,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 16 | Tokyo had a lot of people, so it was crowded (I noticed). | 도쿄는 사람이 많아서 복잡하더라고요. | G48 |
 | 17 | America is really big, isn't it? (short form) | 미국은 아주 넓죠? | G48 |
 | 18 | We agreed to meet on Saturday, right? | 우리 토요일에 만나기로 했지요? | G48, G39 |
+| 19 | I don’t drink, so I’ve never once been drunk. | 저는 술을 안 마셔서 한 번도 취한 적이 없어요. | G45 |
 
 ## Unit 8 · Questions inside sentences, worries, quoting, making nouns
 
@@ -1357,6 +1391,7 @@ Examples:
 - 어머니에게 차로 데려다줄 수 있는지 물어봤어요. — I asked my mother if she could give me a ride.
 - 참치초밥을 어디서 먹었는지 기억이 안 나요. — I don't remember where I ate the tuna sushi.
 - 혼자 긴자에 가서 어디에 갈지 걱정됐어요. — I went to Ginza alone, so I was worried about where to go.
+- (teacher) 왜 인기가 많은지 모르겠어요. 이해가 안 가요. — I don’t know why it’s so popular. I don’t get it.
 
 ### G50 Might: -(으)ㄹ지도 모르다
 
@@ -1428,6 +1463,7 @@ Examples:
 - Telling what someone said with 말했어요 works the same way: 편하다 → 편하다고, 고맙다 → 고맙다고, 잘됐다 → 잘됐다고, 다행이다 → 다행이라고 말했어요. Word for word: "고마워요"라고 말했어요. Both mean the same thing.
 - Keep the tense of the words that were said: 먹고 싶다고 말했어요 = he said "I want to eat"; 먹고 싶었다고 말했어요 = he said "I wanted to eat."
 - Heard that you can: -(으)ㄹ 수 있다 + -다고 → 볼 수 있다고 들었어요. Heard that it will: -(으)ㄹ 거예요 → -(으)ㄹ 거라고 들었어요 (거 is a noun, so 라고).
+- What you said you would do: -(으)ㄹ 거라고 했어요 = I said I would: 영화관에 갈 거라고 했어요. Keep 라고 after 거.
 
 Examples:
 
@@ -1463,6 +1499,10 @@ Examples:
 - 하코네에서 후지산을 볼 수 있을 거라고 들었어요. — I heard we'd be able to see Mount Fuji from Hakone.
 - 여자친구가 봄에는 꽃가루 때문에 타호 호수가 흐리다고 했어요. — My girlfriend said Lake Tahoe is hazy in spring because of the pollen.
 - (teacher) 오늘 밤에 어벤저스를 보러 가는데, 사람들이 이 영화가 나쁘다고 했어요. 그래도 보러 가려고 해요. — I’m going to see The Avengers tonight. People said it’s bad, but I’m still going to see it.
+- (teacher) 어제 저는 영화관에 갈 거라고 했어요. 그래서 숙제를 못 했어요. — Yesterday I said I was going to the movies, so I couldn’t do my homework.
+- (teacher) 엄마가 공항에 데려다 달라고 했어요. — My mom asked me to take her to the airport.
+- (teacher) 여자친구가 저녁을 만들어 달라고 했어요. — My girlfriend asked me to make her dinner.
+- (teacher) 이 영화가 재미없다고 들었어요. 근데 저는 이미 표를 사서 영화를 봤어요. — I heard this movie wasn’t good, but I’d already bought a ticket, so I watched it.
 
 ### G53 Making nouns: -는 것, -기
 
@@ -1492,6 +1532,8 @@ Examples:
 - 피클볼은 배우기 쉬워요. — Pickleball is easy to learn.
 - 운동하기 전에 스트레칭을 하는 게 좋아요. — It's good to stretch before working out.
 - (teacher) 우리는 식당을 예약하는 것이 늦었어요. 그래서 오마카세를 못 갔어요. — We were late booking the restaurant, so we couldn't go to omakase.
+- (teacher) 제 소확행은 호수에서 친구하고 낚시하는 것이에요. — One of my small joys is fishing at the lake with a friend.
+- (teacher) 저는 긴장되는 것이 싫어요. — I don’t like feeling nervous.
 
 ### G62 Guessing questions: -(으)ㄹ까요?
 
@@ -1544,6 +1586,7 @@ Examples:
 - Close to V-기 쉽다 (G53): 피클볼은 배우기 쉬워요 = pickleball is easy to learn.
 - (teacher's homework fix) -기가 좋다 is about how easy or nice it is to do something. "Good for your health" is N에 좋다: 피클볼은 힘들지만 건강에 좋아요. See mix-up 74.
 - -지만 can come before it: 날씨가 안 좋지만 피클볼 하기가 좋아요 (teacher). The opposite is V-기가 힘들다 / 어렵다: 겨울에는 달리기를 하기가 힘들어요.
+- (teacher) Three ways to say it was hard to get a ticket: 표를 구하기가 힘들었어요 = 표를 사기가 어려웠어요 = 표를 사는 것이 어려웠어요 (G53).
 
 Examples:
 
@@ -1562,6 +1605,7 @@ Examples:
 - 회사가 멀어서 다니기가 좋지 않아요. — The company is far, so it’s not easy to commute there. (멀어서 is said \[머러서\]; see mistake 93)
 - (teacher) 집 근처에 많은 한국 식당이 있어서 한국 음식을 먹기가 좋아요. — There are lots of Korean restaurants near my house, so it’s easy to eat Korean food. (see mistake 94)
 - (teacher) 바다가 너무 멀어서 낚시를 하기가 좋지 않아요. — The ocean is too far, so it’s not easy to go fishing there.
+- (teacher) 이 영화가 인기가 많아서 표를 구하기가 힘들었어요. — This movie was so popular that it was hard to get tickets.
 
 ### Unit 8 self-test
 
@@ -1598,6 +1642,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 27 | There's a grocery store near my house, so it's easy to buy fruit. | 집 근처에 식료품 가게가 있어서 과일을 사기가 좋아요. | G72 |
 | 28 | The gym is bright and clean, so it's a nice place to work out. | 헬스장이 밝고 깨끗해서 운동하기가 좋아요. | G72 |
 | 29 | Pickleball is tiring, but it's good for your health. | 피클볼은 힘들지만 건강에 좋아요. | G72 |
+| 30 | The movie was so popular that it was hard to get a ticket. | 영화가 인기가 많아서 표를 구하기가 힘들었어요. | G72 |
 
 ## Unit 9 · Requests, giving and politeness
 
@@ -1671,6 +1716,7 @@ Examples:
 - For clothes, N에다가 N = N plus N, what you wear together, with no 까지: 티셔츠에다가 청바지를 입었어요. 다가 can drop: 티셔츠에 바지를 입었어요.
 - With clothes the verb fits the last item: 정장에다가 구두를 신으세요, 스웨터에다가 목도리를 해요, 패딩에다가 장갑을 껴요 (V30).
 - Food and drink work the same way: 초밥에다가 라멘을 먹고 싶어요. To just name your favorites, list them with 과/하고: 제일 좋아하는 초밥은 연어초밥과 참치초밥이에요 (teacher's rewrite).
+- 대신 on its own (no noun) = in someone’s place, for them, often with -아/어 주다: 제가 대신 계산해 줬어요 = I paid for her.
 
 Examples:
 
@@ -1687,6 +1733,7 @@ Examples:
 - 여자친구는 데이트를 할 때 스웨터에다가 치마를 입어요. — On dates, my girlfriend wears a sweater and a skirt.
 - 일본에서 초밥에다가 라멘을 먹고 싶어요. — In Japan, I want to eat sushi and ramen.
 - 제일 좋아하는 것은 연어초밥에다가 맥주를 먹는 거예요. — My favorite thing is having salmon sushi with a beer.
+- (teacher) 할머니가 계산을 못 하고 있었어요. 그래서 제가 대신 계산해 줬어요. — The elderly woman couldn’t pay, so I paid in her place.
 
 ### G58 Verb pairs: you do it vs it happens
 

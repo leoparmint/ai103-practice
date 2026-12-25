@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-579 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
+592 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
 
 ## How to use this workbook
 
@@ -10,10 +10,10 @@ Do one part per session, closed-book, and check it the moment you finish.
 
 | Part | What you do | Items | Time |
 | --- | --- | --- | --- |
-| A | Vocabulary in context: write the Korean word from an English cue | 204 | about 20 min |
-| B | Grammar forms: put the base word into the right form | 200 | about 25 min |
-| C | Mixed review: choose the pattern yourself | 84 | about 10 min |
-| D | Fix the mistake: correct the part in \[brackets\] | 81 | about 10 min |
+| A | Vocabulary in context: write the Korean word from an English cue | 208 | about 20 min |
+| B | Grammar forms: put the base word into the right form | 204 | about 25 min |
+| C | Mixed review: choose the pattern yourself | 86 | about 10 min |
+| D | Fix the mistake: correct the part in \[brackets\] | 84 | about 10 min |
 | E | Your turn: finish sentences about your own life | 10 | about 15 min |
 
 1. **Close the notes.** Write in pencil or on a separate sheet so you can redo the workbook later.
@@ -121,7 +121,7 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A47 | 바다에서 수영할 때 물이 너무 ＿＿＿＿＿. (was cold to the touch) |
 | A48 | 길이 ＿＿＿＿＿ 조심하세요. (slippery, + so) |
 
-## Part A · Vocabulary in context (V9–V43)
+## Part A · Vocabulary in context (V9–V44)
 
 ### V9 Home, chores and repairs
 
@@ -453,6 +453,15 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A202 | 요즘 야식을 많이 먹는 바람에 ＿＿＿＿＿. (gained weight) |
 | A203 | 재택근무를 하면 ＿＿＿＿＿ 시간이 너무 많아요. (to be sitting) |
 | A204 | 불편한 상황에서 저는 상대방을 이해해 주려고 ＿＿＿＿＿. (to make an effort) |
+
+### V44 A letdown movie, forgotten keys and small joys
+
+| # | Fill in the blank |
+| --- | --- |
+| A205 | 저는 열쇠를 자주 ＿＿＿＿＿. 그래서 곤란했던 적이 있어요. (to forget for a moment) |
+| A206 | 그 친구의 ＿＿＿＿＿이 무서웠어요. 근데 알고 보니 친절했어요. (first impression) |
+| A207 | 재미없다고 들었는데 ＿＿＿＿＿ 재미없었어요. 돈이 아까워요! (as expected) |
+| A208 | 제 ＿＿＿＿＿은 호수에서 친구하고 낚시하는 것이에요. (a small but sure happiness) |
 
 ## Part B · Grammar forms (Units 1–3)
 
@@ -837,6 +846,15 @@ Put the word in parentheses into the form the sentence needs; the English says w
 | B199 | 저는 처음 만난 사람에게 말을 잘 ＿＿＿＿＿. (걸다: I tend to) |
 | B200 | 여자친구의 아버지가 제 한국어를 이해하지 ＿＿＿＿＿ 걱정돼요. (못하다: worried it might) |
 
+### Dec 23 lesson
+
+| # | Fill in the blank |
+| --- | --- |
+| B201 | 엄마가 공항에 ＿＿＿＿＿ 했어요. (데려다 주다: asked me to, for her) |
+| B202 | 저는 술을 안 마셔서 한 번도 ＿＿＿＿＿ 없어요. (취하다: have ever) |
+| B203 | 여자친구 집에 왔다 갔다 ＿＿＿＿＿ 1시간 걸려요. (하다: it takes … to) |
+| B204 | 저는 처음 만난 사람과 쉽게 ＿＿＿＿＿. (친해지다: I tend to) |
+
 ## Part C · Mixed review
 
 No pattern names here. Read the whole sentence, decide which pattern fits, then write the form. Look-alike patterns are mixed on purpose.
@@ -927,6 +945,8 @@ No pattern names here. Read the whole sentence, decide which pattern fits, then 
 | C82 | (Already happened) 매일 운동하다 ＿＿＿＿＿ 건강해졌어요. (보면 or 보니) |
 | C83 | (Adjective) 앉아 있는 것이 ＿＿＿＿＿. (좋아해요 or 좋아요) |
 | C84 | (Something happened) 비가 갑자기 ＿＿＿＿＿ 낚시를 못 했어요. (오느라 or 오는 바람에) |
+| C85 | (It surprised me) 첫인상은 무서웠는데 ＿＿＿＿＿ 친절했어요. (역시 or 생각보다) |
+| C86 | (How long it takes) 김치찌개를 ＿＿＿＿＿ 1시간 걸렸어요. (만드는 데 or 만드는데) |
 
 ## Part D · Fix the mistake
 
@@ -1015,6 +1035,9 @@ Each sentence has one mistake, shown in \[brackets\]. Write the correct form in 
 | D79 | 주말에는 \[여자친구하나\] 형하고 같이 피클볼을 쳐요. (my girlfriend or) | ＿＿＿＿＿ |
 | D80 | 저는 \[무서 영화\]를 혼자 못 봐요. (scary movies) | ＿＿＿＿＿ |
 | D81 | 주말에 여자친구하고 \[피커볼\]을 쳤어요. (pickleball) | ＿＿＿＿＿ |
+| D82 | 주말이 지루할 때는 새로운 재미를 \[시작해요\]. (look for) | ＿＿＿＿＿ |
+| D83 | 여자친구 앞에서는 솔직하게 \[나는\] 보여 줄 수 있어요. (show myself) | ＿＿＿＿＿ |
+| D84 | \[작년\] 친구를 만났을 때 첫인상이 무서웠어요. (last year) | ＿＿＿＿＿ |
 
 ## Part E · Your turn
 

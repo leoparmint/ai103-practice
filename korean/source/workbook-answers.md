@@ -210,6 +210,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A202 | \[살이 쪘어요\] | 살이 찌다 = to gain weight · V43 |
 | A203 | \[앉아 있는\] | 앉아 있다 = to be sitting; before a noun 앉아 있는 · V43, G12 |
 | A204 | \[노력해요\] | 노력하다 = to make an effort · V43 |
+| A205 | \[깜빡해요\] | 깜빡하다 = to forget for a moment · V44 |
+| A206 | \[첫인상\] | 첫인상 = first impression, said \[처딘상\] · V44 |
+| A207 | \[역시\] | 역시 = as expected; 생각보다 = than I expected · V44, mix-up 85 |
+| A208 | \[소확행\] | 소확행 = a small but sure happiness · V44 |
 
 ## Part B answers
 
@@ -415,6 +419,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B198 | \[편하기는 하지만\] | it’s true that …, but = -기는 하지만 · G31 |
 | B199 | \[거는 편이에요\] | 걸다 drops ㄹ: 거는 편이에요 · G16 |
 | B200 | \[못할까 봐\] | worried it might = -(으)ㄹ까 봐 · G51 |
+| B201 | \[데려다 달라고\] | asked me to do it for her = -아/어 달라고 하다 · G52 |
+| B202 | \[취한 적이\] | never once = 한 번도 -(으)ㄴ 적이 없다 · G45 |
+| B203 | \[하는 데\] | it takes (time) to = -는 데 + time + 걸리다, with a space · G75 |
+| B204 | \[친해지는 편이에요\] | I tend to = -는 편이다 · G16 |
 
 ## Part C answers
 
@@ -504,6 +512,8 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C82 | \[보니\] | it already happened = -다 보니; -다 보면 = if you keep doing it · G74, mix-up 82 |
 | C83 | \[좋아요\] | after 이/가 use the adjective 좋다; 을/를 + 좋아하다 · G12, mix-up 81 |
 | C84 | \[오는 바람에\] | the rain happened, so (bad result) = -는 바람에; -느라 = busy doing it yourself · G73, mix-up 83 |
+| C85 | \[생각보다\] | it surprised you = 생각보다; 역시 = just as you expected · G9, mix-up 85 |
+| C86 | \[만드는 데\] | it takes (time) to = -는 데, with a space; -는데 = and, but · G75, mix-up 86 |
 
 ## Part D answers
 
@@ -590,6 +600,9 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D79 | \[여자친구나\] | or = N(이)나 · G7, mistake 96 |
 | D80 | \[무서운 영화\] | 무섭다 → 무서운 (ㅂ irregular) · G11, mistake 97 |
 | D81 | \[피클볼\] | spelling: 피클볼 · V23, mistake 98 |
+| D82 | \[찾아요\] | you look for (찾다) something fun · G7, mistake 99 |
+| D83 | \[저 자신을\] | show myself = 저 자신을 보여 주다 · G54, mistake 100 |
+| D84 | \[작년에\] | 작년 takes 에 · G4, mistake 101 |
 
 ## Part E model answers
 

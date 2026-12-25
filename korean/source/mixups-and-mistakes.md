@@ -91,6 +91,9 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 81 | 좋아하다 / 좋다 | verb “to like”, the thing takes 을/를 vs adjective “to be good, nice”, the thing takes 이/가 | “I like sitting”: 앉아 있는 것이 (좋아해요 / 좋아요). | 좋아요 | G12 |
 | 82 | -다 보면 / -다 보니 | if you keep doing it (a general or future result) vs because I kept doing it (it already happened) | “As I kept studying, my Korean improved”: 한국어를 계속 (공부하다 보면 / 공부하다 보니) 실력이 늘었어요. | 공부하다 보니 | G69, G74 |
 | 83 | -느라(고) / -는 바람에 | I was busy doing it, so … vs something happened, so … (a bad result) | “I didn’t bring my paddle, so I couldn’t play”: 패들을 안 (가지고 오느라 / 가지고 오는 바람에) 못 쳤어요. | 가지고 오는 바람에 | G59, G73 |
+| 84 | 사장 / 시장 | boss, owner vs market | “When I was young, I went to a market”: 어렸을 때 (사장 / 시장)에 갔어요. | 시장 | V44, V39 |
+| 85 | 역시 / 생각보다 | just as I expected vs than I expected (it surprised me) | “I heard it was boring, and as expected, it wasn’t fun”: 재미없다고 들었는데 (역시 / 생각보다) 재미없었어요. | 역시 | G9 |
+| 86 | -는 데 / -는데 | V-는 데 + time + 걸리다 = it takes (time) to V vs the “and, but” ending | “It takes an hour to go there and back”: 왔다 갔다 (하는 데 / 하는데) 1시간 걸려요. | 하는 데 | G75, G30 |
 
 ## Your recurring mistakes
 
@@ -196,3 +199,6 @@ Each line is a real correction from your lessons. Cover the Say column, read the
 | 96 | 보통 여자 친구하나 형하고 갈 가요. | 보통 여자 친구나 형하고 같이 가요. | or = N(이)나 (친구 + 나); together = 같이 | G7 |
 | 97 | 제가 제일 좋아하는 영화가 무서 영화예요. | 제가 제일 좋아하는 영화가 무서운 영화예요. | 무섭다 is ㅂ irregular: 무섭 + 은 → 무서운 | G11, G19 |
 | 98 | 피커볼장이 너무 재밌어요. | 피클볼장이 너무 재밌어요. | spelling: pickleball = 피클볼 (the teacher wrote 피클볼장) | V23 |
+| 99 | 반복되는 일상이 지루할 때는 새로운 재미를 시작해요. | 반복되는 일상이 지루할 때는 새로운 취미나 재미를 찾아요. | you look for (찾다) something fun; you don’t 시작하다 it. The teacher also added 취미나 | G7, V44 |
+| 100 | 솔직하게 나는 보여 줄 수 있어서 그런지… | 솔직하게 저 자신을 보여 줄 수 있어서 그런지 편안한 사람이 좋아요. | “show myself” = 저 자신을 보여 주다 (myself is the thing you show); use polite 저, not 나 | G54, G55 |
+| 101 | 작년 친구를 만났을 때 첫인상이 무서웠어요. | 작년에 친구를 만났을 때 그 친구의 첫인상이 무서웠어요. | 작년 takes 에 (작년에), unlike 어제, 오늘 and 내일. The teacher added 에 | G4 |
