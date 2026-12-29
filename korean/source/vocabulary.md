@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V44
+## Sets V12–V45
 
 ### V12 Shopping and money
 
@@ -1125,3 +1125,27 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 재미를 찾다 | to look for something fun | 새로운 취미나 재미를 찾아요 |
 | 소확행 | a small but sure happiness | 제 소확행은 호수에서 친구하고 낚시하는 것이에요 |
 | 사장 | boss, owner | not 시장 (market) · see mix-up 84 |
+
+### V45 Christmas, an anniversary and a letdown sequel
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 1주년 · 기념일 | first anniversary · anniversary, special day | 1주년 is said \[일쭈년\] · 크리스마스가 여자친구하고 1주년 기념일이었어요 |
+| 문을 닫다 ↔ 문을 열다 | (a shop) to close ↔ to open | 크리스마스는 휴일이라서 가게가 문을 닫아요 · ㄹ stem: 문을 열어요 |
+| 시계 | watch, clock | 여자친구가 저에게 시계를 줬어요 |
+| 목걸이 | necklace | 목 = neck: 목소리, 목걸이, 목도리 (scarf) · 제가 여자친구에게 목걸이를 줬어요 |
+| 목소리 | voice | 목소리가 잘 안 들려요? |
+| 브런치 | brunch | 주말에 친구들하고 브런치를 먹으러 갔어요 |
+| N에서 오다 | to come from (a place) | 제 친구는 위스콘신에서 왔어요 · 비행기를 다섯 시간 탔어요 |
+| 의사 · 의사가 되다 | doctor · to become a doctor | 친구가 의사가 되기 위해서 대학교에 다시 갔어요 (G17, G40) |
+| 기대하다 | to look forward to, to expect (something) | 이 영화를 많이 기대했어요 · 영화가 기대돼요 (V1) · see mix-up 88 |
+| 초반 ↔ 후반 | the first part ↔ the second part (of a movie, a game) | 영화 초반은 재밌었는데 후반은 지루했어요 |
+| 이해가 안 되다 | to not make sense | = 이해가 안 가다 (V44) · 후반은 이해가 안 됐어요 |
+| 쿠키 영상 | post-credits scene | 쿠키 영상이 한 개 있어요 |
+| 그럼에도 불구하고 | even so, nevertheless | 쿠키 영상은 좋았어요. 그럼에도 불구하고 영화가 아쉬웠어요 |
+| 한국 바베큐 | Korean barbecue | the dictionary spelling is 바비큐 · 1월 1일에 가족하고 한국 바베큐를 먹을 거예요 |
+| 자정 | midnight | = 밤 열두 시 · 어제 자정까지 일을 했어요 |
+| 오전 ↔ 오후 | a.m., morning ↔ p.m., afternoon | 오늘은 오전 다섯 시부터 여섯 시까지 일을 했어요 |
+| 데려오다 | to bring (a person) here, to pick someone up | 형이 공항에서 엄마를 데려왔어요 · ↔ 데려다주다 (V21) · see mix-up 87 |
+| 공항 | airport | 엄마를 공항에 데려다줬어요 |
+| 산타 | Santa | 엄마가 플로리다에서 산타하고 사진을 찍었어요 |

@@ -214,6 +214,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A206 | \[첫인상\] | 첫인상 = first impression, said \[처딘상\] · V44 |
 | A207 | \[역시\] | 역시 = as expected; 생각보다 = than I expected · V44, mix-up 85 |
 | A208 | \[소확행\] | 소확행 = a small but sure happiness · V44 |
+| A209 | \[문을 닫아요\] | 문을 닫다 = (a shop) to close ↔ 문을 열다 · V45 |
+| A210 | \[시계\] | 시계 = watch, clock · V45 |
+| A211 | \[초반\] | 초반 = the first part ↔ 후반 · V45 |
+| A212 | \[자정\] | 자정 = midnight, 밤 열두 시 · V45 |
 
 ## Part B answers
 
@@ -423,6 +427,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B202 | \[취한 적이\] | never once = 한 번도 -(으)ㄴ 적이 없다 · G45 |
 | B203 | \[하는 데\] | it takes (time) to = -는 데 + time + 걸리다, with a space · G75 |
 | B204 | \[친해지는 편이에요\] | I tend to = -는 편이다 · G16 |
+| B205 | \[먹으러\] | before 가다, -(으)러 is natural; = 먹기 위해서 · G40 |
+| B206 | \[행복하다고\] | said that = -다고 하다; adjectives keep -다 · G52 |
+| B207 | \[휴일이라서\] | because it is N = N(이)라서 · G27 |
+| B208 | \[아닌 것 같아요\] | I don’t think so = 아닌 것 같아요 · G15 |
 
 ## Part C answers
 
@@ -514,6 +522,8 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C84 | \[오는 바람에\] | the rain happened, so (bad result) = -는 바람에; -느라 = busy doing it yourself · G73, mix-up 83 |
 | C85 | \[생각보다\] | it surprised you = 생각보다; 역시 = just as you expected · G9, mix-up 85 |
 | C86 | \[만드는 데\] | it takes (time) to = -는 데, with a space; -는데 = and, but · G75, mix-up 86 |
+| C87 | \[데려왔어요\] | picked her up = 데려오다; 데려다주다 = drop off · V45, mix-up 87 |
+| C88 | \[기대했어요\] | N을 기대하다 = I look forward to N; N이 기대되다 = N is exciting · V45, mix-up 88 |
 
 ## Part D answers
 
@@ -603,6 +613,7 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D82 | \[찾아요\] | you look for (찾다) something fun · G7, mistake 99 |
 | D83 | \[저 자신을\] | show myself = 저 자신을 보여 주다 · G54, mistake 100 |
 | D84 | \[작년에\] | 작년 takes 에 · G4, mistake 101 |
+| D85 | \[길어서 지루했어요\] | one reason and its result with -아/어서, past for a movie you saw · G27, mistake 102 |
 
 ## Part E model answers
 

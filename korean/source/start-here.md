@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-Vocabulary and grammar from every lesson with both teachers through December 23, 2026: 898 words and phrases in 44 sets, 75 grammar points in 10 units, and your most common mix-ups and mistakes, set up so you test yourself first and read second.
+Vocabulary and grammar from every lesson with both teachers through December 28, 2026: 917 words and phrases in 45 sets, 75 grammar points in 10 units, and your most common mix-ups and mistakes, set up so you test yourself first and read second.
 
 ## How to study
 
@@ -75,6 +75,7 @@ Write the date and how many items you missed in each cell (10/9 · 3). If you mi
 | V42 | Moving day and a pickleball gym in another neighborhood |  |  |  |  |  |
 | V43 | A drama night: hangovers, ruts and love triangles |  |  |  |  |  |
 | V44 | A letdown movie, forgotten keys and small joys |  |  |  |  |  |
+| V45 | Christmas, an anniversary and a letdown sequel |  |  |  |  |  |
 | Unit 1 | Particles and basics (G1–G10, G63, G70) |  |  |  |  |  |
 | Unit 2 | Describing (G11–G19) |  |  |  |  |  |
 | Unit 3 | Time and order (G20–G26, G64, G75) |  |  |  |  |  |
@@ -118,6 +119,7 @@ Write the date and how many items you missed in each cell (10/9 · 3). If you mi
 - Lesson 39 (Dec 22, 2026), \[프리토킹\] 좋아하는 장소, with Sooyoung: 대런-260531 (no homework set), plus the homework feedback that is now shared: 대런-숙제-261214.pdf (your 우리 집 소개 homework) and 대런-숙제-261215.pdf (your 자주 가는 장소 소개 homework). A slow holiday week at work, helping friends move, jajangmyeon and jjamppong after the move, and describing your favorite pickleball gym in another neighborhood. Added V42, examples in G7, G10, G12, G20, G24, G48, G52 and G72, and mistakes 93–98.
 - Dec 22, 2026 lesson, 대런\_말하기 연습(2) (Google Doc and PDF in the teacher’s folder): speaking practice about the drama 《봄밤》 (a hangover, a forgotten wallet at the pharmacy, a couple in a rut), then -는 바람에, -는 편이다, -더라고요, -다 보니, -기는 하지만, 좋아하다 vs 좋다, and -(으)ㄹ까 봐 about meeting your girlfriend’s father. Added V43, new G73 (V-는 바람에, Unit 4 self-test rows 24–25) and G74 (V-다 보니, Unit 5 self-test rows 17–18), new rules and examples in G12, G16 and G31 (Unit 4 self-test row 26), examples in G17, G48 and G51, and mix-ups 81–83.
 - Dec 23, 2026 lesson, 대런\_말하기 연습 (3) (Google Doc and PDF in the teacher’s folder): speaking practice on everyday questions: a disappointing Avengers movie, a hangover remedy when you don’t drink, forgetting your keys, paying for an elderly woman at a market, first impressions, making friends, comfortable vs exciting people, a boring routine, and your small joy (소확행), fishing at the lake. Added V44, new G75 (V-는 데 + time + 걸리다, Unit 3 self-test rows 21–22), new rules and examples in G9 (생각보다, 역시, 알고 보니), G45 (한 번도 … 적이 없다; Unit 7 self-test row 19), G52 (-(으)ㄹ 거라고 했어요), G57 (대신) and G72 (Unit 8 self-test row 30), examples in G5, G7, G12, G16, G28, G49 and G53, mix-ups 84–86 and mistakes 99–101.
+- Dec 28, 2026 lesson, 대런-260531 Lesson 40 (\[프리토킹\] 크리스마스와 새해, Sooyoung): free talk about Christmas and a first anniversary with your girlfriend, gifts, brunch with a friend from Wisconsin, Avengers: Doomsday, New Year’s plans, working late, and picking your mom up from the airport. Added V45, new rules and examples in G15 (그런 것 같아요, 아닌 것 같아요; Unit 2 self-test row 17) and G40 (-기 위해서 = -(으)러 before 가다; Unit 6 self-test row 22), examples in G6, G10, G27, G46, G52, G53 and G75, mix-ups 87–88 and mistake 102.
 
 ## Sources
 

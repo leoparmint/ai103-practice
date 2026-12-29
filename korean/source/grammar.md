@@ -118,6 +118,7 @@ Examples:
 - 백화점에도 사람이 많아요. — The department store is crowded too.
 - 하코네에서 저는 티셔츠밖에 안 입었어요. 그런데 날씨가 너무 추워서 힘들었어요. — In Hakone I only wore a T-shirt. But it was so cold that it was hard.
 - (teacher) 주말에 게임만 했어요? 아니요, 어제 아침에 일도 했어요. — Did you only play games this weekend? No, I also worked yesterday morning.
+- 저는 금요일 빼고 일을 해요. 주말에도 일을 해요. — I work every day except Friday. I work on weekends too.
 
 ### G7 Or: N(이)나 · V-거나
 
@@ -207,6 +208,7 @@ Examples:
 - 추운 집에서 살고 싶지 않아요. — I don't want to live in a cold house.
 - (teacher) 지금은 일이 많지 않아요. — I don’t have much work right now.
 - (teacher) 그곳까지 걸어가는 것은 흔하지 않아요. 그곳까지 잘 안 걸어가요. — It’s not common to walk there. People don’t usually walk there.
+- (teacher) 이 영화는 추천하지 않아요. = 안 추천해요. — I don’t recommend this movie.
 
 ### G63 As many as: number + (이)나
 
@@ -377,6 +379,7 @@ Examples:
 
 - 살 거예요 = I will buy it (definite). 살 것 같아요 = I think I'll buy it (not sure).
 - Give your evidence in the next sentence: 휴일인 것 같아요. 길에 차가 없어요.
+- Handy short answers (teacher): 그런 것 같아요 (I think so) · 괜찮은 것 같아요 (I think it’s fine) · 맞는 것 같아요 (I think that’s right) · 아닌 것 같아요 (I don’t think so).
 
 Examples:
 
@@ -384,6 +387,8 @@ Examples:
 - 여자친구하고 같이 배우면 더 재미있을 것 같아요. — I think it would be more fun to learn with my girlfriend.
 - 하이킹을 열심히 해서 몸이 피곤한 것 같아요. — I hiked hard, so I think I'm worn out.
 - 저는 커피를 좋아한 적이 없는 것 같아요. — I don't think I've ever liked coffee.
+- 오늘 늦게까지 일을 해요? 아닌 것 같아요. 오늘은 일찍 잘 거예요. — Are you working late today? I don’t think so. I’ll go to bed early tonight.
+- 가족이 한국 음식을 좋아해요? 네, 그런 것 같아요. 김밥도 불고기도 좋아해요. — Does your family like Korean food? Yes, I think so. They like gimbap and bulgogi.
 
 ### G16 -(으)ㄴ/는 편이다: I tend to
 
@@ -503,6 +508,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 14 | The river is close to my house. | 강이 집에서 가까워요. | G19 |
 | 15 | If I work out every day, I get healthier. | 매일 운동하면 건강해져요. | G17 |
 | 16 | The place I liked best was Ginza. | 제일 좋았던 곳은 긴자예요. | G12 |
+| 17 | Are you working late? — I don’t think so. | 늦게까지 일을 해요? 아닌 것 같아요. | G15 |
 
 ## Unit 3 · Time and order
 
@@ -664,6 +670,7 @@ Examples:
 - 여자친구 집에 가는 데 30분 정도 걸려요. — It takes about 30 minutes to get to my girlfriend’s place.
 - 김치찌개를 만드는 데 1시간 걸렸어요. — It took an hour to make kimchi stew.
 - 블루리지 호수에 가는 데 차로 2시간 정도 걸려요. — It takes about two hours by car to get to Lake Blue Ridge.
+- 친구 집까지 걸어서 25분 걸려요. = 친구 집까지 걸어가는 데 25분 걸려요. — It takes 25 minutes to walk to my friend’s house.
 
 ### Unit 3 self-test
 
@@ -719,6 +726,7 @@ Examples:
 - 비 때문에 집에 있었어요. — I stayed home because of the rain.
 - 어제 문제 때문에 밤 열 시까지 야근했어요. — Yesterday I worked late until 10 p.m. because of a problem.
 - 집이 더러워서 청소를 했어요. — The house was dirty, so I cleaned. (reason first; see mistake 70)
+- 크리스마스는 휴일이라서 가게가 문을 닫아요. 그래서 집에서 먹었어요. — Christmas is a holiday, so the shops close. So we ate at home.
 
 ### G28 Maybe because: -아/어서 그런지
 
@@ -1110,6 +1118,7 @@ Examples:
 - N을 위한 + noun: 저를 위한 선물.
 - You study to get a certificate: 자격증을 따기 위해서 공부해요. For a plain trip, just say 플로리다에 여행 가요, not 여행을 위해서.
 - N을/를 위해서 needs a noun (할로윈을 위해서 = for Halloween). To give the thing you want to do, use a verb + -(으)려고: 산하고 폭포를 보려고 갔어요.
+- Before a movement verb (가다, 오다), -(으)러 is the natural choice: 브런치 먹기 위해서 갔어요 = 브런치 먹으러 갔어요 (teacher). Keep -기 위해서 for bigger goals: 의사가 되기 위해서.
 
 Examples:
 
@@ -1120,6 +1129,8 @@ Examples:
 - 추수감사절에 여자친구가 우리 가족한테 인사하러 와요. — At Thanksgiving my girlfriend is coming to say hello to my family.
 - 하코네 경치가 예뻐서 형하고 구경하러 갔어요. — The views in Hakone are pretty, so my brother and I went to look around.
 - 시간이 있으면 항상 여자친구하고 피클볼을 치러 가요. — When I have time, I always go play pickleball with my girlfriend. (see mistake 90)
+- (teacher) 식당에 브런치 먹기 위해서 갔어요. = 식당에 브런치 먹으러 갔어요. — I went to a restaurant to have brunch.
+- 제 친구는 의사가 되기 위해서 대학교에 다시 갔어요. — My friend went back to college to become a doctor.
 
 ### G41 If you want to: -(으)려면 … -아/어야 돼요
 
@@ -1227,6 +1238,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 19 | I had decided to go to Japan this weekend (but now I can't). | 이번 주말에 일본에 가기로 했었어요. | G39 |
 | 20 | On the first day, I decided to rest at the hotel. | 첫날에는 호텔에서 쉬기로 했어요. | G39 |
 | 21 | This weekend I’m thinking of going to the Christmas market. | 이번 주말에 크리스마스 마켓에 갈까 해요. | G38 |
+| 22 | My friend went back to college to become a doctor. | 제 친구는 의사가 되기 위해서 대학교에 다시 갔어요. | G40, G17 |
 
 ## Unit 7 · Experience, wishes and reactions
 
@@ -1293,6 +1305,7 @@ Examples:
 - 일본에서 오마카세를 먹었으면 좋겠어요. — I hope I get to eat omakase in Japan.
 - 다음 가을에 한국에 갈 때 한국어를 더 많이 말했으면 좋겠어요. — When I go to Korea next fall, I hope I speak more Korean.
 - 후지산을 더 봤으면 좋았을 것 같아요. — I wish I had seen more of Mount Fuji.
+- 이번 주는 일이 안 바쁘면 좋겠어요. — I hope work isn’t busy this week.
 
 ### G47 Almost: -(으)ㄹ 뻔했다
 
@@ -1503,6 +1516,8 @@ Examples:
 - (teacher) 엄마가 공항에 데려다 달라고 했어요. — My mom asked me to take her to the airport.
 - (teacher) 여자친구가 저녁을 만들어 달라고 했어요. — My girlfriend asked me to make her dinner.
 - (teacher) 이 영화가 재미없다고 들었어요. 근데 저는 이미 표를 사서 영화를 봤어요. — I heard this movie wasn’t good, but I’d already bought a ticket, so I watched it.
+- (teacher) 여자친구가 "와! 예쁘다!"라고 했어요. — My girlfriend said, “Wow! It’s pretty!”
+- (teacher) 제 여자친구가 행복하다고 했어요. — My girlfriend said she was happy.
 
 ### G53 Making nouns: -는 것, -기
 
@@ -1534,6 +1549,7 @@ Examples:
 - (teacher) 우리는 식당을 예약하는 것이 늦었어요. 그래서 오마카세를 못 갔어요. — We were late booking the restaurant, so we couldn't go to omakase.
 - (teacher) 제 소확행은 호수에서 친구하고 낚시하는 것이에요. — One of my small joys is fishing at the lake with a friend.
 - (teacher) 저는 긴장되는 것이 싫어요. — I don’t like feeling nervous.
+- 제가 한식을 가지고 가서 가족이 한국 음식을 좋아하기 시작했어요. — I brought Korean food home, so my family started to like Korean food.
 
 ### G62 Guessing questions: -(으)ㄹ까요?
 
