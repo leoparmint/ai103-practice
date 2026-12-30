@@ -96,6 +96,8 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 86 | -는 데 / -는데 | V-는 데 + time + 걸리다 = it takes (time) to V vs the “and, but” ending | “It takes an hour to go there and back”: 왔다 갔다 (하는 데 / 하는데) 1시간 걸려요. | 하는 데 | G75, G30 |
 | 87 | 데려다주다 / 데려오다 | to take someone somewhere, drop them off vs to bring someone here, pick them up | “My brother picked my mom up from the airport”: 형이 공항에서 엄마를 (데려다줬어요 / 데려왔어요). | 데려왔어요 | V45, V21 |
 | 88 | 기대하다 / 기대되다 | I look forward to it (N을 기대하다) vs it is exciting to me (N이 기대되다) | “I was really looking forward to this movie”: 이 영화를 많이 (기대했어요 / 기대됐어요). | 기대했어요 | V45, V1 |
+| 89 | 사고가 나다 / 사고를 내다 | an accident happens (사고가) vs someone causes an accident (사고를) | “My brother caused a lot of accidents in my car”: 형이 제 차에서 사고를 많이 (났어요 / 냈어요). | 냈어요 | V46, G58 |
+| 90 | 웃다 / 웃기다 | to laugh (a person laughs) vs to be funny (a thing makes you laugh) | “That part was really funny”: 그 부분이 아주 (웃었어요 / 웃겼어요). | 웃겼어요 | V46 |
 
 ## Your recurring mistakes
 
@@ -205,3 +207,4 @@ Each line is a real correction from your lessons. Cover the Say column, read the
 | 100 | 솔직하게 나는 보여 줄 수 있어서 그런지… | 솔직하게 저 자신을 보여 줄 수 있어서 그런지 편안한 사람이 좋아요. | “show myself” = 저 자신을 보여 주다 (myself is the thing you show); use polite 저, not 나 | G54, G55 |
 | 101 | 작년 친구를 만났을 때 첫인상이 무서웠어요. | 작년에 친구를 만났을 때 그 친구의 첫인상이 무서웠어요. | 작년 takes 에 (작년에), unlike 어제, 오늘 and 내일. The teacher added 에 | G4 |
 | 102 | 이 영화가 너무 길고 너무 짧아요. | 이 영화가 너무 길어서 지루했어요. | teacher’s rewrite: long and short at once doesn’t make sense. Give one reason and its result with -아/어서, in the past for a movie you already saw | G27 |
+| 103 | 저는 이곳에서 처음으로 거의 물고기를 잡았어요. | 저는 이곳에서 처음으로 물고기를 잡을 뻔했어요. | teacher’s rewrite: “almost caught (but didn’t)” = -(으)ㄹ 뻔했어요. 거의 + past means you nearly finished something (거의 다 했어요) | G47 |

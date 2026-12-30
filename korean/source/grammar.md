@@ -331,6 +331,7 @@ Examples:
 - (teacher) 제가 좋아하는 사람은 잘 웃는 사람이에요. — I like people who smile a lot.
 - 제가 자주 가는 피클볼장은 다른 동네에 있어요. — The pickleball place I often go to is in another neighborhood.
 - (teacher) 저는 편안한 사람이 더 좋아요. = 저는 편안한 사람을 더 좋아해요. — I prefer people who make me feel at ease. (이/가 좋아요, 을/를 좋아해요)
+- 제가 제일 좋아하는 씬은 로키가 던진 것을 그레이스가 잡는 부분이에요. — My favorite scene is the part where Grace catches the thing Rocky threw. (던진 = past, 잡는 = present)
 
 ### G13 Adverbs: A-게, 많이, 열심히
 
@@ -752,6 +753,7 @@ Examples:
 - 하코네에는 호수가 있어서 그런지 날씨가 추웠어요. — Maybe because Hakone has a lake, it was cold.
 - (teacher) 그 할머니가 돈이 없어서 그런지 계산을 못 하고 있었어요. — Maybe because she had no money, the elderly woman couldn’t pay.
 - (teacher) 저는 긴장되는 것이 싫어서 그런지 편안한 사람이 좋아요. — Maybe because I don’t like feeling nervous, I like people who put me at ease.
+- (teacher) 제 차가 사고가 많이 나서 그런지 차 수리 영상을 많이 봤어요. — Maybe because my car had a lot of accidents, I watched a lot of car repair videos.
 
 ### G29 You see: -거든요
 
@@ -1312,12 +1314,14 @@ Examples:
 - Form: after 받침 -을 뻔했어요 (죽을 뻔); after a vowel or ㄹ -ㄹ 뻔했어요 (다칠 뻔, 잃어버릴 뻔). It is almost always past.
 - Usually something bad that nearly happened. 큰일 날 뻔했어요 = that was a close call. 죽을 뻔했어요 can be an exaggeration.
 - It can also be something good you nearly got to do, then didn't: 볼 뻔했어요, 만날 뻔했어요. -지만 can add what stopped you.
+- (teacher) 거의 + past means you nearly finished something: 거의 다 했어요. For something that nearly happened but didn’t, use -(으)ㄹ 뻔했어요: 거의 물고기를 잡았어요 → 물고기를 잡을 뻔했어요.
 
 Examples:
 
 - 플로리다에서 운전하다가 길을 잃어버릴 뻔했어요. — While driving in Florida, I almost got lost.
 - 어제 넘어져서 다칠 뻔했어요. — I fell yesterday and almost got hurt.
 - 대학교에서 유명한 농구 선수를 볼 뻔했지만 너무 늦게 가서 못 봤어요. — In college I almost got to see a famous basketball player, but I went too late and missed him.
+- 블루리지에서 처음으로 물고기를 잡을 뻔했어요. — At Blue Ridge, I almost caught a fish for the first time.
 
 ### G48 Reactions: -네요, -더라고요, -지요?
 
@@ -1377,6 +1381,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 17 | America is really big, isn't it? (short form) | 미국은 아주 넓죠? | G48 |
 | 18 | We agreed to meet on Saturday, right? | 우리 토요일에 만나기로 했지요? | G48, G39 |
 | 19 | I don’t drink, so I’ve never once been drunk. | 저는 술을 안 마셔서 한 번도 취한 적이 없어요. | G45 |
+| 20 | At Blue Ridge, I almost caught a fish. | 블루리지에서 물고기를 잡을 뻔했어요. | G47 |
 
 ## Unit 8 · Questions inside sentences, worries, quoting, making nouns
 
@@ -1766,10 +1771,13 @@ Examples:
 | 안다 (hug, hold) | 안기다 (be held) | 엄마가 아기를 안아요 · 아기가 엄마한테 안겨요 |
 | 날리다 (fly it) | 날다 (fly) | 비행기를 날려요 · 비행기가 날아요 |
 | 취소하다 (cancel) | 취소되다 (be cancelled) | 약속을 취소했어요 · 날씨 때문에 배 타기가 취소됐어요 |
+| 쫓다 (chase) | 쫓기다 (be chased) | 강아지가 다람쥐를 쫓아요 · 다람쥐가 강아지한테 쫓겨요 |
+| 만들다 (make) | 만들어지다 (be made) | 감독이 영화를 만들었어요 · 이 이야기가 책과 영화로 만들어졌어요 |
 
 - With the "it happens" verb, the thing is the subject and takes 이/가.
 - Many "it happens" verbs add 이, 히, 리 or 기 to the stem: 열리다, 잡히다, 읽히다, 안기다. The person who does it takes 한테: 도둑이 경찰한테 잡혔어요. Your teacher plans to teach these next lesson.
 - 날다 / 날리다 goes the other way: 날다 = it flies, 날리다 = you fly it. 날다 is an ㄹ stem: 날아요.
+- 에게 works like 한테 for the one who does it: 그레이스가 시큐리티에게 쫓겨요. -아/어지다 also makes an “it happens” verb: 만들다 → 만들어지다 (이 이야기가 영화로 만들어졌어요).
 
 Examples:
 
@@ -1777,6 +1785,7 @@ Examples:
 - 어두워서 불을 켰어요. — It was dark, so I turned on the light.
 - 바람이 문을 열었어요. 그래서 뒤에 옷장 문이 열렸어요. — The wind opened the door, so the closet door behind me came open.
 - 저는 친구한테 마음을 읽혔어요. — My friend read my mind.
+- (teacher) 영화에서 그레이스가 시큐리티에게 쫓기는 부분이 아주 웃겼어요. — In the movie, the part where Grace gets chased by security was really funny.
 
 ### Unit 9 self-test
 
@@ -1801,6 +1810,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 15 | When I fish, I wear a hat and a jacket. | 낚시를 할 때는 모자에다가 재킷을 입어요. | G57 |
 | 16 | In Japan, I want to eat sushi and ramen. | 일본에서 초밥에다가 라멘을 먹고 싶어요. | G57 |
 | 17 | Anything is fine except drinks that are too bitter. | 너무 쓴 음료수 빼고 아무거나 괜찮아요. | G56 |
+| 18 | The squirrel is being chased by the dog. | 다람쥐가 강아지한테 쫓겨요. | G58 |
 
 ## Unit 10 · Getting things ready and sharing jobs
 

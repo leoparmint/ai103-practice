@@ -218,6 +218,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A210 | \[시계\] | 시계 = watch, clock · V45 |
 | A211 | \[초반\] | 초반 = the first part ↔ 후반 · V45 |
 | A212 | \[자정\] | 자정 = midnight, 밤 열두 시 · V45 |
+| A213 | \[최고\] | 최고 = the best · 최고로 좋아하다 · V46 |
+| A214 | \[가성비\] | 가성비가 좋다 = good value for money · V46 |
+| A215 | \[돌고래\] | 돌고래 = dolphin · V46 |
+| A216 | \[해산물\] | 해산물 = seafood · V46 |
 
 ## Part B answers
 
@@ -431,6 +435,10 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B206 | \[행복하다고\] | said that = -다고 하다; adjectives keep -다 · G52 |
 | B207 | \[휴일이라서\] | because it is N = N(이)라서 · G27 |
 | B208 | \[아닌 것 같아요\] | I don’t think so = 아닌 것 같아요 · G15 |
+| B209 | \[잡을 뻔했어요\] | almost happened, but didn’t = -(으)ㄹ 뻔했어요, not 거의 잡았어요 · G47 |
+| B210 | \[쫓기는\] | 쫓다 → 쫓기다 (be chased) + -는 before a noun · G58, G12 |
+| B211 | \[나서 그런지\] | maybe because = -아/어서 그런지, no tense before 그런지 · G28 |
+| B212 | \[던진\] | past action before a noun = -(으)ㄴ: 던진 것 · G12 |
 
 ## Part C answers
 
@@ -524,6 +532,8 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C86 | \[만드는 데\] | it takes (time) to = -는 데, with a space; -는데 = and, but · G75, mix-up 86 |
 | C87 | \[데려왔어요\] | picked her up = 데려오다; 데려다주다 = drop off · V45, mix-up 87 |
 | C88 | \[기대했어요\] | N을 기대하다 = I look forward to N; N이 기대되다 = N is exciting · V45, mix-up 88 |
+| C89 | \[냈어요\] | someone causes it = 사고를 내다; it happens = 사고가 나다 · V46, mix-up 89 |
+| C90 | \[웃겼어요\] | a thing is funny = 웃기다; a person laughs = 웃다 · V46, mix-up 90 |
 
 ## Part D answers
 
@@ -614,6 +624,7 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D83 | \[저 자신을\] | show myself = 저 자신을 보여 주다 · G54, mistake 100 |
 | D84 | \[작년에\] | 작년 takes 에 · G4, mistake 101 |
 | D85 | \[길어서 지루했어요\] | one reason and its result with -아/어서, past for a movie you saw · G27, mistake 102 |
+| D86 | \[물고기를 잡을 뻔했어요\] | almost caught (but didn’t) = -(으)ㄹ 뻔했어요 · G47, mistake 103 |
 
 ## Part E model answers
 

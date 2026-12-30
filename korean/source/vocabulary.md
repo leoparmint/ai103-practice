@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V45
+## Sets V12–V46
 
 ### V12 Shopping and money
 
@@ -1149,3 +1149,26 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 데려오다 | to bring (a person) here, to pick someone up | 형이 공항에서 엄마를 데려왔어요 · ↔ 데려다주다 (V21) · see mix-up 87 |
 | 공항 | airport | 엄마를 공항에 데려다줬어요 |
 | 산타 | Santa | 엄마가 플로리다에서 산타하고 사진을 찍었어요 |
+
+### V46 Your 2026 awards: a mystery novel, a spaceship and a bendy rod
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 시상식 | award ceremony | 2026 대런 시상식 |
+| 최고 · 최고의 N | the best · the best N | 올해 최고의 영화는 프로젝트 헤일메리예요 · 제가 최고로 좋아하는 취미는 피클볼이에요 |
+| 추리 소설 | mystery novel | 소설 = novel · 저는 추리 소설을 좋아해요 |
+| 범죄 | crime | 범죄에 대한 이야기예요 |
+| 디테일 | detail | 그 책은 디테일이 있어서 너무 재밌어요 |
+| 씬 | scene (in a movie) | 제가 제일 좋아하는 씬은 마지막 씬이에요 |
+| 부분 | part (of a story, a movie) | 영화에서 제일 좋아하는 부분이 뭐예요? |
+| 우주선 | spaceship | 그레이스가 우주선 밖에 나갔어요 |
+| 던지다 | to throw | 로키가 던진 것을 잡았어요 (G12) |
+| 쫓기다 | to be chased | it happens form of 쫓다 (V27) · 그레이스가 시큐리티에게 쫓겨요 (G58) |
+| 해산물 | seafood | 저는 해산물을 좋아해요. 그래서 짬뽕을 좋아해요 |
+| 돌고래 | dolphin | 플로리다에서 여자친구하고 배를 타고 돌고래를 봤어요 |
+| 유연하다 | flexible, bendy | 이 낚싯대는 길고 유연해요 |
+| 가성비 | value for money | 가성비가 좋다 = good value · 검색을 많이 해서 가성비가 좋은 낚싯대를 샀어요 |
+| 관심사 | interest, something you are into | 올해 제 관심사는 차 수리예요 |
+| 수리 · 차 수리 | repair · car repair | 수리하다 = 고치다 · 지금은 차를 고쳤어요 |
+| 영상 | video | 차 수리 영상을 많이 봤어요 · 유튜브 영상 |
+| 사고를 내다 | to cause an accident | ↔ 사고가 나다 (an accident happens) · 형이 제 차에서 사고를 많이 냈어요 · see mix-up 89 |
