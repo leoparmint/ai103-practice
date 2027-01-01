@@ -42,6 +42,7 @@ Examples:
 - 이 주 전에 여자친구하고 시카고로 여행을 갔어요. — Two weeks ago I took a trip to Chicago with my girlfriend.
 - 대학교 때 바리스타로 일했어요. — In college I worked as a barista.
 - 여자친구하고 한국말로 이야기해요. — I talk with my girlfriend in Korean.
+- 요즘은 컴퓨터로 게임을 해요. 혼자 하는 게임이에요. — These days I play a game on the computer. It’s a game you play alone. ((으)로 = by means of)
 
 ### G4 Time 에, dates and numbers
 
@@ -390,6 +391,8 @@ Examples:
 - 저는 커피를 좋아한 적이 없는 것 같아요. — I don't think I've ever liked coffee.
 - 오늘 늦게까지 일을 해요? 아닌 것 같아요. 오늘은 일찍 잘 거예요. — Are you working late today? I don’t think so. I’ll go to bed early tonight.
 - 가족이 한국 음식을 좋아해요? 네, 그런 것 같아요. 김밥도 불고기도 좋아해요. — Does your family like Korean food? Yes, I think so. They like gimbap and bulgogi.
+- 어렸을 때 1월 1일에 '나루토'나 '원피스'를 본 것 같아요. — I think I watched Naruto or One Piece on January 1 when I was little. (a past memory you’re not sure of: -(으)ㄴ 것 같아요)
+- 내년에 다른 자격증 시험을 준비할 것 같아요. — I think I’ll prepare for another certification exam next year.
 
 ### G16 -(으)ㄴ/는 편이다: I tend to
 
@@ -418,6 +421,9 @@ Examples:
 - (teacher) 저는 처음 만난 사람과 쉽게 친해지는 편이에요. 특히 취미가 같으면 빨리 친해져요. — I tend to make friends easily with people I’ve just met, especially if we have the same hobby.
 - (teacher) 저는 사실 낯을 가리는 편이에요. 그래서 말을 별로 안 해요. — Actually, I tend to be shy around new people, so I don’t talk much.
 - (teacher) 저는 집에 있는 것을 좋아하는 편이에요. — I tend to like staying home.
+- (teacher) 그냥 말하지 않고 속으로 생각하는 편이에요. — I tend to just keep my thoughts to myself without saying anything.
+- (teacher) 저는 혼자 생각한 후에 여러 사람하고 상의하는 편이에요. — I tend to think it through alone first, then talk it over with several people.
+- (teacher) 시간이 있을 때 저는 공원에서 달리면서 생각하고 해결하는 편이에요. — When I have time, I tend to think things through and solve them while running in the park.
 
 ### G17 Change: A-아/어지다 vs V-게 되다
 
@@ -450,6 +456,8 @@ Examples:
 - (teacher) 피클볼을 치고 나면 몸이 피곤해져서 집에 빨리 가서 자요. — After pickleball I get tired, so I go home quickly and sleep. (see mistake 92)
 - (teacher) 하루 종일 쉬다 보니 컨디션이 좋아졌어요. — After resting all day, I felt better. (G74)
 - 지난 주말에는 다시 바빠졌어요. — Last weekend I got busy again.
+- 대학교에 갔을 때 부지런했는데 지금은 조금 게을러졌어요. — I was diligent when I went to college, but now I’ve gotten a little lazy. (게으르다 is 르 irregular: 게을러지다)
+- (teacher) 부담을 느낄 때 저는 부지런해져요. — When I feel pressure, I get more diligent.
 
 ### G18 Other people's feelings and wishes
 
@@ -457,6 +465,7 @@ Examples:
 - 좋다 → 좋아하다 and 싫다 → 싫어하다 follow the same pattern.
 - Past: -고 싶어했어요 (she wanted to). Your teacher writes it with a space too: 보고 싶어 했어요. Both are fine.
 - Works for 짜증(이) 나다 too: 짜증나요 (I'm annoyed) → 짜증나해요 (she's annoyed). Same as 먹고 싶어요 → 먹고 싶어해요.
+- Same for 무섭다 → 무서워하다 and 미안하다 → 미안해하다. The -아/어하다 verb takes an object with 을/를: 강아지가 불꽃놀이를 무서워해요. 미안해하지 마세요 = don’t feel bad (G36). See mix-up 91.
 
 Examples:
 
@@ -467,6 +476,8 @@ Examples:
 - 내년에 여자친구는 할로윈 파티에 가고 싶어해요. — Next year my girlfriend wants to go to a Halloween party.
 - (teacher) 제가 운전하면 남편이 불안해해요. — My husband gets nervous when I drive. (불안하다 → 불안해하다 for someone else)
 - 여자친구는 엔비디아 주식이 떨어진다는 소식을 듣고 정말 짜증나해요. — My girlfriend gets really annoyed when she hears that Nvidia stock is falling.
+- 제 여자친구의 강아지가 불꽃놀이를 무서워해요. — My girlfriend’s dog is scared of fireworks.
+- 저도 불꽃놀이가 짜증나요. 너무 시끄러워요. — Fireworks annoy me too. They’re too loud. (for yourself: 짜증나요)
 
 ### G19 Irregular verbs
 
@@ -510,6 +521,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 15 | If I work out every day, I get healthier. | 매일 운동하면 건강해져요. | G17 |
 | 16 | The place I liked best was Ginza. | 제일 좋았던 곳은 긴자예요. | G12 |
 | 17 | Are you working late? — I don’t think so. | 늦게까지 일을 해요? 아닌 것 같아요. | G15 |
+| 18 | My girlfriend’s dog is scared of fireworks. | 제 여자친구의 강아지가 불꽃놀이를 무서워해요. | G18 |
 
 ## Unit 3 · Time and order
 
@@ -575,6 +587,7 @@ Examples:
 - 시험이 끝나고 노스캐롤라이나에 갔어요. — After the exam, I went to North Carolina.
 - 폭포를 보고 등산을 했어요. — We saw a waterfall and then went hiking.
 - 폭포를 보고 나서 여자친구하고 할로윈 코스튬을 입었어요. — After we saw the waterfall, my girlfriend and I put on Halloween costumes.
+- (teacher) 수업 끝나고 밥을 먹을 거예요. — I’ll eat after class. (teacher’s fix: 끝난 후에 → 끝나고)
 
 ### G23 Once you've done it: -고 나면
 
@@ -754,6 +767,7 @@ Examples:
 - (teacher) 그 할머니가 돈이 없어서 그런지 계산을 못 하고 있었어요. — Maybe because she had no money, the elderly woman couldn’t pay.
 - (teacher) 저는 긴장되는 것이 싫어서 그런지 편안한 사람이 좋아요. — Maybe because I don’t like feeling nervous, I like people who put me at ease.
 - (teacher) 제 차가 사고가 많이 나서 그런지 차 수리 영상을 많이 봤어요. — Maybe because my car had a lot of accidents, I watched a lot of car repair videos.
+- (teacher) 일이 별로 안 바빠서 그런지 몸이 피곤하지 않아요. — Maybe because work isn’t very busy, I’m not tired. (see mistake 104)
 
 ### G29 You see: -거든요
 
@@ -813,6 +827,7 @@ Examples:
 - 여자친구는 어떤 옷을 입어도 예뻐요. — My girlfriend looks pretty whatever she wears.
 - 그 옷을 사고 싶어도 저는 안 기다릴 거예요. — Even if I want to buy those clothes, I won't wait in line.
 - 그 옷을 사더라도 저는 기다리지 않을 거예요. — Even if I were buying those clothes, I wouldn't wait in line.
+- (teacher) 다른 사람이 저한테 부담을 줘도 저는 보통 부담을 느끼지 않아요. — Even if other people put pressure on me, I usually don’t feel it. (주다 → 주어도 = 줘도)
 
 ### G59 Busy doing it: V-느라(고)
 
@@ -968,12 +983,17 @@ Examples:
 - -지 말고 = instead of V-ing, do …: 버스를 타지 말고 지하철을 타세요.
 - Give the reason first with -(으)니까 (G27): 미끄러우니까 뛰지 마세요.
 - -지 말아야 돼요 = you shouldn't (general advice).
+- (teacher) Three levels: 부담 갖지 마 (반말) · 부담 갖지 마요 · 부담 갖지 마세요. Also 무리하지 마세요 (don’t overdo it) and 미안해하지 마세요 (don’t feel bad).
+- Reporting it: -지 말라고 했어요 = I told them not to. 무리하지 마세요 → 무리하지 말라고 했어요 (G52).
 
 Examples:
 
 - 자기 전에 휴대폰을 보지 마세요! — Don't look at your phone before bed!
 - 주말에는 길이 막히니까 버스를 타지 마세요. — Traffic is bad on weekends, so don't take the bus.
 - 스트레스를 받지 말아야 돼요. — You shouldn't let yourself get stressed.
+- (teacher) 한국어 공부에 너무 부담 갖지 마세요! 천천히 하면 돼요. — Don’t feel too pressured about studying Korean! You can take it slowly.
+- (teacher) 일이 너무 바쁘지만 부담 갖지 말라고 했어요. — Work is really busy, but I told them not to feel pressured.
+- 형에게 무리하지 말라고 했어요. — I told my brother not to overdo it.
 
 ### G37 If: -(으)면, -ㄴ/는다면, 만약에 -았/었으면 -았/었을 거예요
 
@@ -1055,6 +1075,8 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 16 | I know how to play pickleball. | 피클볼을 칠 줄 알아요. | G33 |
 | 17 | As I kept studying Korean, my Korean improved. | 한국어를 계속 공부하다 보니 한국어 실력이 늘었어요. | G74 |
 | 18 | After resting all day, I felt better. | 하루 종일 쉬다 보니 컨디션이 좋아졌어요. | G74, G17 |
+| 19 | Don’t feel too pressured about studying Korean! You can take it slowly. | 한국어 공부에 너무 부담 갖지 마세요! 천천히 하면 돼요. | G36 |
+| 20 | I told my brother not to overdo it. | 형에게 무리하지 말라고 했어요. | G36, G52 |
 
 ## Unit 6 · Plans, intentions and purpose
 
@@ -1073,6 +1095,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 - -(으)려고 했는데 = I meant to, but … -(으)려고요 = I'm going to (a short, casual answer): 공원에 가서 걸으려고요.
 - (teacher) -(으)ㄹ까 하다 = be thinking of doing: an idea, not a fixed plan. After 받침 -을까 해요 (먹을까 해요); after a vowel add ㄹ: 배우 + ㄹ까 해요 = 배울까 해요, 가다 → 갈까 해요. See mix-up 80.
 - Keep the place particle: 크리스마스 마켓에 갈까 해요 (see mistakes 87–88).
+- (teacher) -(으)려고 생각하다 = I’m thinking of doing it (a plan): 낚시를 생각해요 ✗ → 낚시를 하려고 생각해요 ✓ (see mistake 105).
 
 Examples:
 
@@ -1085,6 +1108,8 @@ Examples:
 - 이번 주말에 크리스마스 마켓에 갈까 해요. — This weekend I’m thinking of going to the Christmas market.
 - 크리스마스 기념품을 살까 해요. — I’m thinking of buying a Christmas souvenir.
 - 내년에 새로운 한국 요리를 배울까 해요. — Next year I’m thinking of learning a new Korean dish.
+- (teacher) 오늘은 휴일이에요. 저는 낚시를 하려고 생각해요. — Today is a holiday. I’m thinking of going fishing.
+- 연말에는 여자친구하고 짜장면을 만들까 해요. — For the end of the year, I’m thinking of making jajangmyeon with my girlfriend.
 
 ### G39 Decided: -기로 하다
 
@@ -1241,6 +1266,7 @@ Cover the Answer column. Say each sentence in Korean, then check.
 | 20 | On the first day, I decided to rest at the hotel. | 첫날에는 호텔에서 쉬기로 했어요. | G39 |
 | 21 | This weekend I’m thinking of going to the Christmas market. | 이번 주말에 크리스마스 마켓에 갈까 해요. | G38 |
 | 22 | My friend went back to college to become a doctor. | 제 친구는 의사가 되기 위해서 대학교에 다시 갔어요. | G40, G17 |
+| 23 | Today is a holiday. I’m thinking of going fishing. | 오늘은 휴일이에요. 낚시를 하려고 생각해요. | G38 |
 
 ## Unit 7 · Experience, wishes and reactions
 
@@ -1308,6 +1334,7 @@ Examples:
 - 다음 가을에 한국에 갈 때 한국어를 더 많이 말했으면 좋겠어요. — When I go to Korea next fall, I hope I speak more Korean.
 - 후지산을 더 봤으면 좋았을 것 같아요. — I wish I had seen more of Mount Fuji.
 - 이번 주는 일이 안 바쁘면 좋겠어요. — I hope work isn’t busy this week.
+- 내년에는 여자친구 아버지의 한국어를 이해하고 한국말을 할 수 있으면 좋겠어요. — Next year I hope I can understand my girlfriend’s father’s Korean and speak Korean.
 
 ### G47 Almost: -(으)ㄹ 뻔했다
 
@@ -1458,6 +1485,9 @@ Examples:
 - 발표할 때 실수할까 봐 미리미리 준비해요. — I prepare well ahead in case I make a mistake in a presentation.
 - (teacher) 이 드라마에서 주인공들이 삼각관계가 될까 봐 걱정돼요. — I’m worried the main characters in this drama will end up in a love triangle.
 - (teacher) 여자친구의 아버지가 제 한국어를 이해하지 못할까 봐 더 열심히 공부하고 있어요. — I’m worried my girlfriend’s father won’t understand my Korean, so I’m studying harder.
+- (teacher) 지금은 영도예요. 그래서 호수에서 낚시하면 너무 추울까 봐 걱정돼요. — It’s zero degrees now, so I’m worried it’ll be too cold if I fish at the lake.
+- 시험이 너무 어려워서 시험을 못 볼까 봐 걱정했어요. — The exam was really hard, so I was worried I’d do badly.
+- (teacher) 제 생각이 틀렸을까 봐 걱정돼서 여러 사람의 생각을 듣는 편이에요. — I worry my idea might be wrong, so I tend to listen to what several people think.
 
 ### G52 Reporting what people say: -다고 하다, -대요
 
@@ -1482,6 +1512,7 @@ Examples:
 - Keep the tense of the words that were said: 먹고 싶다고 말했어요 = he said "I want to eat"; 먹고 싶었다고 말했어요 = he said "I wanted to eat."
 - Heard that you can: -(으)ㄹ 수 있다 + -다고 → 볼 수 있다고 들었어요. Heard that it will: -(으)ㄹ 거예요 → -(으)ㄹ 거라고 들었어요 (거 is a noun, so 라고).
 - What you said you would do: -(으)ㄹ 거라고 했어요 = I said I would: 영화관에 갈 거라고 했어요. Keep 라고 after 거.
+- Orders and advice, reported: V-(으)라고 하다 (from -(으)세요): 빨리 결혼하세요 → 빨리 결혼하라고 해요. Don’t: V-지 말라고 하다 (from -지 마세요): 무리하지 말라고 했어요. See G36.
 
 Examples:
 
@@ -1523,6 +1554,8 @@ Examples:
 - (teacher) 이 영화가 재미없다고 들었어요. 근데 저는 이미 표를 사서 영화를 봤어요. — I heard this movie wasn’t good, but I’d already bought a ticket, so I watched it.
 - (teacher) 여자친구가 "와! 예쁘다!"라고 했어요. — My girlfriend said, “Wow! It’s pretty!”
 - (teacher) 제 여자친구가 행복하다고 했어요. — My girlfriend said she was happy.
+- (teacher) 제 여자친구는 할머니한테 결혼하라고 잔소리를 많이 듣는다고 했어요. — My girlfriend said her grandmother nags her a lot to get married.
+- (teacher) 저는 저 스스로에게 한국어를 열심히 해야 된다고 잔소리를 해요. — I nag myself that I have to study Korean hard.
 
 ### G53 Making nouns: -는 것, -기
 
@@ -1555,6 +1588,8 @@ Examples:
 - (teacher) 제 소확행은 호수에서 친구하고 낚시하는 것이에요. — One of my small joys is fishing at the lake with a friend.
 - (teacher) 저는 긴장되는 것이 싫어요. — I don’t like feeling nervous.
 - 제가 한식을 가지고 가서 가족이 한국 음식을 좋아하기 시작했어요. — I brought Korean food home, so my family started to like Korean food.
+- (teacher) 올해 최고의 선택은 한국어 공부를 시작한 거예요. — The best choice of the year was starting to study Korean. (-(으)ㄴ 거 = -(으)ㄴ 것: a past action as a noun)
+- 올해 최고로 변한 것은 여자친구가 생긴 거예요. — The biggest change this year was getting a girlfriend.
 
 ### G62 Guessing questions: -(으)ㄹ까요?
 

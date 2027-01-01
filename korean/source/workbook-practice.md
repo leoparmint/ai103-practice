@@ -2,7 +2,7 @@
 
 Oct 8, 2026 · @Darren Funes
 
-614 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
+635 fill-in-the-blank items on the same vocabulary and grammar as the Korean Review Notes, with the answer key in the next tab.
 
 ## How to use this workbook
 
@@ -10,10 +10,10 @@ Do one part per session, closed-book, and check it the moment you finish.
 
 | Part | What you do | Items | Time |
 | --- | --- | --- | --- |
-| A | Vocabulary in context: write the Korean word from an English cue | 216 | about 20 min |
-| B | Grammar forms: put the base word into the right form | 212 | about 25 min |
-| C | Mixed review: choose the pattern yourself | 90 | about 10 min |
-| D | Fix the mistake: correct the part in \[brackets\] | 86 | about 10 min |
+| A | Vocabulary in context: write the Korean word from an English cue | 224 | about 20 min |
+| B | Grammar forms: put the base word into the right form | 220 | about 25 min |
+| C | Mixed review: choose the pattern yourself | 93 | about 10 min |
+| D | Fix the mistake: correct the part in \[brackets\] | 88 | about 10 min |
 | E | Your turn: finish sentences about your own life | 10 | about 15 min |
 
 1. **Close the notes.** Write in pencil or on a separate sheet so you can redo the workbook later.
@@ -121,7 +121,7 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A47 | 바다에서 수영할 때 물이 너무 ＿＿＿＿＿. (was cold to the touch) |
 | A48 | 길이 ＿＿＿＿＿ 조심하세요. (slippery, + so) |
 
-## Part A · Vocabulary in context (V9–V46)
+## Part A · Vocabulary in context (V9–V48)
 
 ### V9 Home, chores and repairs
 
@@ -480,6 +480,24 @@ Write the Korean word or phrase for the English cue, in the form the sentence ne
 | A214 | 검색을 많이 해서 ＿＿＿＿＿가 좋은 낚싯대를 샀어요. (value for money) |
 | A215 | 플로리다에서 여자친구하고 배를 타고 ＿＿＿＿＿를 봤어요. (dolphin) |
 | A216 | 저는 ＿＿＿＿＿을 좋아해요. 그래서 짬뽕을 좋아해요. (seafood) |
+
+### V47 New Year’s Eve, fireworks and the best of 2026
+
+| # | Fill in the blank |
+| --- | --- |
+| A217 | ＿＿＿＿＿에는 여자친구하고 짜장면을 만들 거예요. (the end of the year) |
+| A218 | 여자친구의 강아지가 ＿＿＿＿＿를 무서워해요. (fireworks) |
+| A219 | 올해 최고의 ＿＿＿＿＿은 한국어 공부를 시작한 거예요. (choice) |
+| A220 | 요즘은 컴퓨터로 축구 ＿＿＿＿＿을 하는 게임을 해요. (management) |
+
+### V48 Nagging, growing up and talking it through
+
+| # | Fill in the blank |
+| --- | --- |
+| A221 | 어렸을 때 어머니한테 ＿＿＿＿＿를 많이 들었어요. (nagging) |
+| A222 | 저는 어렸을 때 빨리 철이 ＿＿＿＿＿. (grew up, matured) |
+| A223 | 보통 가장 친한 친구한테 고민을 ＿＿＿＿＿. (open up about) |
+| A224 | 어제 피클볼을 너무 오래 쳤어요. 오늘은 ＿＿＿＿＿지 않을 거예요. (overdo it) |
 
 ## Part B · Grammar forms (Units 1–3)
 
@@ -891,6 +909,24 @@ Put the word in parentheses into the form the sentence needs; the English says w
 | B211 | 제 차가 사고가 많이 ＿＿＿＿＿ 차 수리 영상을 많이 봤어요. (나다: maybe because) |
 | B212 | 제가 제일 좋아하는 씬은 로키가 ＿＿＿＿＿ 것을 잡는 부분이에요. (던지다: that he threw) |
 
+### Lesson 42
+
+| # | Fill in the blank |
+| --- | --- |
+| B213 | 수업 ＿＿＿＿＿ 밥을 먹을 거예요. (끝나다: and then) |
+| B214 | 오늘은 휴일이라서 낚시를 ＿＿＿＿＿ 생각해요. (하다: thinking of doing it) |
+| B215 | 여자친구의 강아지가 불꽃놀이를 ＿＿＿＿＿. (무섭다: the dog is scared) |
+| B216 | 시험이 너무 어려워서 시험을 ＿＿＿＿＿ 걱정했어요. (못 보다: worried it might) |
+
+### Dec 31 lesson
+
+| # | Fill in the blank |
+| --- | --- |
+| B217 | 형에게 무리하지 ＿＿＿＿＿. (말다: I told him not to) |
+| B218 | 한국어 공부에 너무 부담 ＿＿＿＿＿! (갖다: please don’t) |
+| B219 | 대학교에 갔을 때 부지런했는데 지금은 조금 ＿＿＿＿＿. (게으르다: have become) |
+| B220 | 저는 혼자 생각한 후에 여러 사람하고 ＿＿＿＿＿ 편이에요. (상의하다: tend to) |
+
 ## Part C · Mixed review
 
 No pattern names here. Read the whole sentence, decide which pattern fits, then write the form. Look-alike patterns are mixed on purpose.
@@ -987,6 +1023,9 @@ No pattern names here. Read the whole sentence, decide which pattern fits, then 
 | C88 | (I was looking forward to it) 이 영화를 많이 ＿＿＿＿＿. 근데 아쉬웠어요. (기대했어요 or 기대됐어요) |
 | C89 | (My brother caused an accident) 형이 제 차에서 사고를 ＿＿＿＿＿. (났어요 or 냈어요) |
 | C90 | (That part was funny) 그 부분이 아주 ＿＿＿＿＿. (웃었어요 or 웃겼어요) |
+| C91 | (Don’t feel bad) ＿＿＿＿＿ 마세요. (미안하지 or 미안해하지) |
+| C92 | (You’re tired, so don’t push yourself too hard) 피곤하니까 ＿＿＿＿＿ 마세요. (부담 갖지 or 무리하지) |
+| C93 | (I shared my true feelings with my girlfriend) 여자친구에게 ＿＿＿＿＿ 털어놓았어요. (고민을 or 속마음을) |
 
 ## Part D · Fix the mistake
 
@@ -1080,6 +1119,8 @@ Each sentence has one mistake, shown in \[brackets\]. Write the correct form in 
 | D84 | \[작년\] 친구를 만났을 때 첫인상이 무서웠어요. (last year) | ＿＿＿＿＿ |
 | D85 | 이 영화가 너무 \[길고 너무 짧아요\]. (so long it was boring) | ＿＿＿＿＿ |
 | D86 | 저는 이곳에서 처음으로 \[거의 물고기를 잡았어요\]. (almost caught a fish, but didn’t) | ＿＿＿＿＿ |
+| D87 | 일이 \[조금 바빠서\] 그런지 몸이 피곤하지 않아요. (work isn’t very busy, so you’re not tired) | ＿＿＿＿＿ |
+| D88 | 오늘은 휴일이에요. 저는 \[낚시를 생각해요\]. (you’re thinking of going fishing) | ＿＿＿＿＿ |
 
 ## Part E · Your turn
 

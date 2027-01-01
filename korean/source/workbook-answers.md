@@ -222,6 +222,14 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | A214 | \[가성비\] | 가성비가 좋다 = good value for money · V46 |
 | A215 | \[돌고래\] | 돌고래 = dolphin · V46 |
 | A216 | \[해산물\] | 해산물 = seafood · V46 |
+| A217 | \[연말\] | 연말 = the end of the year · V47 |
+| A218 | \[불꽃놀이\] | 불꽃놀이 = fireworks · V47 |
+| A219 | \[선택\] | 선택 = choice · V47 |
+| A220 | \[경영\] | 경영 = management · 축구 경영 게임 · V47 |
+| A221 | \[잔소리\] | 잔소리를 듣다 = to get nagged · V48 |
+| A222 | \[들었어요\] | 철이 들다 = to grow up, mature · V48 |
+| A223 | \[털어놓아요\] | 고민을 털어놓다 = to open up about a worry · V48 |
+| A224 | \[무리하\] | 무리하다 = to overdo it · -지 않다 · V48 |
 
 ## Part B answers
 
@@ -439,6 +447,14 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | B210 | \[쫓기는\] | 쫓다 → 쫓기다 (be chased) + -는 before a noun · G58, G12 |
 | B211 | \[나서 그런지\] | maybe because = -아/어서 그런지, no tense before 그런지 · G28 |
 | B212 | \[던진\] | past action before a noun = -(으)ㄴ: 던진 것 · G12 |
+| B213 | \[끝나고\] | teacher’s fix: 끝난 후에 → 끝나고 · G22 |
+| B214 | \[하려고\] | thinking of doing it = V-(으)려고 생각하다 · G38, mistake 105 |
+| B215 | \[무서워해요\] | someone else’s fear: 무섭다 → 무서워하다, with 을/를 · G18 |
+| B216 | \[못 볼까 봐\] | worried it might = -(으)ㄹ까 봐 · G51 |
+| B217 | \[말라고 했어요\] | told him not to = -지 말라고 하다 · G36, G52 |
+| B218 | \[갖지 마세요\] | please don’t = -지 마세요 · G36 |
+| B219 | \[게을러졌어요\] | 게으르다 is 르 irregular + -아/어지다 · G17 |
+| B220 | \[상의하는\] | verb + -는 편이다 · G16 |
 
 ## Part C answers
 
@@ -534,6 +550,9 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | C88 | \[기대했어요\] | N을 기대하다 = I look forward to N; N이 기대되다 = N is exciting · V45, mix-up 88 |
 | C89 | \[냈어요\] | someone causes it = 사고를 내다; it happens = 사고가 나다 · V46, mix-up 89 |
 | C90 | \[웃겼어요\] | a thing is funny = 웃기다; a person laughs = 웃다 · V46, mix-up 90 |
+| C91 | \[미안해하지\] | don’t feel bad = 미안해하지 마세요 · V48, mix-up 91 |
+| C92 | \[무리하지\] | push yourself too hard = 무리하다 · V48, mix-up 92 |
+| C93 | \[속마음을\] | true feelings = 속마음 · V48, mix-up 93 |
 
 ## Part D answers
 
@@ -625,6 +644,8 @@ Answers are in \[brackets\]. Check each part as soon as you finish it, and look 
 | D84 | \[작년에\] | 작년 takes 에 · G4, mistake 101 |
 | D85 | \[길어서 지루했어요\] | one reason and its result with -아/어서, past for a movie you saw · G27, mistake 102 |
 | D86 | \[물고기를 잡을 뻔했어요\] | almost caught (but didn’t) = -(으)ㄹ 뻔했어요 · G47, mistake 103 |
+| D87 | \[별로 안 바빠서\] | not very = 별로 안 + verb · G28, mistake 104 |
+| D88 | \[낚시를 하려고 생각해요\] | thinking of doing it = V-(으)려고 생각하다 · G38, mistake 105 |
 
 ## Part E model answers
 

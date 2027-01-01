@@ -297,7 +297,7 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 추천하다 | to recommend |  |
 | 잔 | cup (counter) | 커피 한두 잔 |
 
-## Sets V12–V46
+## Sets V12–V48
 
 ### V12 Shopping and money
 
@@ -1172,3 +1172,50 @@ Words are grouped by topic. Cover the 한국어 column, read the English, and sa
 | 수리 · 차 수리 | repair · car repair | 수리하다 = 고치다 · 지금은 차를 고쳤어요 |
 | 영상 | video | 차 수리 영상을 많이 봤어요 · 유튜브 영상 |
 | 사고를 내다 | to cause an accident | ↔ 사고가 나다 (an accident happens) · 형이 제 차에서 사고를 많이 냈어요 · see mix-up 89 |
+
+### V47 New Year’s Eve, fireworks and the best of 2026
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 연말 | the end of the year | 연말에는 여자친구하고 밥을 먹을 거예요 |
+| 새해 첫날 | New Year’s Day | 새해 첫날에 보통 쉬어요 |
+| 새해 복 많이 받으세요 | Happy New Year | 복 = good luck · 반말: 새해 복 많이 받아! |
+| 불꽃놀이 | fireworks | 불꽃놀이가 너무 시끄러워요 |
+| 무서워하다 | to be scared of (someone else) | from 무섭다 (G18) · 여자친구의 강아지가 불꽃놀이를 무서워해요 · see mix-up 91 |
+| 영도 | zero degrees | 영(0) · 지금은 온도가 영도예요 |
+| 컴퓨터로 게임을 하다 | to play games on the computer | (으)로 = by means of (G3) · 혼자 하는 게임이에요 |
+| 축구 · 경영 | soccer · management | 풋볼매니저는 축구 경영을 하는 게임이에요 |
+| TV에 나오다 | to be on TV | 이 애니메이션이 TV에 자주 나왔어요 |
+| 선택 | choice | 올해 최고의 선택은 한국어 공부를 시작한 거예요 |
+| 변화 · 변하다 | change · to change | 올해 최고의 변화는 여자친구를 만난 거예요 |
+| 여자친구가 생기다 | to get a girlfriend | 생기다 = to come to have · 올해 여자친구가 생겼어요 |
+| 시험을 잘 보다 ↔ 못 보다 | to do well ↔ badly on an exam | 시험을 못 볼까 봐 걱정했어요 (G51) |
+| 준비하다 | to prepare | 내년에 다른 자격증 시험을 준비할 것 같아요 |
+| 매일매일 | every single day | stronger than 매일 · 여자친구를 만나기 전에 매일매일 헬스장에 갔어요 |
+| 도시 | city | 도시들 = cities · 처음으로 이 도시들에 갔어요 |
+| 잘 잤어요? · 밥 먹었어요? | Did you sleep well? · Have you eaten? | everyday greetings at the start of class |
+
+### V48 Nagging, growing up and talking it through
+
+| 한국어 | English | Notes |
+| --- | --- | --- |
+| 잔소리(를) 하다 ↔ 잔소리를 듣다 | to nag ↔ to get nagged | 어렸을 때 어머니한테 잔소리를 들었어요 |
+| 지나치게 간섭하다 | to interfere too much | 지나치게 = too much · 부모님이 지나치게 간섭하면 부담스러워요 |
+| 철이 들다 | to grow up, become mature | 철 = maturity · 저는 어렸을 때 빨리 철이 들었어요 |
+| 철이 없다 · 철이 안 들다 | to be immature · to not have grown up yet | 서른 살인데 아직도 철이 안 들었어요 |
+| 생각이 깊다 | to be thoughtful | 철이 든 사람은 생각이 깊어요 |
+| 생각이 많다 | to think a lot, overthink | 한국어를 말할 때 저는 생각이 많아요 |
+| 게을러지다 | to get lazy | 게으르다 (V2) is 르 irregular: 게을러요 · 지금은 조금 게을러졌어요 (G17) |
+| 고민을 털어놓다 | to open up about a worry | 보통 가장 친한 친구한테 고민을 털어놓아요 |
+| 속마음 · 속마음을 털어놓다 | true feelings · to share your true feelings | 저는 속마음을 잘 털어놓지 않아요 · see mix-up 93 |
+| 속으로 생각하다 | to think it to yourself | 말하지 않고 속으로 생각하는 편이에요 |
+| 조심스럽다 | to be cautious, careful | ㅂ irregular: 조심스러워요 · 제 성격이 많이 조심스러워요 |
+| 상의하다 | to talk it over, consult | N과/하고 상의하다 · 고민이 있을 때 가족과 상의해요? |
+| 해결하다 | to solve, resolve | 혼자 생각하고 해결해요 |
+| 부담을 느끼다 | to feel pressure | 부담을 느낄 때 저는 부지런해져요 |
+| 부담을 주다 | to put pressure on someone | 저는 다른 사람에게 부담 주기 싫어요 |
+| 부담(을) 갖다 | to feel pressured (about it) | 부담 갖지 마세요 = don’t feel pressured · see mix-up 92 |
+| 무리하다 | to overdo it, push too hard | 무리하지 마세요 · see mix-up 92 |
+| 미안해하다 | to feel sorry (someone else) | from 미안하다 (G18) · 미안해하지 마세요 = don’t feel bad · see mix-up 91 |
+| 스스로 | yourself, on your own | 저는 저 스스로에게 잔소리를 해요 |
+| 메타인지 | metacognition | thinking about your own thinking · 삶에서 메타인지가 정말 중요해요 |

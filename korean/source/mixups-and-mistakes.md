@@ -98,6 +98,9 @@ These pairs are where mixing pays off: practicing look-alikes side by side train
 | 88 | 기대하다 / 기대되다 | I look forward to it (N을 기대하다) vs it is exciting to me (N이 기대되다) | “I was really looking forward to this movie”: 이 영화를 많이 (기대했어요 / 기대됐어요). | 기대했어요 | V45, V1 |
 | 89 | 사고가 나다 / 사고를 내다 | an accident happens (사고가) vs someone causes an accident (사고를) | “My brother caused a lot of accidents in my car”: 형이 제 차에서 사고를 많이 (났어요 / 냈어요). | 냈어요 | V46, G58 |
 | 90 | 웃다 / 웃기다 | to laugh (a person laughs) vs to be funny (a thing makes you laugh) | “That part was really funny”: 그 부분이 아주 (웃었어요 / 웃겼어요). | 웃겼어요 | V46 |
+| 91 | 미안하다 / 미안해하다 | I’m sorry (your own feeling: 미안해요) vs someone feels sorry or shows it; “don’t feel bad” uses 미안해하다 | “Don’t feel bad”: (미안하지 / 미안해하지) 마세요. | 미안해하지 | V48, G18 |
+| 92 | 부담(을) 갖다 / 무리하다 | to feel pressured (in your mind) vs to overdo it (push your body or ability too far) | “You’re tired, so don’t push yourself too hard”: 피곤하니까 (부담 갖지 / 무리하지) 마세요. | 무리하지 | V48, G36 |
+| 93 | 고민 / 속마음 | a worry or problem vs your true feelings; both go with 털어놓다 | “I shared my true feelings with my girlfriend”: 여자친구에게 (고민을 / 속마음을) 털어놓았어요. | 속마음을 | V48 |
 
 ## Your recurring mistakes
 
@@ -208,3 +211,5 @@ Each line is a real correction from your lessons. Cover the Say column, read the
 | 101 | 작년 친구를 만났을 때 첫인상이 무서웠어요. | 작년에 친구를 만났을 때 그 친구의 첫인상이 무서웠어요. | 작년 takes 에 (작년에), unlike 어제, 오늘 and 내일. The teacher added 에 | G4 |
 | 102 | 이 영화가 너무 길고 너무 짧아요. | 이 영화가 너무 길어서 지루했어요. | teacher’s rewrite: long and short at once doesn’t make sense. Give one reason and its result with -아/어서, in the past for a movie you already saw | G27 |
 | 103 | 저는 이곳에서 처음으로 거의 물고기를 잡았어요. | 저는 이곳에서 처음으로 물고기를 잡을 뻔했어요. | teacher’s rewrite: “almost caught (but didn’t)” = -(으)ㄹ 뻔했어요. 거의 + past means you nearly finished something (거의 다 했어요) | G47 |
+| 104 | 일이 조금 바빠서 그런지 오늘 몸이 피곤하지 않아요. | 일이 별로 안 바빠서 그런지 몸이 피곤하지 않아요. | teacher’s rewrite: you’re not tired because work is NOT busy. “Not very” = 별로 안 + verb | G28 |
+| 105 | 아마도 저는 낚시를 생각해요. | 저는 낚시를 하려고 생각해요. | teacher’s rewrite: “I’m thinking of doing it” = V-(으)려고 생각하다. 낚시를 생각해요 only means you think about fishing | G38 |
